@@ -16,6 +16,7 @@ from scripts.generate_docs import (
     expected_outputs,
     generate,
     label_map,
+    render_category,
     render_deprecated,
     render_lifecycle,
     render_role,
@@ -38,6 +39,18 @@ def test_generation_is_deterministic_and_current() -> None:
     second = expected_outputs()
     assert first == second
     assert generate(check=True) == []
+
+
+def test_category_records_have_a_parent_heading() -> None:
+    category = {"id": "foundations-linux-scripting", "name": "Linux"}
+    page = render_category(
+        category,
+        [minimal_record()],
+        {category["id"]: category["name"]},
+        {"devops-engineer": "DevOps engineer"},
+    )
+    headings = [line for line in page.splitlines() if line.startswith("#")]
+    assert headings == ["# Linux", "## Tool records", "### Example Tool"]
 
 
 def test_render_tool_uses_explicit_br_metadata_block() -> None:

@@ -5,6 +5,8 @@
 
 [Back to catalogue](../../README.md)
 
+## Tool records
+
 ### cargo-deny
 
 **Categories:** Software supply-chain security<br>

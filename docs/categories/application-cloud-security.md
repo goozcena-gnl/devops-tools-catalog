@@ -5,6 +5,8 @@
 
 [Back to catalogue](../../README.md)
 
+## Tool records
+
 ### AD Miner
 
 **Categories:** Application and cloud security, IAM, secrets and certificate management<br>

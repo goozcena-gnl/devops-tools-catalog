@@ -45,13 +45,15 @@ Review debt is deliberate and actionable; it is not hidden to improve the number
 
 ## How the catalog is built
 
+Maintainers review primary sources and record the evidence in canonical YAML. Schema and policy checks validate the records. The generator then builds the category, role and lifecycle pages. These views and the maintained decision guides help readers compare tools.
+
 ```mermaid
 flowchart LR
     A[Primary sources] --> B[Evidence review]
     B --> C[Canonical YAML]
     C --> D[Schema and policy validation]
     D --> E[Generated documentation]
-    E --> F[Category, role, lifecycle and decision views]
+    E --> F[Category, role and lifecycle views]
 ```
 
 - `data/tools/*.yaml` stores the canonical records; `data/taxonomy.yaml` defines the allowed vocabulary.
@@ -160,6 +162,8 @@ Metadata is evidence-backed, not guaranteed forever. Consumers should re-check c
 Edit canonical YAML, provide primary-source evidence, regenerate documentation, and open a focused pull request. Do not manually edit generated pages or resolve review flags without evidence. Start with [CONTRIBUTING.md](CONTRIBUTING.md) or use a [structured issue template](https://github.com/goozcena-gnl/devops-tools-catalog/issues/new/choose).
 
 Security concerns belong in [SECURITY.md](SECURITY.md), not a public issue.
+
+See [catalog accessibility and barrier reporting](ACCESSIBILITY.md) for alternative reading paths and ways to report a documentation barrier.
 
 ## Validation
 

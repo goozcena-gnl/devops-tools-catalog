@@ -5,6 +5,8 @@
 
 [Back to catalogue](../../README.md)
 
+## Tool records
+
 ### AdGuard Home
 
 **Categories:** Virtualization, bare metal and homelab, Application and cloud security<br>
