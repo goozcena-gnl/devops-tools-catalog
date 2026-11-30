@@ -145,7 +145,9 @@ def render_category(
         "[Back to catalogue](../../README.md)",
         "",
     ]
-    body.extend(render_tool(tool, categories, roles) for tool in selected)
+    if selected:
+        body.extend(["## Tool records", ""])
+        body.extend(render_tool(tool, categories, roles) for tool in selected)
     return "\n".join(body).rstrip() + "\n"
 
 
@@ -345,13 +347,18 @@ def render_root(taxonomy: dict[str, object], tools: list[dict[str, object]]) -> 
         "",
         "## How the catalog is built",
         "",
+        "Maintainers review primary sources and record the evidence in canonical YAML. "
+        "Schema and policy checks validate the records. The generator then builds the "
+        "category, role and lifecycle pages. These views and the maintained decision "
+        "guides help readers compare tools.",
+        "",
         "```mermaid",
         "flowchart LR",
         "    A[Primary sources] --> B[Evidence review]",
         "    B --> C[Canonical YAML]",
         "    C --> D[Schema and policy validation]",
         "    D --> E[Generated documentation]",
-        "    E --> F[Category, role, lifecycle and decision views]",
+        "    E --> F[Category, role and lifecycle views]",
         "```",
         "",
         "- `data/tools/*.yaml` stores the canonical records; `data/taxonomy.yaml` defines the "
@@ -460,6 +467,9 @@ def render_root(taxonomy: dict[str, object], tools: list[dict[str, object]]) -> 
             "[structured issue template](https://github.com/goozcena-gnl/devops-tools-catalog/issues/new/choose).",
             "",
             "Security concerns belong in [SECURITY.md](SECURITY.md), not a public issue.",
+            "",
+            "See [catalog accessibility and barrier reporting](ACCESSIBILITY.md) for "
+            "alternative reading paths and ways to report a documentation barrier.",
             "",
             "## Validation",
             "",

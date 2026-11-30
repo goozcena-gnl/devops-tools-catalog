@@ -5,6 +5,8 @@
 
 [Back to catalogue](../../README.md)
 
+## Tool records
+
 ### Azure Orphan Resources
 
 **Categories:** FinOps and sustainability<br>
