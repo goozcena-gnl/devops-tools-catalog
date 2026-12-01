@@ -115,7 +115,7 @@
 | [k3s](https://k3s.io) | Kubernetes distributions and operations | oss | active |
 | [k3sup](https://github.com/alexellis/k3sup) | Kubernetes distributions and operations | open-core | active |
 | [K8s Cleaner (Sveltos)](https://gianlucam76.github.io/k8s-cleaner/) | Kubernetes distributions and operations | oss | needs-review |
-| [K8s Diagram Builder](https://www.k8sdiagram.fun/) | Kubernetes distributions and operations | oss | active |
+| [K8s Diagram Builder](https://k8sdiagram.kazekit.com/) | Kubernetes distributions and operations | oss | active |
 | [k8s-csi-s3](https://github.com/yandex-cloud/k8s-csi-s3) | Kubernetes networking, storage and add-ons | oss | needs-review |
 | [k8s-d2](https://github.com/vieitesss/k8s-d2) | Kubernetes distributions and operations | oss | needs-review |
 | [k8s-mechanic](https://github.com/lenaxia/k8s-mechanic) | Kubernetes distributions and operations | oss | needs-review |
