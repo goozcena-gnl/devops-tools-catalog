@@ -1287,7 +1287,7 @@
 - id: k8s-diagram-builder
   name: K8s Diagram Builder
   summary: Open-source visual editor that imports Kubernetes YAML into resource diagrams and generates YAML from edited topologies.
-  official_url: https://www.k8sdiagram.fun/
+  official_url: https://k8sdiagram.kazekit.com/
   repository_url: https://github.com/abhayraghuwanshi/k8s-ingress-gen
   repository_archived: false
   documentation_url: https://github.com/abhayraghuwanshi/k8s-ingress-gen/blob/main/README.md

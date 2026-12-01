@@ -846,7 +846,7 @@ Open-source visual editor that imports Kubernetes YAML into resource diagrams an
 
 - You need authoritative live-cluster topology, broad resource coverage, or production policy validation.
 
-[Official site](https://www.k8sdiagram.fun/) · [Documentation](https://github.com/abhayraghuwanshi/k8s-ingress-gen/blob/main/README.md) · [Source repository](https://github.com/abhayraghuwanshi/k8s-ingress-gen)
+[Official site](https://k8sdiagram.kazekit.com/) · [Documentation](https://github.com/abhayraghuwanshi/k8s-ingress-gen/blob/main/README.md) · [Source repository](https://github.com/abhayraghuwanshi/k8s-ingress-gen)
 
 ### k8s-d2
 

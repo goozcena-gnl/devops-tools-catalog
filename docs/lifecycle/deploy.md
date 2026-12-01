@@ -251,7 +251,7 @@
 - [k3s](https://k3s.io) — Lightweight Kubernetes by Rancher.
 - [k3sup](https://github.com/alexellis/k3sup) — Command-line installer for bootstrapping and joining remote K3s nodes over SSH.
 - [K8s Cleaner (Sveltos)](https://gianlucam76.github.io/k8s-cleaner/) — Kubernetes controller that finds stale or unhealthy resources and can notify, transform or delete them.
-- [K8s Diagram Builder](https://www.k8sdiagram.fun/) — Open-source visual editor that imports Kubernetes YAML into resource diagrams and generates YAML from edited topologies.
+- [K8s Diagram Builder](https://k8sdiagram.kazekit.com/) — Open-source visual editor that imports Kubernetes YAML into resource diagrams and generates YAML from edited topologies.
 - [k8s-csi-s3](https://github.com/yandex-cloud/k8s-csi-s3) — Kubernetes CSI driver that exposes S3-compatible object storage through FUSE-mounted persistent volumes.
 - [k8s-d2](https://github.com/vieitesss/k8s-d2) — CLI that converts observed Kubernetes resource topology into D2 diagrams, with optional SVG rendering.
 - [k8s-mechanic](https://github.com/lenaxia/k8s-mechanic) — In-cluster Kubernetes failure investigator that opens proposed GitOps remediation pull requests for human review.
