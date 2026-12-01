@@ -133,13 +133,13 @@ needs_review: false
 
 | Model | Meaning | Records |
 |---|---|---:|
-| `oss` | Source claims an OSI-approved licence; verify SPDX before adoption. | 931 |
+| `oss` | Source claims an OSI-approved licence; verify SPDX before adoption. | 932 |
 | `source-available` | Source is visible under a non-OSI or restricted licence. | 31 |
 | `open-core` | OSS/community core with commercial features or service. | 109 |
-| `commercial` | Proprietary commercial product. | 187 |
+| `commercial` | Proprietary commercial product. | 192 |
 | `free-saas` | Hosted service with a free offering. | 6 |
-| `documentation` | Learning or documentation resource. | 104 |
-| `unknown` | Reliable licence evidence has not been recorded. | 57 |
+| `documentation` | Learning or documentation resource. | 103 |
+| `unknown` | Reliable licence evidence has not been recorded. | 52 |
 
 ## Project-status legend
 

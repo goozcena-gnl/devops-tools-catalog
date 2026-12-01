@@ -271,7 +271,7 @@
 - [Postman](https://www.postman.com/product/) — API development and testing platform.
 - [Prettier](https://prettier.io) — Opinionated formatter for JavaScript, TypeScript, JSON, YAML, Markdown and other supported languages.
 - [Pritunl](https://pritunl.com) — VPN server for secure remote access; open-source core with commercial features.
-- [Probot DCO](https://probot.github.io/apps/dco) — DCO checks for GitHub pull requests.
+- [Probot DCO](https://github.com/apps/dco) — DCO checks for GitHub pull requests.
 - [PSScriptAnalyzer](https://www.powershellgallery.com/packages/PSScriptAnalyzer/) — Static code checker and formatter for PowerShell scripts and modules.
 - [Pumba](https://github.com/alexei-led/pumba) — Apache-2.0 CLI for Linux-container disruption, network emulation and resource stress through Docker, containerd and Podman runtime APIs.
 - [PyCharm](https://www.jetbrains.com/pycharm) — Python IDE by JetBrains.
@@ -284,14 +284,14 @@
 - [Reaver](https://github.com/t6x/reaver-wps-fork-t6x) — Wireless security assessment utility for evaluating WPS-enabled access points.
 - [Red Hat OpenShift Pipelines](https://www.redhat.com/en/technologies/cloud-computing/openshift/pipelines) — Red Hat-supported, Operator-delivered CI/CD distribution for OpenShift built from Tekton components and included with an OpenShift subscription.
 - [Red Labs](https://redlabs.enterprisesecurity.io) — Security labs/training environment.
-- [Review Flow](https://dgouron.github.io/review-flow) — GitHub pull request review workflow visualization and management tool.
+- [Review Flow](https://dgouron.github.io/review-flow) — Automates Claude Code-assisted reviews for GitHub pull requests and GitLab merge requests, with a dashboard and follow-up reviews.
 - [RITA](https://www.activecountermeasures.com/free-tools/rita/) — Open-source network-traffic analysis framework for detecting command-and-control behavior in Zeek logs.
 - [ROADtools](https://github.com/dirkjanm/ROADtools) — Collection of Microsoft Entra ID data, authentication, and security-analysis utilities.
 - [RTK AI](https://www.rtk-ai.app) — AI-powered development assistant.
 - [Ruff](https://docs.astral.sh/ruff) — Python linter and formatter implemented in Rust with configurable rule sets.
 - [RustScan](https://github.com/bee-san/rustscan) — Fast port-discovery utility designed to hand identified services to deeper analysis tools.
 - [SafeLine](https://safepoint.cloud/landing/safeline) — Self-hosted web application firewall (WAF) / reverse proxy; OSS core with paid tiers.
-- [Sauce Labs Real Device Cloud](https://saucelabs.com/platform/real-device-cloud) — Mobile app testing on a wide range of real devices.
+- [Sauce Labs Real Device Cloud](https://saucelabs.com/products/real-device-cloud) — Mobile app testing on a wide range of real devices.
 - [Schemathesis](https://schemathesis.readthedocs.io/en/stable/) — Property-based API testing tool that generates cases from OpenAPI and GraphQL schemas.
 - [Scrapling](https://scrapling.readthedocs.io/en/latest) — Web scraping toolkit for extracting and parsing web content.
 - [Security Onion](https://securityonionsolutions.com) — Free and open platform for network security monitoring, log management, and threat hunting.
@@ -339,7 +339,7 @@
 - [Test Kitchen](https://kitchen.ci) — Ruby integration testing framework that provisions and verifies infrastructure code on isolated test targets.
 - [Testcontainers](https://github.com/testcontainers) — Multi-language libraries for integration testing with disposable containers; language libraries and paid cloud offerings have separate licences.
 - [Testkube](https://testkube.io) — Kubernetes-native test orchestration product with a standalone public agent, mixed MIT and Testkube Community License code, and a commercial control plane.
-- [TestRail](https://www.gurock.com/testrail) — Test case management platform.
+- [TestRail](https://www.testrail.com/) — Test case management platform.
 - [TestRigor](https://testrigor.com) — AI-powered end-to-end testing platform.
 - [testssl.sh](https://testssl.sh) — GPLv2-family Bash TLS/SSL endpoint configuration scanner reporting protocols, cipher suites and selected cryptographic flaws, with stable upstream v3.2.4 and machine-readable output.
 - [Tetragon](https://tetragon.io) — EBPF-based Kubernetes security observability and runtime enforcement engine (Cilium project).
@@ -349,13 +349,13 @@
 - [Touti-Cracker](https://github.com/Touti-Sudo/Touti-Cracker) — Security testing tool.
 - [Toxiproxy](https://github.com/Shopify/toxiproxy) — MIT-licensed TCP proxy with an HTTP control API for injecting stream latency, bandwidth limits, timeouts, resets and other faults into connections routed through it.
 - [Tracee](https://aquasecurity.github.io/tracee/latest) — Runtime security and observability tool that uses eBPF to collect Linux host and container activity and detect suspicious behavior.
-- [Travis CI](https://www.travis-ci.com) — CI/CD service for GitHub.
+- [Travis CI](https://www.travis-ci.com) — Hosted CI/CD service with build plans and a separate Travis CI Server offering for private infrastructure.
 - [Trivy](https://aquasecurity.github.io/trivy) — Vulnerability scanner for containers and Kubernetes.
 - [TruffleHog](https://trufflesecurity.com) — AGPLv3 TruffleHog v3 scans Git repositories and other sources for secrets and can verify selected credentials; enterprise monitoring is a separate commercial product.
 - [Trunk](https://trunk.io/) — Developer workflow platform for code checks, flaky-test management, and merge automation.
 - [tunnelto.dev](https://tunnelto.dev) — Expose your local web server to the internet with a public URL via secure tunnels.
 - [Understand Anything](https://understand-anything.com) — AI-powered codebase graph and explainer for understanding repositories.
-- [validate-dependabot](https://github.com/marocchino/validate-dependabot) — GitHub Action that validates `dependabot.yml` against the official Dependabot schema before merge.
+- [validate-dependabot](https://github.com/marocchino/validate-dependabot) — GitHub Action that checks dependabot.yml against the upstream JSON Schema, with some Dependabot-specific validations outside its scope.
 - [Valqore](https://www.valqore.io) — Proprietary infrastructure governance engine distributed as self-hosted containers, with a free core engine, separately licensed AI image and commercial enterprise offering.
 - [Velociraptor](https://docs.velociraptor.app) — Digital forensics and incident response platform for endpoint investigation and threat hunting.
 - [VirusTotal](https://www.virustotal.com/gui/home/upload) — Hosted threat intelligence and analysis service for files, URLs and other security indicators, with public and commercial offerings.

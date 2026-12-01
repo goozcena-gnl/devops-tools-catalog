@@ -2026,8 +2026,9 @@
 - id: probot-dco
   name: Probot DCO
   summary: DCO checks for GitHub pull requests.
-  official_url: https://probot.github.io/apps/dco
-  repository_url: https://github.com/probot/dco
+  official_url: "https://github.com/apps/dco"
+  repository_url: "https://github.com/dcoapp/app"
+  documentation_url: "https://github.com/dcoapp/app/blob/main/docs/deploy.md"
   categories:
   - ci-build-testing
   subcategories:
@@ -2045,6 +2046,7 @@
   - You use a CLA instead or DCO isn't a legal requirement.
   deployment_models: []
   license_model: oss
+  license_spdx: "ISC"
   maturity: unknown
   status: needs-review
   alternatives: []
@@ -2053,6 +2055,13 @@
   sources:
   - legacy:7_Development-Collaboration/README.md#L59
   - legacy:devopstools_final.md#L1096
+  - "https://github.com/apps/dco"
+  - "https://probot.github.io/apps/dco"
+  - "https://github.com/dcoapp/app"
+  - "https://github.com/dcoapp/app/blob/1f76e915889f250f194c72e896957aaf4ab066f7/README.md"
+  - "https://github.com/dcoapp/app/blob/main/docs/deploy.md"
+  - "https://github.com/dcoapp/app/blob/1f76e915889f250f194c72e896957aaf4ab066f7/LICENSE.md"
+  - "https://github.com/probot/dco"
   needs_review: true
 - id: pytest
   name: pytest
@@ -2126,9 +2135,10 @@
   needs_review: false
 - id: review-flow
   name: Review Flow
-  summary: GitHub pull request review workflow visualization and management tool.
+  summary: "Automates Claude Code-assisted reviews for GitHub pull requests and GitLab merge requests, with a dashboard and follow-up reviews."
   official_url: https://dgouron.github.io/review-flow
   repository_url: https://github.com/dgouron/review-flow
+  documentation_url: "https://dgouron.github.io/review-flow/"
   categories:
   - ci-build-testing
   subcategories:
@@ -2146,6 +2156,7 @@
   - Your team is small enough that PR reviews don't bottleneck.
   deployment_models: []
   license_model: oss
+  license_spdx: "MIT"
   maturity: unknown
   status: needs-review
   alternatives: []
@@ -2154,11 +2165,14 @@
   sources:
   - legacy:7_Development-Collaboration/README.md#L60
   - legacy:devopstools_final.md#L1097
+  - "https://github.com/DGouron/review-flow/blob/146fcc6d375049fca01233c5e87e0214063cc6ed/README.md"
+  - "https://github.com/DGouron/review-flow/blob/146fcc6d375049fca01233c5e87e0214063cc6ed/LICENSE"
   needs_review: true
 - id: sauce-labs-real-device-cloud
   name: Sauce Labs Real Device Cloud
   summary: Mobile app testing on a wide range of real devices.
-  official_url: https://saucelabs.com/platform/real-device-cloud
+  official_url: "https://saucelabs.com/products/real-device-cloud"
+  documentation_url: "https://docs.saucelabs.com/mobile-apps/automated-testing/appium/real-devices/"
   categories:
   - ci-build-testing
   subcategories:
@@ -2175,7 +2189,7 @@
   avoid_when:
   - A smaller, cheaper device cloud meets your coverage needs.
   deployment_models: []
-  license_model: unknown
+  license_model: "commercial"
   maturity: unknown
   status: needs-review
   alternatives: []
@@ -2184,6 +2198,9 @@
   sources:
   - legacy:7_Development-Collaboration/README.md#L29
   - legacy:devopstools_final.md#L1053
+  - "https://saucelabs.com/platform/real-device-cloud"
+  - "https://saucelabs.com/pricing"
+  - "https://saucelabs.com/doc/terms-of-service"
   needs_review: true
 - id: sccache
   name: sccache
@@ -2631,7 +2648,7 @@
 - id: testrail
   name: TestRail
   summary: Test case management platform.
-  official_url: https://www.gurock.com/testrail
+  official_url: "https://www.testrail.com/"
   categories:
   - ci-build-testing
   subcategories:
@@ -2648,7 +2665,7 @@
   avoid_when:
   - Your team is small and test plans in code/wiki suffice.
   deployment_models: []
-  license_model: unknown
+  license_model: "commercial"
   maturity: unknown
   status: needs-review
   alternatives: []
@@ -2657,11 +2674,15 @@
   sources:
   - legacy:7_Development-Collaboration/README.md#L20
   - legacy:devopstools_final.md#L1044
+  - "https://www.gurock.com/testrail"
+  - "https://www.testrail.com/pricing/"
+  - "https://www.sembi.com/legal/gurock/"
   needs_review: true
 - id: testrigor
   name: TestRigor
   summary: AI-powered end-to-end testing platform.
   official_url: https://testrigor.com
+  documentation_url: "https://testrigor.com/docs/"
   categories:
   - ci-build-testing
   subcategories:
@@ -2678,7 +2699,7 @@
   avoid_when:
   - You need fine-grained control or want to avoid vendor lock-in on AI-generated tests.
   deployment_models: []
-  license_model: unknown
+  license_model: "commercial"
   maturity: unknown
   status: needs-review
   alternatives: []
@@ -2687,11 +2708,15 @@
   sources:
   - legacy:7_Development-Collaboration/README.md#L21
   - legacy:devopstools_final.md#L1045
+  - "https://testrigor.com/terms-of-use/"
+  - "https://testrigor.com/terms-of-service-trial-monthly/"
+  - "https://testrigor.com/sign-up?planid=free_public1"
   needs_review: true
 - id: to-be-continuous
   name: To Be Continuous
   summary: Modular GitLab CI template ecosystem for standardizing and accelerating professional pipelines.
   official_url: https://to-be-continuous.gitlab.io/doc
+  documentation_url: "https://to-be-continuous.gitlab.io/doc/usage/"
   categories:
   - ci-build-testing
   subcategories:
@@ -2706,7 +2731,7 @@
   use_when: []
   avoid_when: []
   deployment_models: []
-  license_model: documentation
+  license_model: "oss"
   maturity: unknown
   status: needs-review
   alternatives: []
@@ -2714,11 +2739,17 @@
   verified_on: '2026-08-03'
   sources:
   - legacy:devopstools_final.md#L342
+  - "https://to-be-continuous.gitlab.io/doc/usage/"
+  - "https://to-be-continuous.gitlab.io/doc/dev/workflow/"
+  - "https://gitlab.com/to-be-continuous/maven/-/raw/a680d18e107e234ec666414c3a0b53de7c6c4cc8/LICENSE"
+  - "https://gitlab.com/to-be-continuous/python/-/raw/83b15cbf4862a28fd84f16c8f9bdcf3690d9a13f/LICENSE"
+  - "https://gitlab.com/to-be-continuous/doc/-/raw/0e28275b9d4ec0664bd50b4b6353565a2fde54cd/LICENSE"
   needs_review: true
 - id: travis-ci
   name: Travis CI
-  summary: CI/CD service for GitHub.
+  summary: "Hosted CI/CD service with build plans and a separate Travis CI Server offering for private infrastructure."
   official_url: https://www.travis-ci.com
+  documentation_url: "https://docs.travis-ci.com/user/tutorials/tutorials-overview/"
   categories:
   - ci-build-testing
   subcategories:
@@ -2735,7 +2766,7 @@
   avoid_when:
   - '* You need enterprise features or high reliability; Travis CI has declined in popularity and investment.'
   deployment_models: []
-  license_model: unknown
+  license_model: "commercial"
   maturity: unknown
   status: needs-review
   alternatives: []
@@ -2744,6 +2775,8 @@
   sources:
   - legacy:3_CI-CD-Automation/README.md#L66
   - legacy:devopstools_final.md#L343
+  - "https://www.travis-ci.com/pricing/"
+  - "https://docs.travis-ci.com/legal/terms-of-service/"
   needs_review: true
 - id: trunk
   name: Trunk
@@ -2772,9 +2805,9 @@
   needs_review: false
 - id: validate-dependabot
   name: validate-dependabot
-  summary: GitHub Action that validates `dependabot.yml` against the official Dependabot schema before
-    merge.
+  summary: "GitHub Action that checks dependabot.yml against the upstream JSON Schema, with some Dependabot-specific validations outside its scope."
   repository_url: https://github.com/marocchino/validate-dependabot
+  documentation_url: "https://github.com/marocchino/validate-dependabot#readme"
   categories:
   - ci-build-testing
   subcategories:
@@ -2790,6 +2823,7 @@
   avoid_when: []
   deployment_models: []
   license_model: oss
+  license_spdx: "MIT"
   maturity: unknown
   status: needs-review
   alternatives: []
@@ -2797,6 +2831,8 @@
   verified_on: '2026-08-03'
   sources:
   - legacy:devopstools_final.md#L1099
+  - "https://github.com/marocchino/validate-dependabot/blob/288f5e63daf6ec6c1fb96fce1f71536d4616769d/README.md"
+  - "https://github.com/marocchino/validate-dependabot/blob/288f5e63daf6ec6c1fb96fce1f71536d4616769d/LICENSE"
   needs_review: true
 - id: vitest
   name: Vitest
@@ -2940,7 +2976,7 @@
   avoid_when:
   - You don't use Jira or prefer standalone test management tools.
   deployment_models: []
-  license_model: unknown
+  license_model: "commercial"
   maturity: unknown
   status: needs-review
   alternatives: []
@@ -2949,4 +2985,9 @@
   sources:
   - legacy:7_Development-Collaboration/README.md#L24
   - legacy:devopstools_final.md#L1048
+  - "https://docs.getxray.app/space/XRAYCLOUD"
+  - "https://docs.getxray.app/space/Xray"
+  - "https://marketplace.atlassian.com/apps/1211769/xray-test-management-for-jira?hosting=cloud&tab=pricing"
+  - "https://marketplace.atlassian.com/apps/1211769/xray-test-management-for-jira?hosting=datacenter&tab=pricing"
+  - "https://www.sembi.com/legal/xblend/"
   needs_review: true
