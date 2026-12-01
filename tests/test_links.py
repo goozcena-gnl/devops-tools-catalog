@@ -1643,3 +1643,72 @@ def test_f01_conflict_invalidates_expected_cache_and_blocks_strict(
     assert len(assessment.blocking_new) == 1
     assert not assessment.blocking_known
     assert strict_exit_code(True, assessment) == 1
+
+
+@pytest.mark.parametrize(
+    "url",
+    [
+        "https://github.com/apps/dco",
+        "https://github.com/APPS/dco",
+        "https://github.com/apps/dco/installations/new",
+    ],
+)
+def test_f01_github_app_is_not_repository(url):
+    assert repository_coordinates(url) is None
+
+
+@pytest.mark.parametrize("status", [200, 404])
+def test_f01_github_app_uses_http_and_preserves_failure(monkeypatch, status):
+    url = "https://github.com/apps/dco"
+    calls = []
+
+    def forbidden(*args, **kwargs):
+        pytest.fail("GitHub App must not use repository API")
+
+    def http_probe(target, *, method, timeout, ranged=False):
+        calls.append((target, method))
+        return HttpOutcome(classify_status(status, []), status, target, (), None)
+
+    monkeypatch.setattr(check_links, "github_repository_result", forbidden)
+    monkeypatch.setattr(check_links, "_http_request", http_probe)
+    checked = check_url(
+        url,
+        limiter=DomainRateLimiter(0),
+        retries=0,
+        timeout=1,
+        check_archived=True,
+    )
+    assert checked.status == status
+    assert checked.classification == classify_status(status, [])
+    assert checked.request_method == ("HEAD" if status == 200 else "GET")
+    assert checked.repository_archived is None
+    assessment = assess_strict_results([checked], {})
+    assert assessment.passed == (status == 200)
+    assert strict_exit_code(True, assessment) == (0 if status == 200 else 1)
+    assert calls == [(url, "HEAD")] + ([(url, "GET")] if status == 404 else [])
+
+
+@pytest.mark.parametrize("check_archived", [True, False])
+@pytest.mark.parametrize("method", ["GITHUB_API", "HEAD"])
+def test_f01_github_app_cache_provenance(monkeypatch, tmp_path, check_archived, method):
+    url = "https://github.com/apps/dco"
+    cached = result(
+        url,
+        "manual-verification-required",
+        request_method=method,
+        repository_archived_expected=False,
+        final_url=(
+            "https://api.github.com/repos/apps/dco" if method == "GITHUB_API" else url
+        ),
+    )
+    fresh = result(url, "valid", status=200, request_method="HEAD")
+    checked, calls = run_with_cached_result(
+        monkeypatch,
+        tmp_path,
+        cached=cached,
+        current_expected=False,
+        check_archived=check_archived,
+        fresh=fresh,
+    )
+    assert checked is (fresh if method == "GITHUB_API" else cached)
+    assert len(calls) == (1 if method == "GITHUB_API" else 0)
