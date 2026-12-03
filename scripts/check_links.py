@@ -166,6 +166,7 @@ def repository_coordinates(url: str) -> tuple[str, str] | None:
     parts = [part for part in parsed.path.split("/") if part]
     reserved_routes = {
         "about",
+        "apps",
         "collections",
         "customer-stories",
         "enterprise",
@@ -523,7 +524,8 @@ def cache_result_matches_context(
     result: LinkResult, context: UrlContext, *, check_archived: bool
 ) -> bool:
     if repository_coordinates(result.url) is None:
-        return True
+        # Reject stale repository API results for non-repository URLs.
+        return result.request_method != "GITHUB_API"
     if check_archived:
         return (
             result.request_method == "GITHUB_API"

@@ -515,7 +515,7 @@
 | [PowerShell](https://learn.microsoft.com/en-us/powershell/) | Foundations, Linux and scripting | oss | active |
 | [Prettier](https://prettier.io) | Developer experience and local environments | oss | active |
 | [PrivateBin](https://privatebin.info) | Emerging and experimental tools | oss | needs-review |
-| [Probot DCO](https://probot.github.io/apps/dco) | CI, build and testing | oss | needs-review |
+| [Probot DCO](https://github.com/apps/dco) | CI, build and testing | oss | needs-review |
 | [ProGet](https://inedo.com/proget) | Artifact and package management | unknown | needs-review |
 | [Prometheus](https://prometheus.io) | Monitoring, metrics, logs and tracing | oss | active |
 | [Proxmox Datacenter Manager](https://www.proxmox.com/en/products/proxmox-datacenter-manager/overview) | Virtualization, bare metal and homelab | oss | needs-review |
@@ -565,7 +565,7 @@
 | [Rundeck](https://www.rundeck.com) | Workflow automation and ChatOps | oss | active |
 | [RustFS](https://rustfs.com) | Databases, caching and data infrastructure | oss | needs-review |
 | [Salt](https://saltproject.io) | Configuration management | oss | active |
-| [Sauce Labs Real Device Cloud](https://saucelabs.com/platform/real-device-cloud) | CI, build and testing | unknown | needs-review |
+| [Sauce Labs Real Device Cloud](https://saucelabs.com/products/real-device-cloud) | CI, build and testing | commercial | needs-review |
 | [sbt](https://www.scala-sbt.org) | Containers and image tooling | oss | needs-review |
 | [Scaleway](https://www.scaleway.com/en/) | Cloud platforms and cloud management | commercial | active |
 | [Scalr](https://scalr.com/) | Infrastructure as Code | commercial | active |
@@ -641,19 +641,19 @@
 | [Test Kitchen](https://kitchen.ci) | CI, build and testing | oss | active |
 | [Testcontainers](https://github.com/testcontainers) | CI, build and testing | open-core | needs-review |
 | [Testkube](https://testkube.io) | CI, build and testing | open-core | active |
-| [TestRail](https://www.gurock.com/testrail) | CI, build and testing | unknown | needs-review |
-| [TestRigor](https://testrigor.com) | CI, build and testing | unknown | needs-review |
+| [TestRail](https://www.testrail.com/) | CI, build and testing | commercial | needs-review |
+| [TestRigor](https://testrigor.com) | CI, build and testing | commercial | needs-review |
 | [TFLint](https://github.com/terraform-linters/tflint) | Infrastructure as Code | source-available | active |
 | [Thanos](https://thanos.io) | Monitoring, metrics, logs and tracing | oss | active |
 | [The Linux Command Line](https://linuxcommand.org/tlcl.php) | Foundations, Linux and scripting | documentation | needs-review |
 | [The Linux Documentation Project (TLDP)](https://tldp.org) | Foundations, Linux and scripting | documentation | needs-review |
 | [TiKV](https://tikv.org) | Databases, caching and data infrastructure | oss | needs-review |
 | [Timoni](https://timoni.sh) | Emerging and experimental tools | oss | needs-review |
-| [To Be Continuous](https://to-be-continuous.gitlab.io/doc) | CI, build and testing | documentation | needs-review |
+| [To Be Continuous](https://to-be-continuous.gitlab.io/doc) | CI, build and testing | oss | needs-review |
 | [Tofu Controller](https://flux-iac.github.io/tofu-controller) | CD, GitOps, release and promotion | oss | active |
 | [Toxiproxy](https://github.com/Shopify/toxiproxy) | Chaos and performance engineering | oss | active |
 | [Tracetest](https://tracetest.io) | Monitoring, metrics, logs and tracing | open-core | needs-review |
-| [Travis CI](https://www.travis-ci.com) | CI, build and testing | unknown | needs-review |
+| [Travis CI](https://www.travis-ci.com) | CI, build and testing | commercial | needs-review |
 | [Trendshift](https://trendshift.io) | Documentation, learning and career resources | unknown | needs-review |
 | [Trunk](https://trunk.io/) | CI, build and testing | commercial | active |
 | [tty-share](https://tty-share.com) | Emerging and experimental tools | oss | needs-review |
@@ -698,7 +698,7 @@
 | [Xata](https://xata.io) | Databases, caching and data infrastructure | unknown | needs-review |
 | [XCP-ng](https://xcp-ng.org/) | Virtualization, bare metal and homelab | oss | active |
 | [xh](https://github.com/ducaale/xh) | Foundations, Linux and scripting | oss | active |
-| [Xray](https://www.getxray.app) | CI, build and testing | unknown | needs-review |
+| [Xray](https://www.getxray.app) | CI, build and testing | commercial | needs-review |
 | [yamllint](https://github.com/adrienverge/yamllint) | Developer experience and local environments | oss | active |
 | [YamlQL](https://github.com/AKSarav/YamlQL) | Emerging and experimental tools | oss | needs-review |
 | [Yarn](https://yarnpkg.com/) | Artifact and package management | oss | active |

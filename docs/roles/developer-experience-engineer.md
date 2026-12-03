@@ -168,7 +168,7 @@
 | [Port](https://www.port.io/) | Platform engineering and internal developer platforms | commercial | active |
 | [Postman](https://www.postman.com/product/) | Developer experience and local environments | commercial | active |
 | [Prettier](https://prettier.io) | Developer experience and local environments | oss | active |
-| [Probot DCO](https://probot.github.io/apps/dco) | CI, build and testing | oss | needs-review |
+| [Probot DCO](https://github.com/apps/dco) | CI, build and testing | oss | needs-review |
 | [PSScriptAnalyzer](https://www.powershellgallery.com/packages/PSScriptAnalyzer/) | Developer experience and local environments, CI, build and testing | oss | active |
 | [PyCharm](https://www.jetbrains.com/pycharm) | Developer experience and local environments | unknown | needs-review |
 | [pytest](https://docs.pytest.org/en/stable) | CI, build and testing | oss | active |
@@ -182,7 +182,7 @@
 | [RTK AI](https://www.rtk-ai.app) | Developer experience and local environments | unknown | needs-review |
 | [Ruff](https://docs.astral.sh/ruff) | Developer experience and local environments | oss | active |
 | [Rundeck](https://www.rundeck.com) | Workflow automation and ChatOps | oss | active |
-| [Sauce Labs Real Device Cloud](https://saucelabs.com/platform/real-device-cloud) | CI, build and testing | unknown | needs-review |
+| [Sauce Labs Real Device Cloud](https://saucelabs.com/products/real-device-cloud) | CI, build and testing | commercial | needs-review |
 | [Schemathesis](https://schemathesis.readthedocs.io/en/stable/) | CI, build and testing | oss | active |
 | [Scrapling](https://scrapling.readthedocs.io/en/latest) | Developer experience and local environments | oss | needs-review |
 | [Selenium](https://www.selenium.dev) | CI, build and testing | oss | active |
@@ -208,10 +208,10 @@
 | [Test Kitchen](https://kitchen.ci) | CI, build and testing | oss | active |
 | [Testcontainers](https://github.com/testcontainers) | CI, build and testing | open-core | needs-review |
 | [Testkube](https://testkube.io) | CI, build and testing | open-core | active |
-| [TestRail](https://www.gurock.com/testrail) | CI, build and testing | unknown | needs-review |
-| [TestRigor](https://testrigor.com) | CI, build and testing | unknown | needs-review |
-| [To Be Continuous](https://to-be-continuous.gitlab.io/doc) | CI, build and testing | documentation | needs-review |
-| [Travis CI](https://www.travis-ci.com) | CI, build and testing | unknown | needs-review |
+| [TestRail](https://www.testrail.com/) | CI, build and testing | commercial | needs-review |
+| [TestRigor](https://testrigor.com) | CI, build and testing | commercial | needs-review |
+| [To Be Continuous](https://to-be-continuous.gitlab.io/doc) | CI, build and testing | oss | needs-review |
+| [Travis CI](https://www.travis-ci.com) | CI, build and testing | commercial | needs-review |
 | [tunnelto.dev](https://tunnelto.dev) | Developer experience and local environments | unknown | needs-review |
 | [Understand Anything](https://understand-anything.com) | Developer experience and local environments | unknown | needs-review |
 | [validate-dependabot](https://github.com/marocchino/validate-dependabot) | CI, build and testing | oss | needs-review |
@@ -229,7 +229,7 @@
 | [Windsurf](https://windsurf.com) | Developer experience and local environments | open-core | needs-review |
 | [Wine](https://www.winehq.org) | Developer experience and local environments | oss | needs-review |
 | [Woodpecker CI](https://woodpecker-ci.org) | CI, build and testing | oss | active |
-| [Xray](https://www.getxray.app) | CI, build and testing | unknown | needs-review |
+| [Xray](https://www.getxray.app) | CI, build and testing | commercial | needs-review |
 | [yamllint](https://github.com/adrienverge/yamllint) | Developer experience and local environments | oss | active |
 | [Yazi](https://yazi-rs.github.io) | Developer experience and local environments | oss | needs-review |
 | [Zed](https://zed.dev/) | Developer experience and local environments | oss | active |

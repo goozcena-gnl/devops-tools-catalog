@@ -127,7 +127,7 @@
 | [Plumber](https://getplumber.io) | Software supply-chain security, CI, build and testing | oss | active |
 | [Porter](https://github.com/porter-dev) | CD, GitOps, release and promotion | unknown | needs-review |
 | [pre-commit](https://pre-commit.com) | Software supply-chain security | oss | active |
-| [Probot DCO](https://probot.github.io/apps/dco) | CI, build and testing | oss | needs-review |
+| [Probot DCO](https://github.com/apps/dco) | CI, build and testing | oss | needs-review |
 | [ProGet](https://inedo.com/proget) | Artifact and package management | unknown | needs-review |
 | [Pulp](https://pulpproject.org/) | Artifact and package management | oss | active |
 | [pytest](https://docs.pytest.org/en/stable) | CI, build and testing | oss | active |
@@ -138,7 +138,7 @@
 | [Renovate](https://www.mend.io/renovate) | Developer experience and local environments, Software supply-chain security | oss | active |
 | [Review Flow](https://dgouron.github.io/review-flow) | CI, build and testing | oss | needs-review |
 | [RustSec Advisory Database](https://rustsec.org/) | Software supply-chain security | documentation | active |
-| [Sauce Labs Real Device Cloud](https://saucelabs.com/platform/real-device-cloud) | CI, build and testing | unknown | needs-review |
+| [Sauce Labs Real Device Cloud](https://saucelabs.com/products/real-device-cloud) | CI, build and testing | commercial | needs-review |
 | [sccache](https://github.com/mozilla/sccache) | CI, build and testing | oss | active |
 | [Schemathesis](https://schemathesis.readthedocs.io/en/stable/) | CI, build and testing | oss | active |
 | [Selenium](https://www.selenium.dev) | CI, build and testing | oss | active |
@@ -154,12 +154,12 @@
 | [Test Kitchen](https://kitchen.ci) | CI, build and testing | oss | active |
 | [Testcontainers](https://github.com/testcontainers) | CI, build and testing | open-core | needs-review |
 | [Testkube](https://testkube.io) | CI, build and testing | open-core | active |
-| [TestRail](https://www.gurock.com/testrail) | CI, build and testing | unknown | needs-review |
-| [TestRigor](https://testrigor.com) | CI, build and testing | unknown | needs-review |
+| [TestRail](https://www.testrail.com/) | CI, build and testing | commercial | needs-review |
+| [TestRigor](https://testrigor.com) | CI, build and testing | commercial | needs-review |
 | [The Update Framework](https://theupdateframework.io/) | Software supply-chain security | oss | active |
-| [To Be Continuous](https://to-be-continuous.gitlab.io/doc) | CI, build and testing | documentation | needs-review |
+| [To Be Continuous](https://to-be-continuous.gitlab.io/doc) | CI, build and testing | oss | needs-review |
 | [Tofu Controller](https://flux-iac.github.io/tofu-controller) | CD, GitOps, release and promotion | oss | active |
-| [Travis CI](https://www.travis-ci.com) | CI, build and testing | unknown | needs-review |
+| [Travis CI](https://www.travis-ci.com) | CI, build and testing | commercial | needs-review |
 | [Trunk](https://trunk.io/) | CI, build and testing | commercial | active |
 | [Uncloud](https://uncloud.run) | CD, GitOps, release and promotion | oss | active |
 | [validate-dependabot](https://github.com/marocchino/validate-dependabot) | CI, build and testing | oss | needs-review |
@@ -169,7 +169,7 @@
 | [Weaveworks GitOps](https://docs.gitops.weaveworks.org) | CD, GitOps, release and promotion | oss | needs-review |
 | [webpack](https://webpack.js.org/) | CI, build and testing | oss | active |
 | [Woodpecker CI](https://woodpecker-ci.org) | CI, build and testing | oss | active |
-| [Xray](https://www.getxray.app) | CI, build and testing | unknown | needs-review |
+| [Xray](https://www.getxray.app) | CI, build and testing | commercial | needs-review |
 | [Yarn](https://yarnpkg.com/) | Artifact and package management | oss | active |
 | [Yoke](https://yokecd.github.io/) | CD, GitOps, release and promotion | oss | active |
 

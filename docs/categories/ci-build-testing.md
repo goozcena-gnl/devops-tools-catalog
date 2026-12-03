@@ -1139,7 +1139,7 @@ DCO checks for GitHub pull requests.
 
 - You use a CLA instead or DCO isn't a legal requirement.
 
-[Official site](https://probot.github.io/apps/dco) · [Source repository](https://github.com/probot/dco)
+[Official site](https://github.com/apps/dco) · [Documentation](https://github.com/dcoapp/app/blob/main/docs/deploy.md) · [Source repository](https://github.com/dcoapp/app)
 
 ### PSScriptAnalyzer
 
@@ -1225,7 +1225,7 @@ Red Hat-supported, Operator-delivered CI/CD distribution for OpenShift built fro
 **Model:** Oss<br>
 **Status:** Needs Review
 
-GitHub pull request review workflow visualization and management tool.
+Automates Claude Code-assisted reviews for GitHub pull requests and GitLab merge requests, with a dashboard and follow-up reviews.
 
 **Use when**
 
@@ -1235,13 +1235,13 @@ GitHub pull request review workflow visualization and management tool.
 
 - Your team is small enough that PR reviews don't bottleneck.
 
-[Official site](https://dgouron.github.io/review-flow) · [Source repository](https://github.com/dgouron/review-flow)
+[Official site](https://dgouron.github.io/review-flow) · [Documentation](https://dgouron.github.io/review-flow/) · [Source repository](https://github.com/dgouron/review-flow)
 
 ### Sauce Labs Real Device Cloud
 
 **Categories:** CI, build and testing<br>
 **Roles:** DevOps Engineer, Developer Experience Engineer, Release Engineer<br>
-**Model:** Unknown<br>
+**Model:** Commercial<br>
 **Status:** Needs Review
 
 Mobile app testing on a wide range of real devices.
@@ -1254,7 +1254,7 @@ Mobile app testing on a wide range of real devices.
 
 - A smaller, cheaper device cloud meets your coverage needs.
 
-[Official site](https://saucelabs.com/platform/real-device-cloud)
+[Official site](https://saucelabs.com/products/real-device-cloud) · [Documentation](https://docs.saucelabs.com/mobile-apps/automated-testing/appium/real-devices/)
 
 ### sccache
 
@@ -1495,7 +1495,7 @@ Kubernetes-native test orchestration product with a standalone public agent, mix
 
 **Categories:** CI, build and testing<br>
 **Roles:** DevOps Engineer, Developer Experience Engineer, Release Engineer<br>
-**Model:** Unknown<br>
+**Model:** Commercial<br>
 **Status:** Needs Review
 
 Test case management platform.
@@ -1508,13 +1508,13 @@ Test case management platform.
 
 - Your team is small and test plans in code/wiki suffice.
 
-[Official site](https://www.gurock.com/testrail)
+[Official site](https://www.testrail.com/)
 
 ### TestRigor
 
 **Categories:** CI, build and testing<br>
 **Roles:** DevOps Engineer, Developer Experience Engineer, Release Engineer<br>
-**Model:** Unknown<br>
+**Model:** Commercial<br>
 **Status:** Needs Review
 
 AI-powered end-to-end testing platform.
@@ -1527,13 +1527,13 @@ AI-powered end-to-end testing platform.
 
 - You need fine-grained control or want to avoid vendor lock-in on AI-generated tests.
 
-[Official site](https://testrigor.com)
+[Official site](https://testrigor.com) · [Documentation](https://testrigor.com/docs/)
 
 ### To Be Continuous
 
 **Categories:** CI, build and testing<br>
 **Roles:** DevOps Engineer, Developer Experience Engineer, Release Engineer<br>
-**Model:** Documentation<br>
+**Model:** Oss<br>
 **Status:** Needs Review
 
 Modular GitLab CI template ecosystem for standardizing and accelerating professional pipelines.
@@ -1546,16 +1546,16 @@ Modular GitLab CI template ecosystem for standardizing and accelerating professi
 
 - Consider alternatives until primary-source, licence, and maintenance verification is complete for your risk profile.
 
-[Official site](https://to-be-continuous.gitlab.io/doc)
+[Official site](https://to-be-continuous.gitlab.io/doc) · [Documentation](https://to-be-continuous.gitlab.io/doc/usage/)
 
 ### Travis CI
 
 **Categories:** CI, build and testing<br>
 **Roles:** DevOps Engineer, Developer Experience Engineer, Release Engineer<br>
-**Model:** Unknown<br>
+**Model:** Commercial<br>
 **Status:** Needs Review
 
-CI/CD service for GitHub.
+Hosted CI/CD service with build plans and a separate Travis CI Server offering for private infrastructure.
 
 **Use when**
 
@@ -1565,7 +1565,7 @@ CI/CD service for GitHub.
 
 - * You need enterprise features or high reliability; Travis CI has declined in popularity and investment.
 
-[Official site](https://www.travis-ci.com)
+[Official site](https://www.travis-ci.com) · [Documentation](https://docs.travis-ci.com/user/tutorials/tutorials-overview/)
 
 ### Trunk
 
@@ -1593,7 +1593,7 @@ Developer workflow platform for code checks, flaky-test management, and merge au
 **Model:** Oss<br>
 **Status:** Needs Review
 
-GitHub Action that validates `dependabot.yml` against the official Dependabot schema before merge.
+GitHub Action that checks dependabot.yml against the upstream JSON Schema, with some Dependabot-specific validations outside its scope.
 
 **Use when**
 
@@ -1603,7 +1603,7 @@ GitHub Action that validates `dependabot.yml` against the official Dependabot sc
 
 - Consider alternatives until primary-source, licence, and maintenance verification is complete for your risk profile.
 
-[Source repository](https://github.com/marocchino/validate-dependabot)
+[Documentation](https://github.com/marocchino/validate-dependabot#readme) · [Source repository](https://github.com/marocchino/validate-dependabot)
 
 ### Vitest
 
@@ -1668,7 +1668,7 @@ Apache-2.0 self-hosted CI/CD engine with a server and agents, forge integration 
 
 **Categories:** CI, build and testing<br>
 **Roles:** DevOps Engineer, Developer Experience Engineer, Release Engineer<br>
-**Model:** Unknown<br>
+**Model:** Commercial<br>
 **Status:** Needs Review
 
 Test management for Jira (manual + automated tests).

@@ -202,7 +202,7 @@
 - [Plumber](https://getplumber.io) — CI/CD security scanner that analyzes GitHub Actions and GitLab pipelines and reports a graded security posture.
 - [Pluralith](https://www.pluralith.com) — Terraform plan and state diagramming CLI with a separately accessed UI/API; service licensing and current CLI maintenance still require verification.
 - [pre-commit](https://pre-commit.com) — Multi-language Git hook framework using declarative configuration and managed hook environments for repeatable local or CI checks.
-- [Probot DCO](https://probot.github.io/apps/dco) — DCO checks for GitHub pull requests.
+- [Probot DCO](https://github.com/apps/dco) — DCO checks for GitHub pull requests.
 - [ProGet](https://inedo.com/proget) — Universal package manager for DevOps and CI/CD.
 - [Promptfoo](https://www.promptfoo.dev) — MIT-licensed CLI for LLM regression evaluation and red-team testing in CI; generation, grading, sharing and telemetry may use external services.
 - [Pulp](https://pulpproject.org/) — Repository platform for managing and distributing software packages and other content types through plugins.
@@ -215,8 +215,8 @@
 - [Ray](https://www.ray.io/) — Apache-licensed distributed computing framework and AI compute engine for scaling Python and machine-learning workloads.
 - [Red Hat OpenShift Pipelines](https://www.redhat.com/en/technologies/cloud-computing/openshift/pipelines) — Red Hat-supported, Operator-delivered CI/CD distribution for OpenShift built from Tekton components and included with an OpenShift subscription.
 - [reShapr](https://reshapr.io) — No-code MCP server that translates existing REST, GraphQL, and gRPC APIs into MCP endpoints with security controls and flexible deployment (Apache-2.0).
-- [Review Flow](https://dgouron.github.io/review-flow) — GitHub pull request review workflow visualization and management tool.
-- [Sauce Labs Real Device Cloud](https://saucelabs.com/platform/real-device-cloud) — Mobile app testing on a wide range of real devices.
+- [Review Flow](https://dgouron.github.io/review-flow) — Automates Claude Code-assisted reviews for GitHub pull requests and GitLab merge requests, with a dashboard and follow-up reviews.
+- [Sauce Labs Real Device Cloud](https://saucelabs.com/products/real-device-cloud) — Mobile app testing on a wide range of real devices.
 - [sbt](https://www.scala-sbt.org) — Interactive build tool for Scala, Java, and other JVM projects.
 - [Scalr](https://scalr.com/) — Commercial Terraform/OpenTofu remote operations platform for central runs, state, policy and drift detection, with optional private run agents.
 - [sccache](https://github.com/mozilla/sccache) — Compiler cache supporting local and remote storage backends.
@@ -249,14 +249,14 @@
 - [Test Kitchen](https://kitchen.ci) — Ruby integration testing framework that provisions and verifies infrastructure code on isolated test targets.
 - [Testcontainers](https://github.com/testcontainers) — Multi-language libraries for integration testing with disposable containers; language libraries and paid cloud offerings have separate licences.
 - [Testkube](https://testkube.io) — Kubernetes-native test orchestration product with a standalone public agent, mixed MIT and Testkube Community License code, and a commercial control plane.
-- [TestRail](https://www.gurock.com/testrail) — Test case management platform.
+- [TestRail](https://www.testrail.com/) — Test case management platform.
 - [TestRigor](https://testrigor.com) — AI-powered end-to-end testing platform.
 - [The Update Framework](https://theupdateframework.io/) — CNCF framework and specification for securing software update metadata against repository and signing-key compromise.
 - [To Be Continuous](https://to-be-continuous.gitlab.io/doc) — Modular GitLab CI template ecosystem for standardizing and accelerating professional pipelines.
-- [Travis CI](https://www.travis-ci.com) — CI/CD service for GitHub.
+- [Travis CI](https://www.travis-ci.com) — Hosted CI/CD service with build plans and a separate Travis CI Server offering for private infrastructure.
 - [Trunk](https://trunk.io/) — Developer workflow platform for code checks, flaky-test management, and merge automation.
 - [Upjet](https://github.com/crossplane/upjet) — Code generation and controller runtime for building Crossplane providers from Terraform providers.
-- [validate-dependabot](https://github.com/marocchino/validate-dependabot) — GitHub Action that validates `dependabot.yml` against the official Dependabot schema before merge.
+- [validate-dependabot](https://github.com/marocchino/validate-dependabot) — GitHub Action that checks dependabot.yml against the upstream JSON Schema, with some Dependabot-specific validations outside its scope.
 - [Vercel](https://vercel.com/) — Managed web application platform providing Git-based builds, preview deployments, production hosting, and serverless infrastructure.
 - [VictoriaMetrics MCP server](https://github.com/VictoriaMetrics/mcp-victoriametrics) — Model Context Protocol server that exposes VictoriaMetrics observability operations to compatible AI clients.
 - [Vitest](https://vitest.dev) — Vite-native JavaScript and TypeScript test runner with component, watch and optional browser testing modes.
