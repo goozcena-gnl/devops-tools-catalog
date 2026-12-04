@@ -191,7 +191,7 @@
 | [Shuffle Automation](https://shuffler.io) | Application and cloud security | oss | needs-review |
 | [SkillSpector](https://github.com/NVIDIA/SkillSpector) | Application and cloud security | oss | needs-review |
 | [SLSA](https://slsa.dev) | Application and cloud security | documentation | needs-review |
-| [slsa-verifier](https://github.com/slsa-framework/slsa-verifier) | Application and cloud security | oss | needs-review |
+| [slsa-verifier](https://github.com/slsa-framework/slsa-verifier) | Application and cloud security | oss (recorded; not a licence attestation) | archived (review required) — Verify SLSA provenance and attestations for artifacts, images, and packages. |
 | [Snipe-IT](https://snipeitapp.com/) | Policy, governance and compliance | open-core | active |
 | [Snort](https://www.snort.org) | Application and cloud security | oss | needs-review |
 | [Snyk](https://snyk.io) | Application and cloud security | commercial | active |
