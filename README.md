@@ -17,15 +17,15 @@ The DevOps ecosystem changes faster than a static list can safely represent: pro
 
 | Measure | Current value |
 |---|---:|
-| Canonical tool and resource records | **1,425** |
+| Canonical tool and resource records | **1,426** |
 | Categories | **30** |
 | Engineering roles | **13** |
 | Lifecycle stages | **12** |
 | Records not flagged for review | **895** |
-| Records requiring review | **530** |
-| Deprecated, archived, or historical records | **16** |
-| Archived source repositories | **17** |
-| Most recent recorded verification date | **2026-11-26** |
+| Records requiring review | **531** |
+| Deprecated, archived, or historical records | **17** |
+| Archived source repositories | **18** |
+| Most recent recorded verification date | **2026-12-04** |
 
 Review debt is deliberate and actionable; it is not hidden to improve the numbers. A record marked `needs-review` is useful discovery context, not a verified recommendation.
 
@@ -110,7 +110,7 @@ needs_review: false
 | [Chaos and performance engineering](docs/categories/chaos-performance-engineering.md) | 25 |
 | [Application and cloud security](docs/categories/application-cloud-security.md) | 186 |
 | [IAM, secrets and certificate management](docs/categories/iam-secrets-certificates.md) | 44 |
-| [Software supply-chain security](docs/categories/software-supply-chain-security.md) | 21 |
+| [Software supply-chain security](docs/categories/software-supply-chain-security.md) | 22 |
 | [Policy, governance and compliance](docs/categories/policy-governance-compliance.md) | 5 |
 | [FinOps and sustainability](docs/categories/finops-sustainability.md) | 32 |
 | [Databases, caching and data infrastructure](docs/categories/databases-caching-data-infrastructure.md) | 30 |
@@ -133,7 +133,7 @@ needs_review: false
 
 | Model | Meaning | Records |
 |---|---|---:|
-| `oss` | Source claims an OSI-approved licence; verify SPDX before adoption. | 932 |
+| `oss` | Source claims an OSI-approved licence; verify SPDX before adoption. | 933 |
 | `source-available` | Source is visible under a non-OSI or restricted licence. | 31 |
 | `open-core` | OSS/community core with commercial features or service. | 109 |
 | `commercial` | Proprietary commercial product. | 192 |
@@ -148,7 +148,7 @@ needs_review: false
 | `active` | Maintained according to recorded primary-source evidence. | 881 |
 | `needs-review` | Imported but not yet fully verified. | 528 |
 | `deprecated` | Superseded or discouraged by its maintainer. | 2 |
-| `archived` | Repository or product is archived. | 11 |
+| `archived` | Repository or product is archived. | 12 |
 | `historical` | Retained for context or migration work. | 3 |
 
 ## Methodology and trust model

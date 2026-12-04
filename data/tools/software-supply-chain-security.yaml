@@ -570,6 +570,43 @@
   - "https://git-scm.com/docs/gitfaq"
   - "https://git-scm.com/docs/githooks"
   needs_review: false
+- id: slsa-framework-verifier
+  name: SLSA Framework Verifier
+  summary: Command-line tool for evaluating build provenance, source provenance, and Verification Summary Attestations against SLSA controls.
+  repository_url: https://github.com/slsa-framework/verifier
+  repository_archived: false
+  documentation_url: https://github.com/slsa-framework/verifier/blob/f1ac66ded4cc307c169d26b31463e8e425260d46/README.md
+  categories:
+  - software-supply-chain-security
+  subcategories:
+  - Artifact signing and verification
+  roles:
+  - devsecops-engineer
+  - release-engineer
+  lifecycle_stages:
+  - test
+  - secure
+  use_when:
+  - You need to evaluate SLSA attestations against an explicit policy and can require verified signatures and enforce the expected signer or verifier identity.
+  avoid_when:
+  - Your CI gate would treat a content-only PASS as authenticated provenance or accept an unbound identity.
+  - You need drop-in CLI compatibility with the archived verifier or depend on offline verification of legacy keyless DSSE without a validated workflow.
+  deployment_models:
+  - local-cli
+  - ci
+  license_model: oss
+  license_spdx: Apache-2.0
+  maturity: emerging
+  status: needs-review
+  verified_on: '2026-12-04'
+  sources:
+  - https://github.com/slsa-framework/slsa-verifier/blob/a88ca0a4bc9ac1b9ab0e327f627da3df02f472d5/README.md
+  - https://github.com/slsa-framework/verifier/blob/f1ac66ded4cc307c169d26b31463e8e425260d46/README.md
+  - https://github.com/slsa-framework/verifier/blob/f1ac66ded4cc307c169d26b31463e8e425260d46/LICENSE
+  - https://github.com/slsa-framework/verifier/blob/f1ac66ded4cc307c169d26b31463e8e425260d46/docs/builder-registry.md
+  - https://github.com/slsa-framework/verifier/blob/f1ac66ded4cc307c169d26b31463e8e425260d46/docs/verifier-registry.md
+  - https://github.com/slsa-framework/verifier/releases/tag/v0.1.2
+  needs_review: true
 - id: stepsecurity
   name: StepSecurity
   summary: Commercial software supply-chain security platform for GitHub Actions policy, remediation,
