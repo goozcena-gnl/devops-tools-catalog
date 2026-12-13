@@ -2236,6 +2236,43 @@
   sources:
   - legacy:devopstools_final.md#L707
   needs_review: true
+- id: monoscope
+  name: Monoscope
+  summary: OpenTelemetry-native observability platform that stores logs, traces, metrics and full API request and response payloads in your own S3-compatible bucket, with AI-assisted error investigation.
+  official_url: https://monoscopehq.com
+  repository_url: https://github.com/monoscope-tech/monoscope
+  categories:
+  - monitoring-metrics-logs-tracing
+  subcategories:
+  - Visualization, Metrics, and Tracing
+  roles:
+  - devops-engineer
+  - site-reliability-engineer
+  - observability-engineer
+  lifecycle_stages:
+  - operate
+  - monitor
+  use_when:
+  - You want self-hosted or managed logs, traces, metrics and unsampled API payloads in object storage you control, queryable with KQL or SQL.
+  avoid_when:
+  - You cannot accept AGPL-3.0 terms for a self-hosted deployment or need only infrastructure metrics.
+  deployment_models: []
+  license_model: oss
+  maturity: growing
+  status: active
+  alternatives: []
+  tags: []
+  verified_on: '2026-12-13'
+  documentation_url: https://monoscopehq.com/docs/
+  repository_archived: false
+  license_spdx: AGPL-3.0
+  commercial_offering: true
+  sources:
+  - https://github.com/monoscope-tech/monoscope
+  - https://github.com/monoscope-tech/monoscope/blob/master/LICENSE
+  - https://github.com/monoscope-tech/monoscope/releases
+  - https://monoscopehq.com/docs/
+  needs_review: false
 - id: munin
   name: Munin
   summary: "Network-wide plugin-based monitoring framework with node collection and historical graphs."
