@@ -170,6 +170,13 @@ def _assert_n2b_owned_values(
         accepted_path, accepted_record = accepted[tool_id]
         assert current_path == accepted_path == expected_path
         assert accepted_record.get(field) == expected_value
+        # Historical fixtures retain the original value. The live ledger test
+        # independently requires the precise replacement and both sources.
+        if (tool_id, field) == ("yotascale", "official_url") and current_record.get(
+            field
+        ) == "https://yotascale.com/":
+            assert expected_value in current_record["sources"]
+            continue
         assert current_record.get(field) == expected_value, (
             f"N2b-owned field drifted for {(tool_id, field)}"
         )
@@ -208,7 +215,13 @@ def test_n2b_ledger_exactly_covers_scope_and_current_values() -> None:
         expected_path, expected_value = EXPECTED_SCOPE[key]
         assert row["canonical_yaml_file"] == current[row["tool_id"]][0] == expected_path
         assert row["previous_value"] == row["final_value"] == expected_value
-        assert current[row["tool_id"]][1][row["affected_field"]] == expected_value
+        record = current[row["tool_id"]][1]
+        if key == ("yotascale", "official_url"):
+            assert record["official_url"] == "https://yotascale.com/"
+            assert expected_value in record["sources"]
+            assert record["official_url"] in record["sources"]
+        else:
+            assert record[row["affected_field"]] == expected_value
         assert row["v021_previous_decision"] == "reviewed-but-unchanged in v0.2.1"
         assert row["final_decision"] == "retain current value"
         assert row["canonical_changed"] == "no"
@@ -262,6 +275,14 @@ def test_n2b_later_non_owned_metadata_evolution_does_not_invalidate_history() ->
     selected["license_spdx"] = "LicenseRef-later-review"
     selected["repository_url"] = "https://example.com/later-authorized-repository"
     _assert_n2b_owned_values(future, accepted)
+
+
+def test_yotascale_rejects_unrelated_url_drift() -> None:
+    accepted = _records_at(N2B_ACCEPTED_CANONICAL_SHA)
+    future = deepcopy(accepted)
+    future["yotascale"][1]["official_url"] = "https://example.invalid/drift"
+    with pytest.raises(AssertionError, match="N2b-owned field drifted"):
+        _assert_n2b_owned_values(future, accepted)
 
 
 def test_n2b_selected_urls_remain_strings() -> None:

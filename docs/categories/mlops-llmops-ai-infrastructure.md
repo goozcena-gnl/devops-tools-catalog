@@ -397,7 +397,8 @@ Docker Hub's discovery catalog for container-packaged MCP servers; it is distinc
 **Categories:** MLOps, LLMOps and AI infrastructure<br>
 **Roles:** Cloud Engineer, Platform Engineer, MLOps and AI Infrastructure Engineer<br>
 **Model:** Oss<br>
-**Status:** Active
+**Status:** Needs Review<br>
+**Repository:** Archived
 
 Docker CLI plugin and gateway for discovering, running, and routing MCP servers in containers.
 

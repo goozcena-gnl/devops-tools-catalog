@@ -138,7 +138,7 @@ Tracks /etc configuration and metadata in a version-control system, with Git as 
 
 - You're already managing all configs declaratively via IaC/CM tools.
 
-[Official site](https://etckeeper.branchable.com) · [Source repository](https://git.joeyh.name/index.cgi/etckeeper.git)
+[Official site](https://etckeeper.branchable.com) · [Documentation](https://etckeeper.branchable.com/install/)
 
 ### Juju
 

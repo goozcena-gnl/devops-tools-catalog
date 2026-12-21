@@ -3034,8 +3034,10 @@ Supply-chain Levels for Software Artifacts: a framework and set of standards for
 
 **Categories:** Application and cloud security<br>
 **Roles:** DevSecOps Engineer, Cloud Security Engineer<br>
-**Model:** Oss<br>
-**Status:** Needs Review
+**Model:** Oss (recorded; not a licence attestation)<br>
+**Status:** Archived<br>
+**Review:** Required<br>
+**Repository:** Archived
 
 Verify SLSA provenance and attestations for artifacts, images, and packages.
 

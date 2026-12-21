@@ -59,7 +59,7 @@
 - [Vultr](https://www.vultr.com) — Commercial public cloud platform for virtual machines, bare metal, GPU compute, managed Kubernetes, storage, networking, and databases.
 - [Wozz](https://github.com/WozzHQ/wozz) — Open-source GitHub Action and CLI for detecting Kubernetes resource-cost increases and overprovisioned workloads.
 - [Xosphere](https://www.xosphere.io) — Commercial Xosphere IQ cloud and AI optimization platform combining SpotIQ compute automation, ClusterIQ Kubernetes scaling and TokenIQ AI-cost analysis.
-- [Yotascale](https://www.yotascale.com) — Former Yotascale FinOps platform now identified by its original vendor site as acquired by CoreStack; standalone product identity needs review.
+- [Yotascale](https://yotascale.com/) — Former Yotascale FinOps platform now identified by its original vendor site as acquired by CoreStack; standalone product identity needs review.
 - [Zesty](https://zesty.co) — Commercial Zesty cloud optimization platform covering Kubernetes resource efficiency and AWS or Azure compute commitment management.
 
 [Back to catalogue](../../README.md)

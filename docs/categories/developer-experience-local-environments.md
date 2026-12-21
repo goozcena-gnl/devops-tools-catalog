@@ -1761,7 +1761,8 @@ Source-available development workspace for parallel coding-agent sessions and Gi
 **Categories:** Developer experience and local environments<br>
 **Roles:** DevOps Engineer, Developer Experience Engineer<br>
 **Model:** Open Core<br>
-**Status:** Needs Review
+**Status:** Needs Review<br>
+**Repository:** Archived
 
 Self-hosted AI coding assistant from TabbyML with a code completion server and IDE extensions, including separately licensed Enterprise components.
 

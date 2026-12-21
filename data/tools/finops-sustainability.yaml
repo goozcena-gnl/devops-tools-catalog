@@ -861,7 +861,7 @@
 - id: yotascale
   name: Yotascale
   summary: "Former Yotascale FinOps platform now identified by its original vendor site as acquired by CoreStack; standalone product identity needs review."
-  official_url: https://www.yotascale.com
+  official_url: https://yotascale.com/
   categories:
   - finops-sustainability
   subcategories:
@@ -887,6 +887,7 @@
   - legacy:5_Monitoring-Observability/README.md#L95
   - legacy:devopstools_final.md#L810
   - "https://yotascale.com/"
+  - https://www.yotascale.com
   needs_review: true
 - id: zesty
   name: Zesty

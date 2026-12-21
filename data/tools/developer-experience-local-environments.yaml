@@ -2647,6 +2647,7 @@
     including separately licensed Enterprise components.
   official_url: https://www.tabbyml.com
   repository_url: https://github.com/TabbyML/tabby
+  repository_archived: true
   documentation_url: https://tabby.tabbyml.com/docs/welcome/
   categories:
   - developer-experience-local-environments
@@ -2681,6 +2682,7 @@
   - https://tabby.tabbyml.com/docs/welcome/
   - https://tabby.tabbyml.com/docs/administration/license/
   - https://tabby.tabbyml.com/terms/
+  - https://api.github.com/repos/TabbyML/tabby
   needs_review: true
 - id: tabby-terminal
   name: Tabby (Terminal)

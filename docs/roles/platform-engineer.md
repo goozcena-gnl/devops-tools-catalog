@@ -155,7 +155,7 @@
 | [Docker Buildx](https://github.com/docker/buildx) | Containers and image tooling | oss | active |
 | [Docker Compose](https://docs.docker.com/compose/) | Containers and image tooling, Developer experience and local environments | oss | active |
 | [Docker Hub MCP](https://hub.docker.com/mcp) | MLOps, LLMOps and AI infrastructure | unknown | needs-review |
-| [Docker MCP Gateway](https://github.com/docker/mcp-gateway) | MLOps, LLMOps and AI infrastructure | oss | active |
+| [Docker MCP Gateway](https://github.com/docker/mcp-gateway) | MLOps, LLMOps and AI infrastructure | oss | needs-review |
 | [Docker Offload](https://www.docker.com/products/docker-offload) | Containers and image tooling | commercial | active |
 | [Docker Swarm](https://docs.docker.com/engine/swarm) | Kubernetes distributions and operations | unknown | needs-review |
 | [Docmost](https://docmost.com/) | Documentation, learning and career resources | open-core | active |
@@ -611,7 +611,7 @@
 | [YAML](https://yaml.org) | Kubernetes networking, storage and add-ons | oss | needs-review |
 | [YamlQL](https://github.com/AKSarav/YamlQL) | Emerging and experimental tools | oss | needs-review |
 | [Yoke](https://yokecd.github.io/) | CD, GitOps, release and promotion | oss | active |
-| [Yotascale](https://www.yotascale.com) | FinOps and sustainability | unknown | needs-review |
+| [Yotascale](https://yotascale.com/) | FinOps and sustainability | unknown | needs-review |
 | [youki](https://youki-dev.github.io/youki/) | Containers and image tooling | oss | active |
 | [zeropod](https://github.com/ctrox/zeropod) | Kubernetes networking, storage and add-ons | oss | needs-review |
 | [Zesty](https://zesty.co) | FinOps and sustainability | commercial | active |

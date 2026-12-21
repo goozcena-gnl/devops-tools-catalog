@@ -190,7 +190,7 @@
   name: etckeeper
   summary: Tracks /etc configuration and metadata in a version-control system, with Git as the default.
   official_url: https://etckeeper.branchable.com
-  repository_url: https://git.joeyh.name/index.cgi/etckeeper.git
+  documentation_url: https://etckeeper.branchable.com/install/
   categories:
   - configuration-management
   subcategories:
@@ -217,6 +217,8 @@
   - legacy:devopstools_final.md#L198
   - https://etckeeper.branchable.com/README/
   - https://etckeeper.branchable.com/recentchanges/
+  - https://git.joeyh.name/index.cgi/etckeeper.git
+  - https://etckeeper.branchable.com/install/
   needs_review: true
 - id: juju
   name: Juju

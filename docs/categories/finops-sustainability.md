@@ -594,7 +594,7 @@ Former Yotascale FinOps platform now identified by its original vendor site as a
 
 - You require a currently sold standalone Yotascale SKU without verifying migration support, entitlement and product mapping.
 
-[Official site](https://www.yotascale.com)
+[Official site](https://yotascale.com/)
 
 ### Zesty
 

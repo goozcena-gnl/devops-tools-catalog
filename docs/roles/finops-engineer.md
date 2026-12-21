@@ -34,7 +34,7 @@
 | [VegaCloud Inform](https://www.vegacloud.io/products/inform) | FinOps and sustainability | commercial | active |
 | [Wozz](https://github.com/WozzHQ/wozz) | Kubernetes networking, storage and add-ons, FinOps and sustainability | oss | active |
 | [Xosphere](https://www.xosphere.io) | FinOps and sustainability | commercial | active |
-| [Yotascale](https://www.yotascale.com) | FinOps and sustainability | unknown | needs-review |
+| [Yotascale](https://yotascale.com/) | FinOps and sustainability | unknown | needs-review |
 | [Zesty](https://zesty.co) | FinOps and sustainability | commercial | active |
 
 [Back to catalogue](../../README.md)
