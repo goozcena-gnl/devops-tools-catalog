@@ -4667,6 +4667,7 @@
   name: slsa-verifier
   summary: Verify SLSA provenance and attestations for artifacts, images, and packages.
   repository_url: https://github.com/slsa-framework/slsa-verifier
+  repository_archived: true
   categories:
   - application-cloud-security
   subcategories:
@@ -4682,12 +4683,14 @@
   deployment_models: []
   license_model: oss
   maturity: unknown
-  status: needs-review
-  alternatives: []
+  status: archived
+  alternatives:
+  - slsa-framework-verifier
   tags: []
-  verified_on: '2026-08-03'
+  verified_on: '2026-12-04'
   sources:
   - legacy:devopstools_final.md#L909
+  - https://github.com/slsa-framework/slsa-verifier/blob/a88ca0a4bc9ac1b9ab0e327f627da3df02f472d5/README.md
   needs_review: true
 - id: sniffglue
   name: sniffglue

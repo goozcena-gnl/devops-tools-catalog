@@ -210,6 +210,7 @@ AUTHORIZED_CURRENT_PATH_DRIFT = {
 }
 
 AUTHORIZED_CURRENT_URL_DRIFT = {
+    ("etckeeper", "repository_url"): None,
     ("certmate", "repository_url"): "https://github.com/fabriziosalmi/certmate",
     ("gremlin", "repository_url"): None,
     ("komodor", "repository_url"): None,
@@ -488,6 +489,16 @@ def test_n2a_selected_values_remain_typed_strings() -> None:
     result = _records_at(N2A_RESULT_SHA)
     for tool_id, field in EXPECTED_SCOPE:
         assert isinstance(result[tool_id][1][field], str)
+
+
+def test_etckeeper_retains_gitweb_provenance_and_installation_docs() -> None:
+    record = _current_records()["etckeeper"][1]
+    assert "repository_url" not in record
+    assert record["official_url"] == "https://etckeeper.branchable.com"
+    assert record["documentation_url"] == "https://etckeeper.branchable.com/install/"
+    assert "https://git.joeyh.name/index.cgi/etckeeper.git" in record["sources"]
+    assert record["documentation_url"] in record["sources"]
+    assert record["needs_review"] is True
 
 
 def test_n2a_current_state_preserves_owned_decisions() -> None:

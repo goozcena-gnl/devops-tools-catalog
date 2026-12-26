@@ -90,7 +90,7 @@
 | [DigitalOcean](https://www.digitalocean.com) | Cloud platforms and cloud management | commercial | active |
 | [Docker Agent](https://docker.github.io/docker-agent/) | MLOps, LLMOps and AI infrastructure | oss | active |
 | [Docker Hub MCP](https://hub.docker.com/mcp) | MLOps, LLMOps and AI infrastructure | unknown | needs-review |
-| [Docker MCP Gateway](https://github.com/docker/mcp-gateway) | MLOps, LLMOps and AI infrastructure | oss | active |
+| [Docker MCP Gateway](https://github.com/docker/mcp-gateway) | MLOps, LLMOps and AI infrastructure | oss | needs-review |
 | [Docmost](https://docmost.com/) | Documentation, learning and career resources | open-core | active |
 | [Doppler](https://www.doppler.com) | IAM, secrets and certificate management | commercial | active |
 | [dsoxlab](https://github.com/stephrobert/dsoxlab) | Documentation, learning and career resources | documentation | needs-review |
@@ -302,7 +302,7 @@
 | [Xata](https://xata.io) | Databases, caching and data infrastructure | unknown | needs-review |
 | [XCA](https://www.hohnstaedt.de/xca) | IAM, secrets and certificate management | oss | needs-review |
 | [Xosphere](https://www.xosphere.io) | FinOps and sustainability | commercial | active |
-| [Yotascale](https://www.yotascale.com) | FinOps and sustainability | unknown | needs-review |
+| [Yotascale](https://yotascale.com/) | FinOps and sustainability | unknown | needs-review |
 | [Zesty](https://zesty.co) | FinOps and sustainability | commercial | active |
 
 [Back to catalogue](../../README.md)

@@ -719,7 +719,7 @@
   name: Docker MCP Gateway
   summary: Docker CLI plugin and gateway for discovering, running, and routing MCP servers in containers.
   repository_url: https://github.com/docker/mcp-gateway
-  repository_archived: false
+  repository_archived: true
   documentation_url: https://docs.docker.com/ai/mcp-catalog-and-toolkit/mcp-gateway/
   categories:
   - mlops-llmops-ai-infrastructure
@@ -747,7 +747,7 @@
   license_model: oss
   license_spdx: MIT
   maturity: emerging
-  status: active
+  status: needs-review
   alternatives: []
   tags: []
   verified_on: '2026-10-28'
@@ -761,7 +761,7 @@
   - https://github.com/docker/mcp-gateway/blob/7e0f34277c91855ad861eeff536b4fdc77420593/docs/security.md
   - https://github.com/docker/mcp-gateway/blob/7e0f34277c91855ad861eeff536b4fdc77420593/docs/mcp-gateway.md
   - https://docs.docker.com/ai/mcp-catalog-and-toolkit/toolkit/
-  needs_review: false
+  needs_review: true
 - id: docling
   name: Docling
   summary: Document conversion toolkit that extracts structured content for downstream data and AI pipelines.
