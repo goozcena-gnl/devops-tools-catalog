@@ -17,15 +17,15 @@ The DevOps ecosystem changes faster than a static list can safely represent: pro
 
 | Measure | Current value |
 |---|---:|
-| Canonical tool and resource records | **1,426** |
+| Canonical tool and resource records | **1,427** |
 | Categories | **30** |
 | Engineering roles | **13** |
 | Lifecycle stages | **12** |
 | Records not flagged for review | **894** |
-| Records requiring review | **532** |
+| Records requiring review | **533** |
 | Deprecated, archived, or historical records | **17** |
 | Archived source repositories | **20** |
-| Most recent recorded verification date | **2026-12-04** |
+| Most recent recorded verification date | **2026-12-26** |
 
 Review debt is deliberate and actionable; it is not hidden to improve the numbers. A record marked `needs-review` is useful discovery context, not a verified recommendation.
 
@@ -103,7 +103,7 @@ needs_review: false
 | [CD, GitOps, release and promotion](docs/categories/cd-gitops-release-promotion.md) | 36 |
 | [Artifact and package management](docs/categories/artifact-package-management.md) | 21 |
 | [Platform engineering and internal developer platforms](docs/categories/platform-engineering-idp.md) | 13 |
-| [Developer experience and local environments](docs/categories/developer-experience-local-environments.md) | 111 |
+| [Developer experience and local environments](docs/categories/developer-experience-local-environments.md) | 112 |
 | [Monitoring, metrics, logs and tracing](docs/categories/monitoring-metrics-logs-tracing.md) | 100 |
 | [SRE, incident response and on-call](docs/categories/sre-incident-response-on-call.md) | 24 |
 | [Backup, disaster recovery and resilience](docs/categories/backup-disaster-recovery-resilience.md) | 16 |
@@ -136,7 +136,7 @@ needs_review: false
 | `oss` | Source claims an OSI-approved licence; verify SPDX before adoption. | 933 |
 | `source-available` | Source is visible under a non-OSI or restricted licence. | 31 |
 | `open-core` | OSS/community core with commercial features or service. | 109 |
-| `commercial` | Proprietary commercial product. | 192 |
+| `commercial` | Proprietary commercial product. | 193 |
 | `free-saas` | Hosted service with a free offering. | 6 |
 | `documentation` | Learning or documentation resource. | 103 |
 | `unknown` | Reliable licence evidence has not been recorded. | 52 |
@@ -145,7 +145,7 @@ needs_review: false
 
 | Status | Meaning | Records |
 |---|---|---:|
-| `active` | Maintained according to recorded primary-source evidence. | 880 |
+| `active` | Maintained according to recorded primary-source evidence. | 881 |
 | `needs-review` | Imported but not yet fully verified. | 529 |
 | `deprecated` | Superseded or discouraged by its maintainer. | 2 |
 | `archived` | Repository or product is archived. | 12 |
