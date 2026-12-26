@@ -10,13 +10,13 @@ jsonschema-specifications==2025.9.1
 packaging==26.4
 pathspec==1.1.1
 pluggy==1.7.0
-pygments==2.21.0
+pygments==2.21.1
 pytest==9.2.0
-pyyaml==6.0.3
+pyyaml==6.0.5
 rarfile==4.5
 referencing==0.37.0
-rpds-py==2026.9.1
-ruff==0.17.6
+rpds-py==2026.12.2
+ruff==0.17.8
 tomlkit==0.15.3
 trove-classifiers==2026.9.21.13
 typing-extensions==4.16.0
