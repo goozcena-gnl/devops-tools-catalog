@@ -2023,6 +2023,45 @@
   - "https://github.com/microsoft/playwright/releases/tag/v1.64.1"
   - "https://playwright.dev/docs/intro"
   needs_review: false
+- id: prism
+  name: Prism
+  summary: "Checks JSON translation files in CI for missing keys, empty translations and placeholder differences using a local Node.js CLI or GitHub Action."
+  official_url: https://thamaraiselvans2005.github.io/prism/
+  repository_url: https://github.com/ThamaraiselvanS2005/prism
+  documentation_url: https://github.com/ThamaraiselvanS2005/prism/blob/main/docs/TRANSLATION-CI.md
+  categories:
+  - ci-build-testing
+  subcategories:
+  - Translation testing
+  roles:
+  - developer-experience-engineer
+  - release-engineer
+  lifecycle_stages:
+  - test
+  - release
+  use_when:
+  - "You want pull requests to fail on missing or empty translations while leaving identical phrases for human review."
+  - "You need to block placeholder changes with --fail-placeholders and collect a JSON report in CI."
+  avoid_when:
+  - "You need linguistic quality assessment or complete validation of complex ICU messages."
+  - "Your CLI inputs exceed 1 MiB per file or your runner cannot provide Node.js 22 or newer."
+  deployment_models:
+  - local-cli
+  license_model: oss
+  license_spdx: MIT
+  maturity: emerging
+  status: active
+  alternatives: []
+  tags: []
+  verified_on: '2026-12-26'
+  sources:
+  - https://thamaraiselvans2005.github.io/prism/
+  - https://github.com/ThamaraiselvanS2005/prism
+  - https://github.com/ThamaraiselvanS2005/prism/blob/6cf929f1c30f59e7b2e764f211f0cc8452abdb74/LICENSE
+  - https://github.com/ThamaraiselvanS2005/prism/blob/6cf929f1c30f59e7b2e764f211f0cc8452abdb74/docs/TRANSLATION-CI.md
+  - https://github.com/ThamaraiselvanS2005/prism/blob/6cf929f1c30f59e7b2e764f211f0cc8452abdb74/action.yml
+  - https://github.com/ThamaraiselvanS2005/prism/pull/46
+  needs_review: true
 - id: probot-dco
   name: Probot DCO
   summary: DCO checks for GitHub pull requests.
