@@ -17,12 +17,12 @@ The DevOps ecosystem changes faster than a static list can safely represent: pro
 
 | Measure | Current value |
 |---|---:|
-| Canonical tool and resource records | **1,427** |
+| Canonical tool and resource records | **1,428** |
 | Categories | **30** |
 | Engineering roles | **13** |
 | Lifecycle stages | **12** |
 | Records not flagged for review | **894** |
-| Records requiring review | **533** |
+| Records requiring review | **534** |
 | Deprecated, archived, or historical records | **17** |
 | Archived source repositories | **20** |
 | Most recent recorded verification date | **2026-12-26** |
@@ -99,7 +99,7 @@ needs_review: false
 | [Containers and image tooling](docs/categories/containers-image-tooling.md) | 23 |
 | [Kubernetes distributions and operations](docs/categories/kubernetes-distributions-operations.md) | 152 |
 | [Kubernetes networking, storage and add-ons](docs/categories/kubernetes-networking-storage-addons.md) | 137 |
-| [CI, build and testing](docs/categories/ci-build-testing.md) | 87 |
+| [CI, build and testing](docs/categories/ci-build-testing.md) | 88 |
 | [CD, GitOps, release and promotion](docs/categories/cd-gitops-release-promotion.md) | 36 |
 | [Artifact and package management](docs/categories/artifact-package-management.md) | 21 |
 | [Platform engineering and internal developer platforms](docs/categories/platform-engineering-idp.md) | 13 |
@@ -133,7 +133,7 @@ needs_review: false
 
 | Model | Meaning | Records |
 |---|---|---:|
-| `oss` | Source claims an OSI-approved licence; verify SPDX before adoption. | 933 |
+| `oss` | Source claims an OSI-approved licence; verify SPDX before adoption. | 934 |
 | `source-available` | Source is visible under a non-OSI or restricted licence. | 31 |
 | `open-core` | OSS/community core with commercial features or service. | 109 |
 | `commercial` | Proprietary commercial product. | 193 |
@@ -145,7 +145,7 @@ needs_review: false
 
 | Status | Meaning | Records |
 |---|---|---:|
-| `active` | Maintained according to recorded primary-source evidence. | 881 |
+| `active` | Maintained according to recorded primary-source evidence. | 882 |
 | `needs-review` | Imported but not yet fully verified. | 529 |
 | `deprecated` | Superseded or discouraged by its maintainer. | 2 |
 | `archived` | Repository or product is archived. | 12 |
