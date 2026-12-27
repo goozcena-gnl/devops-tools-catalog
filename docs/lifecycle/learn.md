@@ -39,7 +39,7 @@
 - [DevOps Community](https://www.devopscommunity.in) — Community resources and events.
 - [DevOps Exercises](https://github.com/bregman-arie/devops-exercises) — DevOps interview questions and exercises.
 - [DevOps Interview Questions](https://github.com/rohitg00/devops-interview-questions) — Curated DevOps interview questions.
-- [DevOps Projects](https://github.com/ophircloud/DevOps-Projects) — Hands-on DevOps project ideas/roadmap for building a portfolio.
+- [DevOps Projects](https://github.com/ophircloud/DevOps-Projects) — GitHub reports a DMCA access block on this collection of DevOps portfolio project ideas.
 - [DevOps Resources](https://github.com/bregman-arie/devops-resources) — Comprehensive DevOps learning resources.
 - [DevOps'ish](https://devopsish.com/) — Maintained newsletter covering DevOps, cloud-native operations, open source, and related industry developments.
 - [DevOpsCube Kubernetes Tutorials (Beginners)](https://devopscube.com/kubernetes-tutorials-beginners) — Beginner-friendly Kubernetes learning resources.

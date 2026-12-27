@@ -326,7 +326,7 @@
 - [Kubedock](https://github.com/joyrex2001/kubedock) — Minimal Docker API implementation that orchestrates containers on Kubernetes clusters.
 - [KubeEdge](https://kubeedge.io) — Kubernetes-native edge computing framework connecting cloud control planes with edge devices and nodes.
 - [KubeElasti](https://kubeelasti.dev/) — Kubernetes controller and request proxy for scaling HTTP workloads to zero and restoring them on demand.
-- [KubeFlame](https://kubeflame.github.io) — Kubernetes flame graph profiling tool.
+- [KubeFlame](https://kubeflame.github.io) — The linked KubeFlame website source describes Lutho, a Kubernetes resource manager, while the original profiling claim remains unverified.
 - [Kubeflow](https://www.kubeflow.org) — ML workflows on Kubernetes.
 - [KubeGUI](https://kubegui.net) — Open-source standalone desktop client for managing multiple Kubernetes clusters and their resources.
 - [KubeHatch](https://vclusterlabs-experiments.github.io/kubehatch/) — Experimental open-source internal developer portal for provisioning and managing ephemeral vCluster-based Kubernetes environments.

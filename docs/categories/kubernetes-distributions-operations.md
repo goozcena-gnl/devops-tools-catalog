@@ -1682,18 +1682,18 @@ Kubernetes-native edge computing framework connecting cloud control planes with 
 
 **Categories:** Kubernetes distributions and operations<br>
 **Roles:** Platform Engineer, Site Reliability Engineer, Kubernetes Engineer<br>
-**Model:** Oss<br>
+**Model:** Unknown<br>
 **Status:** Needs Review
 
-Kubernetes flame graph profiling tool.
+The linked KubeFlame website source describes Lutho, a Kubernetes resource manager, while the original profiling claim remains unverified.
 
 **Use when**
 
-- You need to profile CPU/memory usage of running pods.
+- You are tracing the original catalogue entry and need to distinguish the KubeFlame site from the Lutho project.
 
 **Consider alternatives when**
 
-- You already have continuous profiling (Pyroscope/Parca) integrated.
+- You need a verified tool for CPU or memory profiling of Kubernetes pods.
 
 [Official site](https://kubeflame.github.io)
 
