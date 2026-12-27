@@ -130,6 +130,55 @@ N1A_CURRENT_STATE_SUPERSESSIONS = {
     ("mcp-server-kubernetes", "needs_review"),
 }
 
+# Wave 23 independently supersedes these *current-state* fields only. Keeping
+# this separate preserves the frozen N1a supersession contract and its exact
+# regression guard in test_deferred_catalogue_corrections.py.
+# Argo CD Agent v0.10.0: Apache-2.0 source, official project/release identity.
+# https://github.com/argoproj-labs/argocd-agent/blob/v0.10.0/LICENSE
+# https://github.com/argoproj-labs/argocd-agent/releases/tag/v0.10.0
+# KubeChecks v3.5.1: MPL-2.0 source and official project/release identity.
+# https://github.com/zapier/kubechecks/blob/v3.5.1/LICENSE
+# https://github.com/zapier/kubechecks/releases/tag/v3.5.1
+WAVE23_CURRENT_STATE_SUPERSESSIONS = {
+    ("argocd-agent", "repository_url"),
+    ("argocd-agent", "license_spdx"),
+    ("argocd-agent", "status"),
+    ("argocd-agent", "needs_review"),
+    ("kubechecks", "repository_url"),
+    ("kubechecks", "license_spdx"),
+    ("kubechecks", "status"),
+    ("kubechecks", "needs_review"),
+}
+
+# Exact values approved by the Wave 23 source/release review, separately
+# pinned so the N1a supersession cannot accept a later unrelated replacement.
+WAVE23_APPROVED_CURRENT_STATE_VALUES: dict[tuple[str, str], str | bool] = {
+    ("argocd-agent", "repository_url"): "https://github.com/argoproj-labs/argocd-agent",
+    ("argocd-agent", "license_spdx"): "Apache-2.0",
+    ("argocd-agent", "status"): "active",
+    ("argocd-agent", "needs_review"): False,
+    ("kubechecks", "repository_url"): "https://github.com/zapier/kubechecks",
+    ("kubechecks", "license_spdx"): "MPL-2.0",
+    ("kubechecks", "status"): "active",
+    ("kubechecks", "needs_review"): False,
+}
+
+
+# Wave 27: Black's primary-source MIT licence was independently verified at
+# the immutable 26.10.1 tag, after the N1a historical checkpoint.
+# https://github.com/psf/black/blob/26.10.1/LICENSE
+# https://github.com/psf/black/blob/26.10.1/pyproject.toml
+# Only these 3 later approved values supersede the N1a *current-state* guard;
+# the pinned N1a historical result and Black's URLs remain protected.
+WAVE27_BLACK_APPROVED_CURRENT_STATE_VALUES: dict[tuple[str, str], str | bool] = {
+    ("black", "license_spdx"): "MIT",
+    ("black", "status"): "active",
+    ("black", "needs_review"): False,
+}
+WAVE27_BLACK_CURRENT_STATE_SUPERSESSIONS = set(
+    WAVE27_BLACK_APPROVED_CURRENT_STATE_VALUES
+)
+
 REQUIRED_LEDGER_COLUMNS = {
     "tool_id",
     "affected_field",
@@ -298,17 +347,42 @@ def _assert_current_n1a_persistence(
         current_record = current[tool_id][1]
         accepted_record = accepted[tool_id][1]
         for field in FORBIDDEN_SELECTED_FIELDS:
-            if (tool_id, field) in N1A_CURRENT_STATE_SUPERSESSIONS:
+            if (tool_id, field) in (
+                N1A_CURRENT_STATE_SUPERSESSIONS
+                | WAVE23_CURRENT_STATE_SUPERSESSIONS
+                | WAVE27_BLACK_CURRENT_STATE_SUPERSESSIONS
+            ):
                 continue
             assert current_record.get(field) == accepted_record.get(field), (
                 f"N1a-protected field drifted for {(tool_id, field)}"
             )
 
     for tool_id, field in EXPECTED_WORK_ITEMS:
-        if (tool_id, field) in N1A_CURRENT_STATE_SUPERSESSIONS:
+        if (tool_id, field) in (
+            N1A_CURRENT_STATE_SUPERSESSIONS | WAVE23_CURRENT_STATE_SUPERSESSIONS
+        ):
             continue
         assert current[tool_id][1].get(field) == accepted[tool_id][1].get(field), (
             f"Accepted N1a decision drifted for {(tool_id, field)}"
+        )
+
+
+def _assert_wave23_approved_current_state(
+    current: dict[str, tuple[str, dict[str, Any]]],
+) -> None:
+    """Pin the eight reviewed current values without rewriting frozen N1a history."""
+    assert set(WAVE23_APPROVED_CURRENT_STATE_VALUES) == (
+        WAVE23_CURRENT_STATE_SUPERSESSIONS
+    )
+    for (
+        tool_id,
+        field,
+    ), approved_value in WAVE23_APPROVED_CURRENT_STATE_VALUES.items():
+        assert tool_id in current, f"Wave 23 reviewed ID missing: {tool_id!r}"
+        actual = current[tool_id][1].get(field)
+        assert approved_value == actual, (
+            f"Wave 23 approved field drifted for {(tool_id, field)}: "
+            f"expected {approved_value!r}, got {actual!r}"
         )
 
 
@@ -422,6 +496,48 @@ def test_wave17_helmfile_supersession_is_bounded() -> None:
     assert current["license_model"] == accepted["license_model"] == "oss"
     assert current["repository_url"] == accepted["repository_url"]
     assert current["official_url"] == accepted["official_url"]
+
+
+def test_wave27_black_current_state_is_exact_and_evidence_scoped() -> None:
+    expected = {
+        ("black", "license_spdx"): "MIT",
+        ("black", "status"): "active",
+        ("black", "needs_review"): False,
+    }
+    assert expected == WAVE27_BLACK_APPROVED_CURRENT_STATE_VALUES
+    assert set(expected) == WAVE27_BLACK_CURRENT_STATE_SUPERSESSIONS
+    assert not (
+        WAVE27_BLACK_CURRENT_STATE_SUPERSESSIONS
+        & (N1A_CURRENT_STATE_SUPERSESSIONS | WAVE23_CURRENT_STATE_SUPERSESSIONS)
+    )
+    assert {field for _, field in expected} <= FORBIDDEN_SELECTED_FIELDS
+
+    # Do not alter or reinterpret the immutable original N1a acceptance.
+    old_black = _records_at(N1A_RESULT_SHA)["black"][1]
+    assert old_black.get("license_spdx") is None
+    assert old_black["status"] == "needs-review"
+    assert old_black["needs_review"] is True
+
+    current = _current_records()
+    current_black = current["black"][1]
+    for (tool_id, field), approved in expected.items():
+        assert tool_id == "black"
+        assert current_black.get(field) == approved, (
+            f"Wave 27 approved Black field drifted: {field}"
+        )
+
+    # Original N1a URL/repository and unrelated guards must remain enforced.
+    approved = _records_at(N1A_RESULT_SHA)
+    candidate = deepcopy(current)
+    candidate["black"][1]["repository_url"] = (
+        "https://example.invalid/not-an-approved-source"
+    )
+    try:
+        _assert_current_n1a_persistence(candidate, approved)
+    except AssertionError as exc:
+        assert "('black', 'repository_url')" in str(exc)
+    else:
+        raise AssertionError("Wave 27 must not weaken the N1a Black repository guard")
 
 
 def test_n1a_unrelated_future_canonical_change_does_not_invalidate_history() -> None:

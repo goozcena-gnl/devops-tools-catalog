@@ -5,6 +5,8 @@
 
 [Back to catalogue](../../README.md)
 
+## Tool records
+
 ### AD Miner
 
 **Categories:** Application and cloud security, IAM, secrets and certificate management<br>
@@ -47,20 +49,20 @@ Self-hosted DNS resolver and filtering service for network-wide blocking and DNS
 
 **Categories:** Application and cloud security<br>
 **Roles:** DevSecOps Engineer, Cloud Security Engineer<br>
-**Model:** Open Core<br>
+**Model:** Commercial<br>
 **Status:** Needs Review
 
-Developer-first security platform covering SAST, SCA, DAST, IaC, container, secrets, and cloud posture scanning.
+Commercial application security platform combining multiple security scanning capabilities with hosted integrations and optional local scanning.
 
 **Use when**
 
-- Use after confirming that the documented capability matches a concrete operational requirement.
+- You need integrated application security checks and can use the appropriate Aikido plan, workspace and supported scanning integrations.
 
 **Consider alternatives when**
 
-- Consider alternatives until primary-source, licence, and maintenance verification is complete for your risk profile.
+- You need an independently operated open-source platform or cannot use the service account and result-sharing workflow required by the selected scanning mode.
 
-[Official site](https://www.aikido.dev)
+[Official site](https://www.aikido.dev) · [Documentation](https://help.aikido.dev/code-scanning/local-code-scanning)
 
 ### Aircrack-ng
 
@@ -411,20 +413,20 @@ Open cybersecurity AI framework for robotics and offensive security workflows, w
 
 **Categories:** Application and cloud security<br>
 **Roles:** DevSecOps Engineer, Cloud Security Engineer<br>
-**Model:** Open Core<br>
+**Model:** Commercial<br>
 **Status:** Needs Review
 
-Managed SaaS platform built on Calico Open Source for networking/security/observability.
+Commercial managed SaaS platform for Kubernetes networking, security and observability, distinct from Calico Open Source and Calico Enterprise.
 
 **Use when**
 
-- You want managed Calico with a dashboard and threat feeds.
+- You need managed Kubernetes network security and observability and can connect supported clusters to the Calico Cloud service.
 
 **Consider alternatives when**
 
-- Calico Open Source already meets your needs.
+- Calico Open Source already meets your requirements, or you need a self-managed control plane rather than the hosted Calico Cloud edition.
 
-[Official site](https://www.calicocloud.io/home)
+[Official site](https://www.calicocloud.io/home) · [Documentation](https://docs.tigera.io/calico-cloud/about/calico-product-editions)
 
 ### Capsule
 
@@ -530,17 +532,17 @@ Active Directory Certificate Services assessment tool for identifying configurat
 **Model:** Oss<br>
 **Status:** Needs Review
 
-Supply chain security auditing tool.
+CLI that audits software supply-chain practices across the development lifecycle against the CIS Software Supply Chain benchmark.
 
 **Use when**
 
-- Audit your CI/CD pipeline against CIS Software Supply Chain benchmarks.
+- You want to identify and prioritize gaps in repository and CI/CD practices against the CIS benchmark.
 
 **Consider alternatives when**
 
-- You only need image vulnerability scanning (use Trivy/Grype).
+- You need compliance certification, SBOM generation, or vulnerability scanning.
 
-[Source repository](https://github.com/aquasecurity/chain-bench)
+[Documentation](https://github.com/aquasecurity/chain-bench/blob/936b65a3576ed5f1bc99bef5d9e7ec513a352de3/README.md) · [Source repository](https://github.com/aquasecurity/chain-bench)
 
 ### Chainguard Containers
 
@@ -893,17 +895,17 @@ Open standard for SBOMs and related software supply chain BOM formats, including
 **Model:** Oss<br>
 **Status:** Needs Review
 
-Kubernetes network policy testing tool.
+Research and experimentation toolkit that explains Kubernetes NetworkPolicy behavior, probes connectivity, and generates network policy tests.
 
 **Use when**
 
-- Verify and debug Kubernetes NetworkPolicy behavior.
+- You want to analyze policy behavior or run connectivity and conformance tests in an authorized Kubernetes test cluster.
 
 **Consider alternatives when**
 
-- You're not actively managing network policies.
+- You need the official Kubernetes Network Policy API or its current upstream verification tooling.
 
-[Source repository](https://github.com/mattfenwick/cyclonus)
+[Documentation](https://github.com/mattfenwick/cyclonus/blob/12f646fbd7d348dedb538e4bb7f076e4d927d7a6/README.md) · [Source repository](https://github.com/mattfenwick/cyclonus)
 
 ### Darkmoon
 
@@ -986,19 +988,20 @@ Identify vulnerable dependencies.
 **Categories:** Application and cloud security<br>
 **Roles:** DevSecOps Engineer, Cloud Security Engineer<br>
 **Model:** Oss<br>
-**Status:** Needs Review
+**Status:** Active
 
-Secrets detection with baseline support (reduce false positives).
+Apache-2.0 repository secret detector using configurable plugins, baselines and manual triage to prevent new credentials entering version control.
 
 **Use when**
 
-- As a pre-commit hook to prevent secret leaks with manageable false-positive rates.
+- You need pre-commit and CI checks with a reviewed secret baseline that helps control false positives.
 
 **Consider alternatives when**
 
-- You need historical repo scanning (use TruffleHog/Gitleaks).
+- You need guaranteed detection of all leaked credentials or verified live validity without additional tools.
+- You require repository-wide secret history triage beyond a configured baseline-only pre-commit process.
 
-[Source repository](https://github.com/Yelp/detect-secrets)
+[Documentation](https://github.com/Yelp/detect-secrets/blob/master/README.md) · [Source repository](https://github.com/Yelp/detect-secrets)
 
 ### DigiCert
 
@@ -1026,17 +1029,18 @@ Vendor-level digital trust identity spanning certificate lifecycle, PKI, signing
 **Model:** Oss<br>
 **Status:** Needs Review
 
-Proxy that restricts access to the Docker socket API.
+HAProxy-based proxy that filters HTTP access to the Docker Engine API by request method and API path while retaining privileged access to the host socket.
 
 **Use when**
 
-- Use after confirming that the documented capability matches a concrete operational requirement.
+- A trusted Docker client needs a narrowly scoped set of API methods and paths on an isolated private Docker network.
 
 **Consider alternatives when**
 
-- Consider alternatives until primary-source, licence, and maintenance verification is complete for your risk profile.
+- The proxy would be reachable from a public network or you require built-in TLS.
+- You cannot tightly control proxy clients or accept its privileged access to the host Docker socket.
 
-[Source repository](https://github.com/Tecnativa/docker-socket-proxy)
+[Documentation](https://github.com/Tecnativa/docker-socket-proxy/blob/1d2966298e83ca5253e1b95b54e9cf6d081855af/README.md) · [Source repository](https://github.com/Tecnativa/docker-socket-proxy)
 
 ### Dockle
 
@@ -1389,17 +1393,17 @@ Anchore open-source vulnerability scanner for supported container images, filesy
 **Model:** Oss<br>
 **Status:** Needs Review
 
-Supply chain graph platform for ingesting SBOMs and metadata to map software relationships and provenance.
+Graph for Understanding Artifact Composition ingests and normalizes SBOMs, attestations, and other software supply-chain metadata into a queryable graph.
 
 **Use when**
 
-- Use after confirming that the documented capability matches a concrete operational requirement.
+- You have supply-chain metadata from multiple sources and want to correlate artifact relationships and provenance for audit or risk analysis.
 
 **Consider alternatives when**
 
-- Consider alternatives until primary-source, licence, and maintenance verification is complete for your risk profile.
+- You need to generate SBOMs or enforce attestation policy at deployment as the primary task.
 
-[Official site](https://guac.sh) · [Source repository](https://github.com/guacsec/guac)
+[Official site](https://guac.sh) · [Documentation](https://github.com/guacsec/guac/blob/af8abdb5e1a4823f7c2afa1b5fddcbba7fc2e98f/README.md) · [Source repository](https://github.com/guacsec/guac)
 
 ### Guardon
 
@@ -1598,17 +1602,17 @@ Password security auditing and recovery tool supporting many hash and encrypted-
 **Model:** Oss<br>
 **Status:** Needs Review
 
-Experimental DevSecOps and NetDevOps automation for K3s with CVE scanning, patching, and hardening.
+Self-hosted Kubernetes and K3s security orchestration with Falco runtime events, Wazuh endpoint data, Ollama-assisted triage, and optional Webex notifications.
 
 **Use when**
 
-- Use after confirming that the documented capability matches a concrete operational requirement.
+- You want to correlate runtime and endpoint alerts and can review AI-generated triage and approve any network policy changes.
 
 **Consider alternatives when**
 
-- Consider alternatives until primary-source, licence, and maintenance verification is complete for your risk profile.
+- You cannot scope the separate integrations' permissions, protect their credentials, or validate the impact of automated actions.
 
-[Source repository](https://github.com/KamouloxPelvis/k-guard)
+[Documentation](https://github.com/KamouloxPelvis/k-guard/blob/bc372a77fb5c5a952add8e01b7945c0c7663c30f/README.md) · [Source repository](https://github.com/KamouloxPelvis/k-guard)
 
 ### k8s Sidecar Secret Forge
 
@@ -1636,17 +1640,17 @@ Kubernetes secret management sidecar.
 **Model:** Oss<br>
 **Status:** Needs Review
 
-Drop-in binary that maps Kubernetes attack paths to cluster-admin escalation, node escape, secret theft, and cloud IAM takeover from within a pod.
+Beta Kubernetes RBAC and attack-path assessment tool with a pod-identity perspective and a separate reviewer mode using read-only cluster permissions.
 
 **Use when**
 
-- Use after confirming that the documented capability matches a concrete operational requirement.
+- You have explicit authorization to assess RBAC exposure and can distinguish the permissions visible to the assessed pod from the scope of read-only reviewer access.
 
 **Consider alternatives when**
 
-- Consider alternatives until primary-source, licence, and maintenance verification is complete for your risk profile.
+- You lack explicit authorization for the cluster assessment or cannot approve and scope the identity and permissions required for the chosen mode.
 
-[Source repository](https://github.com/k8scout/k8scout)
+[Documentation](https://github.com/k8scout/k8scout/blob/f10a87c30d9bcc0d378530e3cdfb475bde3913b1/README.md) · [Source repository](https://github.com/k8scout/k8scout)
 
 ### Kamaji
 
@@ -1960,20 +1964,20 @@ Security proxy for MCP traffic between AI apps and MCP servers (AGPL-3.0).
 
 **Categories:** Application and cloud security<br>
 **Roles:** DevSecOps Engineer, Cloud Security Engineer<br>
-**Model:** Unknown<br>
+**Model:** Oss<br>
 **Status:** Needs Review
 
-AI security scanner with extensive detection rules for application and model risks.
+Open-source AI-focused security scanner for application code, LLM integrations, MCP servers and agentic systems.
 
 **Use when**
 
-- Use after confirming that the documented capability matches a concrete operational requirement.
+- You need a local scanner for code and AI-related security findings and can review the findings and the scanner licence obligations.
 
 **Consider alternatives when**
 
-- Consider alternatives until primary-source, licence, and maintenance verification is complete for your risk profile.
+- You require inline production LLM runtime enforcement, commercial runtime features, or independently validated detection coverage rather than the scoped open-source scanner.
 
-[Official site](https://pantheonsecurity.io)
+[Official site](https://pantheonsecurity.io) · [Documentation](https://github.com/Pantheon-Security/medusa/blob/5f217edf8b09b960a32311982754dd2717a70c9b/README.md) · [Source repository](https://github.com/Pantheon-Security/medusa)
 
 ### Metasploit Framework
 
@@ -2248,17 +2252,17 @@ Kubernetes cluster lifecycle management platform by Sidero Labs; BSL/source-avai
 **Model:** Oss<br>
 **Status:** Needs Review
 
-Policy-based control for cloud-native environments.
+General-purpose Rego policy decision engine for applications and infrastructure integrations.
 
 **Use when**
 
-- Cross-cutting policy enforcement (K8s admission, API auth, Terraform).
+- You want to evaluate policy centrally or alongside a workload and can deploy and test an integration that enforces the returned decisions.
 
 **Consider alternatives when**
 
-- You only need Kubernetes-specific policies (Kyverno may be simpler).
+- You need standalone Kubernetes admission enforcement without a separately deployed and configured integration or controller.
 
-[Official site](https://www.openpolicyagent.org) · [Source repository](https://github.com/open-policy-agent/opa)
+[Official site](https://www.openpolicyagent.org) · [Documentation](https://github.com/open-policy-agent/opa/blob/e4f652d8d8c1ceaf9028e441e0f63d2168e62f00/README.md) · [Source repository](https://github.com/open-policy-agent/opa)
 
 ### open-appsec
 
@@ -2267,17 +2271,18 @@ Policy-based control for cloud-native environments.
 **Model:** Oss<br>
 **Status:** Needs Review
 
-ML-based application & API security (WAF/RASP style).
+Machine-learning-based protection for HTTP applications and APIs that attaches to gateways such as NGINX or Kong and supports Kubernetes deployments.
 
 **Use when**
 
-- You want ML-driven threat detection that doesn't rely on static signatures.
+- You can evaluate the engine with representative HTTP traffic and assess its gateway integration, model, and management options separately.
 
 **Consider alternatives when**
 
-- You need deterministic, auditable rule-based filtering.
+- You require deterministic rule-based filtering or assured coverage for a specific vulnerability class.
+- You need the source engine, separately distributed models, and SaaS management to share one set of deployment and licensing terms.
 
-[Official site](https://www.openappsec.io) · [Source repository](https://github.com/openappsec/openappsec)
+[Official site](https://www.openappsec.io) · [Documentation](https://github.com/openappsec/openappsec/blob/634f840534e07952b1a449079a0d1b2e885c6aec/README.md) · [Source repository](https://github.com/openappsec/openappsec)
 
 ### OpenSCAP
 
@@ -2649,19 +2654,20 @@ Open-source firewall and router platform.
 **Categories:** Application and cloud security<br>
 **Roles:** DevSecOps Engineer, Cloud Security Engineer<br>
 **Model:** Oss<br>
-**Status:** Needs Review
+**Status:** Active
 
-Audit Python environments/dependencies for known vulnerabilities.
+Apache-2.0 Python dependency vulnerability auditor using packaging advisory data, with requirements or environment scans and optional remediation via --fix.
 
 **Use when**
 
-- Python-specific SCA in CI.
+- You need vulnerability checking for installed Python packages or requirements in CI and want advisory-backed findings.
 
 **Consider alternatives when**
 
-- You already run Trivy/Grype which also cover Python packages.
+- You need malicious package discovery, a complete security assessment or proof that packages without advisories are safe.
+- Automatic --fix updates would be applied without dependency-lock review, regression tests and change control.
 
-[Official site](https://pypi.org/project/pip-audit) · [Source repository](https://github.com/pypa/pip-audit)
+[Official site](https://pypi.org/project/pip-audit) · [Documentation](https://github.com/pypa/pip-audit/blob/main/README.md) · [Source repository](https://github.com/pypa/pip-audit)
 
 ### piqc
 
@@ -3028,8 +3034,10 @@ Supply-chain Levels for Software Artifacts: a framework and set of standards for
 
 **Categories:** Application and cloud security<br>
 **Roles:** DevSecOps Engineer, Cloud Security Engineer<br>
-**Model:** Oss<br>
-**Status:** Needs Review
+**Model:** Oss (recorded; not a licence attestation)<br>
+**Status:** Archived<br>
+**Review:** Required<br>
+**Repository:** Archived
 
 Verify SLSA provenance and attestations for artifacts, images, and packages.
 
@@ -3104,20 +3112,20 @@ Security scanning for code, dependencies, and containers.
 
 **Categories:** Application and cloud security<br>
 **Roles:** DevSecOps Engineer, Cloud Security Engineer<br>
-**Model:** Unknown<br>
+**Model:** Commercial<br>
 **Status:** Needs Review
 
-Supply chain security platform focused on malicious and zero-day dependency risks.
+Commercial software supply-chain security platform assessing dependency risks through repository and CLI integrations.
 
 **Use when**
 
-- Use after confirming that the documented capability matches a concrete operational requirement.
+- You need dependency risk assessment and policy checks in development workflows and can use Socket services under the applicable plan.
 
 **Consider alternatives when**
 
-- Consider alternatives until primary-source, licence, and maintenance verification is complete for your risk profile.
+- You require fully offline dependency analysis or cannot send dependency manifests and lockfiles to the service for API-backed operations.
 
-[Official site](https://socket.dev)
+[Official site](https://socket.dev) · [Documentation](https://docs.socket.dev/docs/faq)
 
 ### SOOS DAST
 
@@ -3258,20 +3266,20 @@ Zero-config VPN for secure networking; OSS client with commercial/SaaS control p
 
 **Categories:** Application and cloud security<br>
 **Roles:** DevSecOps Engineer, Cloud Security Engineer<br>
-**Model:** Unknown<br>
+**Model:** Commercial<br>
 **Status:** Needs Review
 
-Unified exposure management platform.
+Commercial exposure management platform aggregating vulnerability and exposure information across multiple security products.
 
 **Use when**
 
-- Enterprise-wide vulnerability management across IT, cloud, and OT.
+- You need enterprise exposure management across supported asset domains and can provision the relevant Tenable products and connectors.
 
 **Consider alternatives when**
 
-- For lightweight or developer-centric scanning.
+- You only need a standalone scanner or cannot meet the component-specific deployment, integration or licensing requirements.
 
-[Official site](https://github.com/tenable)
+[Official site](https://www.tenable.com/products/tenable-one) · [Documentation](https://docs.tenable.com/quick-reference/tenable-one-deployment-guide/Content/Welcome.htm)
 
 ### testssl.sh
 
@@ -3280,17 +3288,18 @@ Unified exposure management platform.
 **Model:** Oss<br>
 **Status:** Needs Review
 
-Command-line tool for testing TLS/SSL ciphers, protocols, and vulnerabilities.
+GPLv2-family Bash TLS/SSL endpoint configuration scanner reporting protocols, cipher suites and selected cryptographic flaws, with stable upstream v3.2.4 and machine-readable output.
 
 **Use when**
 
-- Quick, scriptable TLS configuration audits.
+- You have authorization to assess TLS versions, cipher suites, certificates and known protocol weaknesses on owned endpoints.
 
 **Consider alternatives when**
 
-- You need continuous monitoring (use a TLS observatory or Qualys SSL Labs API).
+- You need passive, continuous certificate inventory or cannot obtain authorization to actively probe endpoints.
+- You assume the stable 3.2.x release and the separate 3.3 development snapshots provide identical tested capabilities.
 
-[Official site](https://testssl.sh) · [Source repository](https://github.com/drwetter/testssl.sh)
+[Official site](https://testssl.sh) · [Documentation](https://github.com/testssl/testssl.sh/blob/v3.2.4/Readme.md) · [Source repository](https://github.com/testssl/testssl.sh)
 
 ### Tetragon
 
@@ -3315,20 +3324,20 @@ EBPF-based Kubernetes security observability and runtime enforcement engine (Cil
 
 **Categories:** Application and cloud security<br>
 **Roles:** DevSecOps Engineer, Cloud Security Engineer<br>
-**Model:** Unknown<br>
+**Model:** Commercial<br>
 **Status:** Needs Review
 
-Zero trust endpoint protection platform.
+Commercial endpoint security platform providing application allowlisting and policy-based application controls through supported endpoint agents.
 
 **Use when**
 
-- Allowlist-based endpoint lockdown in regulated environments.
+- You need centrally managed application allowlisting on supported endpoints and can maintain application policies and agent compatibility.
 
 **Consider alternatives when**
 
-- You need Linux-first or cloud-native runtime protection (use Falco).
+- You require Kubernetes-native workload runtime security or cannot maintain supported endpoint operating systems and, on Linux, supported kernel builds.
 
-[Official site](https://www.threatlocker.com)
+[Official site](https://www.threatlocker.com) · [Documentation](https://threatlocker.kb.help/linux-agent-installing-and-uninstalling-process/)
 
 ### Touti-Cracker
 
@@ -3356,17 +3365,17 @@ Security testing tool.
 **Model:** Oss<br>
 **Status:** Needs Review
 
-EBPF-based runtime security and threat detection for Linux systems and containers.
+Runtime security and observability tool that uses eBPF to collect Linux host and container activity and detect suspicious behavior.
 
 **Use when**
 
-- Use after confirming that the documented capability matches a concrete operational requirement.
+- You need runtime telemetry or behavioral detections and can verify kernel compatibility, required host visibility, and elevated container privileges where applicable.
 
 **Consider alternatives when**
 
-- Consider alternatives until primary-source, licence, and maintenance verification is complete for your risk profile.
+- The monitored Linux kernel is incompatible or your environment cannot grant the required host access and container privileges.
 
-[Official site](https://aquasecurity.github.io/tracee/latest) · [Source repository](https://github.com/aquasecurity/tracee)
+[Official site](https://aquasecurity.github.io/tracee/latest) · [Documentation](https://github.com/aquasecurity/tracee/blob/2f9dc40c20b17c2ba27f6d92b25e62790bd48a62/Readme.md) · [Source repository](https://github.com/aquasecurity/tracee)
 
 ### Trivy
 
@@ -3396,36 +3405,37 @@ Vulnerability scanner for containers and Kubernetes.
 **Model:** Open Core<br>
 **Status:** Needs Review
 
-Secret scanning tool; OSS core with enterprise features and integrations.
+AGPLv3 TruffleHog v3 scans Git repositories and other sources for secrets and can verify selected credentials; enterprise monitoring is a separate commercial product.
 
 **Use when**
 
-- Deep Git history scanning with credential verification.
+- You need permissioned scans for leaked credentials with verified findings and controlled remediation workflows.
 
 **Consider alternatives when**
 
-- You only need pre-commit hooks (use detect-secrets or Gitleaks).
+- You cannot authorize scanning of repositories or provider API verification that could contact external services.
+- You assume all detectors verify secrets or the v2 GPL code and v3 AGPL code have identical licence terms.
 
-[Official site](https://trufflesecurity.com) · [Source repository](https://github.com/trufflesecurity/trufflehog)
+[Official site](https://trufflesecurity.com) · [Documentation](https://github.com/trufflesecurity/trufflehog/blob/main/README.md) · [Source repository](https://github.com/trufflesecurity/trufflehog)
 
 ### Valqore
 
 **Categories:** Application and cloud security<br>
 **Roles:** DevSecOps Engineer, Cloud Security Engineer<br>
-**Model:** Unknown<br>
+**Model:** Commercial<br>
 **Status:** Needs Review
 
-Automatic safety and security checks for cloud and AI environments.
+Proprietary infrastructure governance engine distributed as self-hosted containers, with a free core engine, separately licensed AI image and commercial enterprise offering.
 
 **Use when**
 
-- Use after confirming that the documented capability matches a concrete operational requirement.
+- You need local container-based infrastructure policy assessment and can evaluate the vendor terms, image provenance and any optional AI licence requirements.
 
 **Consider alternatives when**
 
-- Consider alternatives until primary-source, licence, and maintenance verification is complete for your risk profile.
+- You require the full engine source under an open-source licence or cannot independently verify the image provenance and applicable binary or AI terms.
 
-[Official site](https://www.valqore.io)
+[Official site](https://www.valqore.io) · [Documentation](https://github.com/valqore/valqore/blob/7858a749905225720a94163a5e23403c147ec6a9/README.md)
 
 ### Velociraptor
 
@@ -3450,20 +3460,20 @@ Digital forensics and incident response platform for endpoint investigation and 
 
 **Categories:** Application and cloud security<br>
 **Roles:** DevSecOps Engineer, Cloud Security Engineer<br>
-**Model:** Unknown<br>
+**Model:** Commercial<br>
 **Status:** Needs Review
 
-Analyze files, domains, IPs, and URLs with multi-engine scanning and community intelligence.
+Hosted threat intelligence and analysis service for files, URLs and other security indicators, with public and commercial offerings.
 
 **Use when**
 
-- Use after confirming that the documented capability matches a concrete operational requirement.
+- You need threat intelligence or file and URL analysis and can use the appropriate public or commercial access under its terms.
 
 **Consider alternatives when**
 
-- Consider alternatives until primary-source, licence, and maintenance verification is complete for your risk profile.
+- You require local-only analysis or cannot authorize data sharing for standard uploads; never submit confidential files, secrets or restricted indicators through standard VirusTotal.
 
-[Official site](https://www.virustotal.com/gui/home/upload)
+[Official site](https://www.virustotal.com/gui/home/upload) · [Documentation](https://docs.virustotal.com/docs/how-it-works)
 
 ### vulnx
 
@@ -3545,17 +3555,17 @@ Fast, modern, and secure VPN tunneling protocol.
 
 **Categories:** Application and cloud security<br>
 **Roles:** DevSecOps Engineer, Cloud Security Engineer<br>
-**Model:** Unknown<br>
+**Model:** Commercial<br>
 **Status:** Needs Review
 
-Cloud security platform.
+Commercial cloud and AI security platform combining cloud posture assessment, risk correlation and runtime protection.
 
 **Use when**
 
-- Agentless CSPM/CWPP with a unified risk graph across multi-cloud.
+- You need unified cloud risk visibility and code-to-runtime security across supported environments, with licensed modules and appropriate cloud integrations.
 
 **Consider alternatives when**
 
-- You need on-prem-only or OSS-first security tooling.
+- You require an entirely self-hosted or open-source security platform, or cannot grant the required cloud access or deploy sensors for the runtime coverage you need.
 
-[Official site](https://www.wiz.io)
+[Official site](https://www.wiz.io) · [Documentation](https://www.wiz.io/academy/cloud-security/how-to-evaluate-wiz-faq)

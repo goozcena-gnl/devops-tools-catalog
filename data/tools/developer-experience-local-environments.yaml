@@ -1,6 +1,6 @@
 - id: actionlint
   name: actionlint
-  summary: Lint GitHub Actions workflows locally (catches many YAML/runtime mistakes early).
+  summary: "Static checker for GitHub Actions workflow syntax, expressions and referenced actions."
   official_url: https://rhysd.github.io/actionlint
   repository_url: https://github.com/rhysd/actionlint
   categories:
@@ -18,17 +18,21 @@
     push.
   avoid_when:
   - Only if you don't use GitHub Actions.
+  - "Does not execute workflows or replace dedicated secret scanning; optional ShellCheck has separate dependencies."
   deployment_models: []
+  license_spdx: "MIT"
   license_model: oss
   maturity: unknown
-  status: needs-review
+  status: "active"
   alternatives: []
   tags: []
-  verified_on: '2026-08-03'
+  verified_on: "2026-10-26"
   sources:
   - legacy:7_Development-Collaboration/README.md#L70
   - legacy:devopstools_final.md#L1109
-  needs_review: true
+  - "https://github.com/rhysd/actionlint/blob/v1.7.12/LICENSE.txt"
+  - "https://github.com/rhysd/actionlint/releases/tag/v1.7.12"
+  needs_review: false
 - id: agent-skills
   name: Addy Osmani Agent Skills
   summary: Versioned coding-agent workflows covering specifications, implementation, testing, review,
@@ -121,9 +125,9 @@
   needs_review: false
 - id: aider
   name: Aider
-  summary: AI pair programming in the terminal.
+  summary: "Apache-2.0 terminal AI pair programmer that edits Git-tracked code using separately configured model providers; latest identified stable release dates from August 2025."
   official_url: https://aider.chat
-  repository_url: https://github.com/paul-gauthier/aider
+  repository_url: "https://github.com/Aider-AI/aider"
   categories:
   - developer-experience-local-environments
   subcategories:
@@ -135,20 +139,28 @@
   - develop
   - test
   use_when:
-  - '* You want terminal-based AI coding assistance that works with your existing editor and git workflow.'
+  - "You want terminal-based AI assistance for reviewed Git changes and can control model-provider data access."
   avoid_when:
-  - '* You prefer IDE-integrated AI or need a visual interface.'
-  deployment_models: []
+  - "You cannot send source code or prompts to selected model providers under your organization's data policy."
+  - "You require independently verified frequent security fixes and recent stable releases; the most recent identified stable release is v0.86.0 from August 2025."
+  deployment_models:
+  - "cli"
   license_model: oss
   maturity: unknown
-  status: needs-review
+  status: "needs-review"
   alternatives: []
   tags: []
-  verified_on: '2026-08-03'
+  verified_on: "2026-10-30"
   sources:
-  - legacy:3_CI-CD-Automation/README.md#L174
-  - legacy:devopstools_final.md#L411
+  - "legacy:3_CI-CD-Automation/README.md#L174"
+  - "legacy:devopstools_final.md#L411"
+  - "https://github.com/Aider-AI/aider/tree/5dc9490bb35f9729ef2c95d00a19ccd30c26339c"
+  - "https://github.com/Aider-AI/aider/blob/5dc9490bb35f9729ef2c95d00a19ccd30c26339c/LICENSE.txt"
+  - "https://github.com/Aider-AI/aider/releases/tag/v0.86.0"
+  - "https://aider.chat/"
   needs_review: true
+  license_spdx: "Apache-2.0"
+  repository_archived: false
 - id: angular
   name: Angular
   summary: Web application framework.
@@ -181,9 +193,11 @@
   needs_review: true
 - id: asp-net-aspire
   name: ASP.NET Aspire
-  summary: Orchestration + tooling for building cloud-native .NET distributed applications.
+  summary: Multi-language, code-first orchestration and observability toolchain that uses Aspire AppHost
+    and CLI to run distributed applications locally and support deployment.
   official_url: https://aspire.dev
-  repository_url: https://github.com/dotnet/aspire
+  repository_url: https://github.com/microsoft/aspire
+  documentation_url: https://aspire.dev/docs/
   categories:
   - developer-experience-local-environments
   subcategories:
@@ -195,20 +209,28 @@
   - develop
   - test
   use_when:
-  - Building .NET distributed apps and you want built-in service discovery, telemetry, and health checks.
+  - You want to describe service dependencies in code, run the application locally, and carry the model
+    into a supported deployment workflow.
   avoid_when:
-  - You're not in the .NET ecosystem.
-  deployment_models: []
+  - You need preapproved third-party images or managed services and cannot verify their terms, security,
+    and compatibility independently.
+  deployment_models:
+  - local
   license_model: oss
+  license_spdx: MIT
   maturity: unknown
-  status: needs-review
+  status: active
   alternatives: []
   tags: []
-  verified_on: '2026-08-03'
+  verified_on: '2026-11-23'
   sources:
   - legacy:7_Development-Collaboration/README.md#L85
   - legacy:devopstools_final.md#L1125
-  needs_review: true
+  - https://github.com/microsoft/aspire/blob/f9da20e55ed248cb56e4235772fb415b24551fe3/README.md
+  - https://github.com/microsoft/aspire/blob/f9da20e55ed248cb56e4235772fb415b24551fe3/LICENSE.TXT
+  - https://aspire.dev/docs/
+  - https://github.com/microsoft/aspire/releases/tag/v17.0.0
+  needs_review: false
 - id: ast-grep
   name: ast-grep
   summary: Syntax-tree-based code search, linting, and rewriting tool.
@@ -276,9 +298,11 @@
   needs_review: false
 - id: azure-storage-explorer
   name: Azure Storage Explorer
-  summary: GUI tool for managing Azure Storage accounts, blobs, queues, and tables.
+  summary: Microsoft desktop client for browsing and managing Azure Storage resources, including blobs,
+    file shares, queues, and tables.
   official_url: https://azure.microsoft.com/en-us/products/storage/storage-explorer
   repository_url: https://github.com/microsoft/AzureStorageExplorer
+  documentation_url: https://learn.microsoft.com/en-us/azure/storage/storage-explorer/vs-azure-tools-storage-manage-with-storage-explorer
   categories:
   - developer-experience-local-environments
   subcategories:
@@ -290,11 +314,14 @@
   - develop
   - test
   use_when:
-  - You need a visual way to browse/manage Azure Storage during development.
+  - You want interactive storage operations and can grant the required permissions for the connection
+    mode. Full subscription browsing requires management- and data-layer permissions.
   avoid_when:
-  - CLI scripts or IaC already handle your storage operations.
-  deployment_models: []
-  license_model: oss
+  - You need unattended reproducible storage changes or must establish redistribution rights for the application
+    before adoption.
+  deployment_models:
+  - local
+  license_model: unknown
   maturity: unknown
   status: needs-review
   alternatives: []
@@ -303,10 +330,16 @@
   sources:
   - legacy:7_Development-Collaboration/README.md#L32
   - legacy:devopstools_final.md#L1056
+  - https://github.com/microsoft/AzureStorageExplorer/blob/4ff5933cf52342bca125e0a0b80d15a69ad34901/README.md
+  - https://github.com/microsoft/AzureStorageExplorer/blob/4ff5933cf52342bca125e0a0b80d15a69ad34901/LICENSE
+  - https://github.com/microsoft/AzureStorageExplorer/blob/4ff5933cf52342bca125e0a0b80d15a69ad34901/LICENSE-CODE
+  - https://learn.microsoft.com/en-us/azure/storage/storage-explorer/vs-azure-tools-storage-manage-with-storage-explorer
+  - https://learn.microsoft.com/en-us/azure/storage/common/storage-explorer-support-policy-lifecycle
+  - https://github.com/microsoft/AzureStorageExplorer/releases/tag/v1.47.1
   needs_review: true
 - id: black
   name: Black
-  summary: Python code formatter.
+  summary: "Opinionated Python source formatter with configurable target-version rules."
   official_url: https://black.readthedocs.io
   repository_url: https://github.com/psf/black
   categories:
@@ -323,17 +356,21 @@
   - You want zero-debate, deterministic Python formatting.
   avoid_when:
   - Ruff's formatter (which is Black-compatible and faster) already covers your needs.
+  - "Formatting does not detect type errors; evaluate Ruff formatter compatibility before switching."
   deployment_models: []
+  license_spdx: "MIT"
   license_model: oss
   maturity: unknown
-  status: needs-review
+  status: "active"
   alternatives: []
   tags: []
-  verified_on: '2026-08-03'
+  verified_on: "2026-10-26"
   sources:
   - legacy:7_Development-Collaboration/README.md#L71
   - legacy:devopstools_final.md#L1110
-  needs_review: true
+  - "https://github.com/psf/black/blob/26.10.1/LICENSE"
+  - "https://github.com/psf/black/releases/tag/26.10.1"
+  needs_review: false
 - id: bottles
   name: Bottles
   summary: Open-source tool to manage Windows applications on Linux using Wine.
@@ -471,7 +508,7 @@
   needs_review: false
 - id: coder
   name: Coder
-  summary: Self-hosted cloud development environments and AI development infrastructure with governance.
+  summary: "Self-hosted Terraform-defined development workspaces and AI agent infrastructure, with AGPL-3.0 source and separate paid Premium features."
   official_url: https://coder.com
   repository_url: https://github.com/coder/coder
   categories:
@@ -484,18 +521,27 @@
   lifecycle_stages:
   - develop
   - test
-  use_when: []
-  avoid_when: []
-  deployment_models: []
-  license_model: oss
+  use_when:
+  - "You need centrally governed cloud development workspaces defined with Terraform and optional coding agents on infrastructure you control."
+  avoid_when:
+  - "You assume paid Coder Premium features are included under the public source licence."
+  - "You cannot isolate workspace privileges, provider credentials, model access or agents that execute untrusted code."
+  deployment_models:
+  - "self-hosted"
+  license_model: "open-core"
   maturity: unknown
-  status: needs-review
+  status: "active"
   alternatives: []
   tags: []
-  verified_on: '2026-08-03'
+  verified_on: "2026-10-30"
   sources:
-  - legacy:devopstools_final.md#L1057
-  needs_review: true
+  - "legacy:devopstools_final.md#L1057"
+  - "https://github.com/coder/coder/tree/d5a03911dad4c0294e50581a97a7ee65bcf9b258"
+  - "https://github.com/coder/coder/blob/d5a03911dad4c0294e50581a97a7ee65bcf9b258/LICENSE"
+  - "https://github.com/coder/coder/blob/d5a03911dad4c0294e50581a97a7ee65bcf9b258/README.md"
+  - "https://coder.com/pricing"
+  needs_review: false
+  repository_archived: false
 - id: codewhale
   name: CodeWhale
   summary: Open-source terminal coding agent with multi-provider model support and local tool execution.
@@ -535,7 +581,7 @@
   needs_review: false
 - id: codex
   name: Codex
-  summary: Lightweight coding agent from OpenAI that runs in your terminal.
+  summary: "Apache-2.0 open-source Codex CLI coding agent; model inference, IDE integrations and hosted Codex services have separate account and service terms."
   repository_url: https://github.com/openai/codex
   categories:
   - developer-experience-local-environments
@@ -547,21 +593,30 @@
   lifecycle_stages:
   - develop
   - test
-  use_when: []
-  avoid_when: []
-  deployment_models: []
+  use_when:
+  - "You want an AI coding assistant in the terminal with explicit command approvals, sandbox boundaries and reviewed Git changes."
+  avoid_when:
+  - "You assume the Codex CLI Apache-2.0 licence covers hosted Codex services or third-party models."
+  - "You cannot review model data flows, command permissions or secrets exposure before executing agent-generated changes."
+  deployment_models:
+  - "cli"
   license_model: oss
   maturity: unknown
-  status: needs-review
+  status: "active"
   alternatives: []
   tags: []
-  verified_on: '2026-08-03'
+  verified_on: "2026-10-30"
   sources:
-  - legacy:devopstools_final.md#L414
-  needs_review: true
+  - "legacy:devopstools_final.md#L414"
+  - "https://github.com/openai/codex/tree/f752c97f7d0be0cbef5cece327f52a16ad6fb1c6"
+  - "https://github.com/openai/codex/blob/f752c97f7d0be0cbef5cece327f52a16ad6fb1c6/LICENSE"
+  - "https://github.com/openai/codex/blob/f752c97f7d0be0cbef5cece327f52a16ad6fb1c6/README.md"
+  needs_review: false
+  license_spdx: "Apache-2.0"
+  repository_archived: false
 - id: continue
   name: Continue
-  summary: Open-source AI code assistant.
+  summary: "Apache-2.0 CLI and IDE coding assistant whose publisher declares the repository read-only and no longer actively maintained following its final 2.0.0 release."
   official_url: https://www.continue.dev
   repository_url: https://github.com/continuedev/continue
   categories:
@@ -575,20 +630,28 @@
   - develop
   - test
   use_when:
-  - '* You want an open-source, IDE-integrated AI assistant with flexibility to choose your own LLM backend.'
+  - "You maintain a previously deployed Continue installation and can accept the publisher's end-of-maintenance statement."
   avoid_when:
-  - '* You want a polished, turnkey AI coding experience without setup.'
-  deployment_models: []
+  - "You need an actively maintained assistant with reliable future fixes or vulnerability patches."
+  - "You infer ongoing support from GitHub's unarchived status or recent repository metadata despite the explicit read-only statement."
+  deployment_models:
+  - "cli"
   license_model: oss
   maturity: unknown
-  status: needs-review
+  status: "needs-review"
   alternatives: []
   tags: []
-  verified_on: '2026-08-03'
+  verified_on: "2026-10-30"
   sources:
-  - legacy:3_CI-CD-Automation/README.md#L176
-  - legacy:devopstools_final.md#L415
+  - "legacy:3_CI-CD-Automation/README.md#L176"
+  - "legacy:devopstools_final.md#L415"
+  - "https://github.com/continuedev/continue/tree/5522c6f44ca0ac3528b37244818fbfa39b5af470"
+  - "https://github.com/continuedev/continue/blob/5522c6f44ca0ac3528b37244818fbfa39b5af470/LICENSE"
+  - "https://github.com/continuedev/continue/blob/5522c6f44ca0ac3528b37244818fbfa39b5af470/README.md"
+  - "https://github.com/continuedev/continue/releases"
   needs_review: true
+  license_spdx: "Apache-2.0"
+  repository_archived: false
 - id: cursor
   name: Cursor
   summary: Commercial AI coding workspace and editor for agent-assisted repository development.
@@ -656,7 +719,7 @@
   needs_review: false
 - id: development-containers
   name: Development Containers
-  summary: Open specification for defining reproducible, containerized development environments (devcontainers).
+  summary: "Open development-container specification for reproducible dev environments; the specification is CC-BY-4.0 and its separately licensed reference CLI is MIT."
   official_url: https://containers.dev
   categories:
   - developer-experience-local-environments
@@ -668,21 +731,30 @@
   lifecycle_stages:
   - develop
   - test
-  use_when: []
-  avoid_when: []
+  use_when:
+  - "You need a portable devcontainer.json definition usable with compatible tools, editors and container runtimes."
+  avoid_when:
+  - "You expect the specification alone to supply a working runtime or guaranteed sandbox isolation."
+  - "You assume that the CC-BY-4.0 specification, MIT reference CLI and third-party images all share the same licence."
   deployment_models: []
-  license_model: oss
+  license_model: "documentation"
   maturity: unknown
-  status: needs-review
+  status: "active"
   alternatives: []
   tags: []
-  verified_on: '2026-08-03'
+  verified_on: "2026-10-30"
   sources:
-  - legacy:devopstools_final.md#L1058
-  needs_review: true
+  - "legacy:devopstools_final.md#L1058"
+  - "https://github.com/devcontainers/spec/tree/c95ffeed1d059abfe9ffbe79762dc2fa4e7c2421"
+  - "https://github.com/devcontainers/spec/blob/c95ffeed1d059abfe9ffbe79762dc2fa4e7c2421/LICENSE"
+  - "https://github.com/devcontainers/cli/tree/d807cb27c195b6bc0e89d893fc20f44a30bf27ee"
+  - "https://github.com/devcontainers/cli/blob/d807cb27c195b6bc0e89d893fc20f44a30bf27ee/LICENSE.txt"
+  - "https://containers.dev/"
+  needs_review: false
+  documentation_url: "https://containers.dev/"
 - id: devpod
   name: DevPod
-  summary: Open-source dev environments that can run locally or on remote providers.
+  summary: "MPL-2.0 devcontainer workspace client connecting local IDEs to local Docker, remote SSH, Kubernetes and cloud providers; recent release support remains uncertain."
   official_url: https://devpod.sh
   repository_url: https://github.com/loft-sh/devpod
   categories:
@@ -696,20 +768,29 @@
   - develop
   - test
   use_when:
-  - You want reproducible dev containers across local Docker, SSH hosts, or cloud VMs without vendor lock-in.
+  - "You want provider-agnostic containerized development environments across local and remote infrastructure."
   avoid_when:
-  - Your team is already standardized on GitHub Codespaces or Gitpod.
-  deployment_models: []
+  - "You rely on guaranteed current upstream security maintenance; recent stable release support was not established."
+  - "You cannot protect cloud or Kubernetes provider credentials and enforce workspace image trust."
+  deployment_models:
+  - "local"
+  - "self-hosted"
   license_model: oss
   maturity: unknown
-  status: needs-review
+  status: "needs-review"
   alternatives: []
   tags: []
-  verified_on: '2026-08-03'
+  verified_on: "2026-10-30"
   sources:
-  - legacy:7_Development-Collaboration/README.md#L33
-  - legacy:devopstools_final.md#L1059
+  - "legacy:7_Development-Collaboration/README.md#L33"
+  - "legacy:devopstools_final.md#L1059"
+  - "https://github.com/loft-sh/devpod/tree/5a0efcbff6610ab114b421f68a890739a452e66b"
+  - "https://github.com/loft-sh/devpod/blob/5a0efcbff6610ab114b421f68a890739a452e66b/LICENSE"
+  - "https://github.com/loft-sh/devpod/releases"
+  - "https://github.com/loft-sh/devpod/blob/5a0efcbff6610ab114b421f68a890739a452e66b/README.md"
   needs_review: true
+  license_spdx: "MPL-2.0"
+  repository_archived: false
 - id: diffyml
   name: diffyml
   summary: Command-line tool that compares YAML documents structurally instead of as line-oriented text.
@@ -808,8 +889,9 @@
   needs_review: true
 - id: eslint
   name: ESLint
-  summary: Pluggable JavaScript and TypeScript linter.
+  summary: "Pluggable JavaScript linting engine with optional parsers and rule plugins."
   official_url: https://eslint.org
+  repository_url: "https://github.com/eslint/eslint"
   categories:
   - developer-experience-local-environments
   subcategories:
@@ -821,17 +903,21 @@
   - develop
   - test
   use_when: []
-  avoid_when: []
+  avoid_when:
+  - "TypeScript-specific analysis requires separately installed parser/plugins; ESLint 10 requires supported Node versions."
   deployment_models: []
+  license_spdx: "MIT"
   license_model: oss
   maturity: unknown
-  status: needs-review
+  status: "active"
   alternatives: []
   tags: []
-  verified_on: '2026-08-03'
+  verified_on: "2026-10-26"
   sources:
   - legacy:devopstools_final.md#L1111
-  needs_review: true
+  - "https://github.com/eslint/eslint/blob/v10.13.0/LICENSE"
+  - "https://github.com/eslint/eslint/releases/tag/v10.13.0"
+  needs_review: false
 - id: feint
   name: Feint
   summary: Local emulator for selected Scaleway, Outscale, and Exoscale cloud APIs.
@@ -941,9 +1027,11 @@
   needs_review: false
 - id: ghostty
   name: Ghostty
-  summary: Fast, cross-platform GPU-accelerated terminal emulator with native desktop integration.
+  summary: GPU-accelerated terminal emulator with native macOS and Linux interfaces built on the shared
+    libghostty terminal core.
   official_url: https://ghostty.org
   repository_url: https://github.com/ghostty-org/ghostty
+  documentation_url: https://ghostty.org/docs
   categories:
   - developer-experience-local-environments
   subcategories:
@@ -954,21 +1042,31 @@
   lifecycle_stages:
   - develop
   - test
-  use_when: []
-  avoid_when: []
-  deployment_models: []
+  use_when:
+  - You want local terminal tabs, splits, and native desktop integration on macOS or Linux.
+  avoid_when:
+  - You require a first-party Windows desktop app, a stable standalone libghostty API, or guaranteed isolation
+    from untrusted terminal output.
+  deployment_models:
+  - local
   license_model: oss
+  license_spdx: MIT
   maturity: unknown
-  status: needs-review
+  status: active
   alternatives: []
   tags: []
-  verified_on: '2026-08-03'
+  verified_on: '2026-11-23'
   sources:
   - legacy:devopstools_final.md#L1062
-  needs_review: true
+  - https://github.com/ghostty-org/ghostty/blob/3e9b1cca3775bc31dcc055b5172832a3dcd1d66c/README.md
+  - https://github.com/ghostty-org/ghostty/blob/3e9b1cca3775bc31dcc055b5172832a3dcd1d66c/LICENSE
+  - https://ghostty.org/docs
+  - https://ghostty.org/docs/about
+  - https://ghostty.org/docs/install/release-notes/1-4-0
+  needs_review: false
 - id: github-codespaces
   name: GitHub Codespaces
-  summary: Hosted cloud development environments integrated with GitHub.
+  summary: "GitHub-hosted cloud development environments billed for compute and storage, with account-specific included quotas and no product-wide open-source licence."
   repository_url: https://github.com/features/codespaces
   categories:
   - developer-experience-local-environments
@@ -981,20 +1079,27 @@
   - develop
   - test
   use_when:
-  - Your team is on GitHub and wants zero-setup, cloud-based dev environments.
+  - "You need GitHub-integrated hosted development environments with standardized devcontainer configuration and approved spending controls."
   avoid_when:
-  - You need self-hosted control or want to minimize per-seat cloud costs.
-  deployment_models: []
-  license_model: unknown
+  - "You require a self-hosted control plane or zero-cost unlimited compute and storage."
+  - "You cannot grant GitHub cloud workspaces the needed repository, network or secrets access under approved organization policies."
+  deployment_models:
+  - "hosted-saas"
+  license_model: "commercial"
   maturity: unknown
-  status: needs-review
+  status: "active"
   alternatives: []
   tags: []
-  verified_on: '2026-08-03'
+  verified_on: "2026-10-30"
   sources:
-  - legacy:7_Development-Collaboration/README.md#L34
-  - legacy:devopstools_final.md#L1061
-  needs_review: true
+  - "legacy:7_Development-Collaboration/README.md#L34"
+  - "legacy:devopstools_final.md#L1061"
+  - "https://docs.github.com/en/codespaces/overview"
+  - "https://docs.github.com/en/billing/concepts/product-billing/github-codespaces"
+  - "https://github.com/features/codespaces"
+  needs_review: false
+  official_url: "https://github.com/features/codespaces"
+  commercial_offering: true
 - id: godcoder
   name: Godcoder
   summary: Local-first desktop coding agent that keeps your code on your machine.
@@ -1023,7 +1128,7 @@
   needs_review: true
 - id: golangci-lint
   name: golangci-lint
-  summary: Go lint aggregator (fast, many linters).
+  summary: "Go linters aggregation runner with configurable analyzers and CI integration."
   official_url: https://golangci-lint.run
   repository_url: https://github.com/golangci/golangci-lint
   categories:
@@ -1040,16 +1145,21 @@
   - As the default Go linting tool—aggregates dozens of linters in one fast pass.
   avoid_when:
   - Only if you intentionally want a single specific linter in isolation.
+  - "Exact GPLv3-only versus GPLv3-or-later grant and bundled linter licenses remain unverified; Go 1.26 and v2 configuration require compatibility checks."
   deployment_models: []
   license_model: oss
   maturity: unknown
-  status: needs-review
+  status: "needs-review"
   alternatives: []
   tags: []
-  verified_on: '2026-08-03'
+  verified_on: "2026-10-26"
   sources:
   - legacy:7_Development-Collaboration/README.md#L72
   - legacy:devopstools_final.md#L1112
+  - "https://github.com/golangci/golangci-lint/blob/v2.15.0/LICENSE"
+  - "https://github.com/golangci/golangci-lint/releases/tag/v2.15.0"
+  - "https://github.com/golangci/golangci-lint/blob/v2.15.0/.goreleaser.yml"
+  - "https://github.com/golangci/golangci-lint/blob/v2.15.0/go.mod"
   needs_review: true
 - id: graft
   name: Graft
@@ -1070,7 +1180,7 @@
   needs_review: false
 - id: hadolint
   name: Hadolint
-  summary: Dockerfile linter (best practices + common pitfalls).
+  summary: "Haskell-based Dockerfile linter with ShellCheck-derived shell diagnostics."
   repository_url: https://github.com/hadolint/hadolint
   categories:
   - developer-experience-local-environments
@@ -1086,20 +1196,24 @@
   - Ever you write Dockerfiles—catches insecure or inefficient patterns.
   avoid_when:
   - Only if you use Buildpacks or other non-Dockerfile build methods.
+  - "Exact GPLv3-only versus GPLv3-or-later grant and dependency redistribution terms remain unverified."
   deployment_models: []
   license_model: oss
   maturity: unknown
-  status: needs-review
+  status: "needs-review"
   alternatives: []
   tags: []
-  verified_on: '2026-08-03'
+  verified_on: "2026-10-26"
   sources:
   - legacy:7_Development-Collaboration/README.md#L73
   - legacy:devopstools_final.md#L1113
+  - "https://github.com/hadolint/hadolint/blob/v2.15.1/LICENSE"
+  - "https://github.com/hadolint/hadolint/releases/tag/v2.15.1"
+  - "https://github.com/hadolint/hadolint/blob/v2.15.1/hadolint.cabal"
   needs_review: true
 - id: hashicorp-vagrant
   name: HashiCorp Vagrant
-  summary: Tool for building and managing virtual machine environments (BUSL-1.1).
+  summary: "Version-dependent source-available VM development environment CLI: Vagrant 2.4.3+ uses IBM Business Source License 1.1; HCP Vagrant service deprecation is separate."
   official_url: https://www.vagrantup.com
   repository_url: https://github.com/hashicorp/vagrant
   categories:
@@ -1113,20 +1227,28 @@
   - develop
   - test
   use_when:
-  - You need full VM-based dev environments (e.g., kernel work, multi-node clusters).
+  - "You need portable, provider-backed local or remote virtual machine development and test environments."
   avoid_when:
-  - Containers suffice—VMs are heavier and slower to provision.
-  deployment_models: []
-  license_model: source-available
+  - "You assume Business Source License 1.1 is OSI-approved open source or that all historic Vagrant versions share the same terms."
+  - "You confuse the HCP Vagrant service deprecation with the continuing Vagrant CLI."
+  - "Containers are adequate and you cannot justify VM overhead or privileged hypervisor access."
+  deployment_models:
+  - "cli"
+  license_model: "source-available"
   maturity: unknown
-  status: needs-review
+  status: "active"
   alternatives: []
   tags: []
-  verified_on: '2026-08-03'
+  verified_on: "2026-10-30"
   sources:
-  - legacy:7_Development-Collaboration/README.md#L35
-  - legacy:devopstools_final.md#L1063
-  needs_review: true
+  - "legacy:7_Development-Collaboration/README.md#L35"
+  - "legacy:devopstools_final.md#L1063"
+  - "https://github.com/hashicorp/vagrant/tree/dc55920a284544919340b975098b4ac9005b08b0"
+  - "https://github.com/hashicorp/vagrant/blob/dc55920a284544919340b975098b4ac9005b08b0/LICENSE"
+  - "https://github.com/hashicorp/vagrant/blob/dc55920a284544919340b975098b4ac9005b08b0/README.md"
+  - "https://developer.hashicorp.com/hcp/docs/vagrant/hcp-vagrant-eol"
+  needs_review: false
+  repository_archived: false
 - id: hoppscotch
   name: Hoppscotch
   summary: API development workspace with community self-hosting and commercial collaboration options.
@@ -1444,8 +1566,10 @@
   needs_review: false
 - id: markitdown
   name: MarkItDown
-  summary: Python tool for converting files and Office documents to Markdown.
+  summary: Python library and CLI that convert Office documents, PDFs, and other supported inputs into
+    Markdown.
   repository_url: https://github.com/microsoft/markitdown
+  documentation_url: https://github.com/microsoft/markitdown/blob/ed178952a6672abdfd35b5f9e76a80b6cefc086e/README.md
   categories:
   - developer-experience-local-environments
   subcategories:
@@ -1456,18 +1580,27 @@
   lifecycle_stages:
   - develop
   - test
-  use_when: []
-  avoid_when: []
-  deployment_models: []
+  use_when:
+  - You need Markdown extraction from supported files and can control file access, optional plugins, and
+    any external document or model requests.
+  avoid_when:
+  - You need to accept untrusted files or URLs without validation and isolation. Conversion uses the current
+    process's file and network privileges.
+  deployment_models:
+  - local
   license_model: oss
+  license_spdx: MIT
   maturity: unknown
-  status: needs-review
+  status: active
   alternatives: []
   tags: []
-  verified_on: '2026-08-03'
+  verified_on: '2026-11-23'
   sources:
   - legacy:devopstools_final.md#L1088
-  needs_review: true
+  - https://github.com/microsoft/markitdown/blob/ed178952a6672abdfd35b5f9e76a80b6cefc086e/README.md
+  - https://github.com/microsoft/markitdown/blob/ed178952a6672abdfd35b5f9e76a80b6cefc086e/LICENSE
+  - https://github.com/microsoft/markitdown/releases/tag/v0.1.9
+  needs_review: false
 - id: matt-pocock-skills
   name: Matt Pocock Skills
   summary: Reusable coding-agent skills for specifications, testing, review, and maintenance workflows.
@@ -1558,7 +1691,7 @@
   needs_review: false
 - id: mypy
   name: mypy
-  summary: Static type checker for Python.
+  summary: "Gradual static type checker for Python with type stubs, plugins and optional mypyc acceleration."
   official_url: https://mypy-lang.org
   repository_url: https://github.com/python/mypy
   categories:
@@ -1575,17 +1708,22 @@
   - Your Python codebase has type annotations and you want to catch type errors before runtime.
   avoid_when:
   - Your code is untyped and the team isn't ready to adopt gradual typing.
+  - "Main source is MIT but includes separately licensed portions; typing support depends on annotations and stubs."
   deployment_models: []
+  license_spdx: "MIT"
   license_model: oss
   maturity: unknown
-  status: needs-review
+  status: "active"
   alternatives: []
   tags: []
-  verified_on: '2026-08-03'
+  verified_on: "2026-10-26"
   sources:
   - legacy:7_Development-Collaboration/README.md#L81
   - legacy:devopstools_final.md#L1121
-  needs_review: true
+  - "https://github.com/python/mypy/blob/v1.19.1/LICENSE"
+  - "https://github.com/python/mypy/tree/v1.19.1"
+  - "https://github.com/python/mypy/blob/v1.19.1/pyproject.toml"
+  needs_review: false
 - id: neovim
   name: Neovim
   summary: Extensible Vim-derived text editor with built-in APIs for plugins and editor automation.
@@ -1739,9 +1877,11 @@
   needs_review: false
 - id: omarchy
   name: Omarchy
-  summary: Beautiful, opinionated Linux workstation environment focused on a curated desktop setup.
+  summary: Arch Linux-based workstation distribution with a curated Hyprland desktop, bundled applications,
+    and its own installer and package repository.
   official_url: https://omarchy.org
-  repository_url: https://github.com/basecamp/omarchy
+  repository_url: https://github.com/omacom/omarchy
+  documentation_url: https://github.com/omacom/omarchy/blob/6a7e265491d655abe0a658e435b14dd3895d703f/manual/01-welcome-to-omarchy.md
   categories:
   - developer-experience-local-environments
   subcategories:
@@ -1752,9 +1892,14 @@
   lifecycle_stages:
   - develop
   - test
-  use_when: []
-  avoid_when: []
-  deployment_models: []
+  use_when:
+  - You want an opinionated local Linux workstation and can review installation, hardware, package sources,
+    and actual security settings.
+  avoid_when:
+  - You require a separately validated workstation security baseline or cannot review the installer and
+    third-party package sources.
+  deployment_models:
+  - local
   license_model: oss
   maturity: unknown
   status: needs-review
@@ -1763,6 +1908,11 @@
   verified_on: '2026-08-03'
   sources:
   - legacy:devopstools_final.md#L1069
+  - https://github.com/omacom/omarchy/blob/6a7e265491d655abe0a658e435b14dd3895d703f/README.md
+  - https://github.com/omacom/omarchy/blob/6a7e265491d655abe0a658e435b14dd3895d703f/LICENSE
+  - https://github.com/omacom/omarchy/blob/6a7e265491d655abe0a658e435b14dd3895d703f/manual/48-security.md
+  - https://github.com/omacom/omarchy/blob/6a7e265491d655abe0a658e435b14dd3895d703f/manual/01-welcome-to-omarchy.md
+  - https://github.com/omacom/omarchy/releases/tag/v4.5.0
   needs_review: true
 - id: ona-formerly-gitpod
   name: Ona (formerly Gitpod)
@@ -1795,7 +1945,8 @@
   needs_review: true
 - id: open-interpreter
   name: Open Interpreter
-  summary: Run AI that can execute tasks locally.
+  summary: Terminal coding agent with local command execution. The publisher's current Rust agent and
+    the original Python implementation have separate compatibility and execution boundaries.
   official_url: https://openinterpreter.com
   repository_url: https://github.com/KillianLucas/open-interpreter
   categories:
@@ -1809,10 +1960,13 @@
   - develop
   - test
   use_when:
-  - '* You want an AI that can execute code, manage files, and control your computer via natural language.'
+  - You can identify the installed implementation and review its command, file, network, model-provider,
+    and approval controls.
   avoid_when:
-  - '* You''re uncomfortable with AI having system-level access or need isolated sandboxed execution.'
-  deployment_models: []
+  - You rely on original Python behavior or require execution isolation that you have not verified for
+    the chosen release.
+  deployment_models:
+  - local
   license_model: oss
   maturity: unknown
   status: needs-review
@@ -1822,10 +1976,14 @@
   sources:
   - legacy:3_CI-CD-Automation/README.md#L178
   - legacy:devopstools_final.md#L418
+  - https://github.com/openinterpreter/openinterpreter/blob/a786d8474b0d7289320c16f00e852679fae7866e/README.md
+  - https://github.com/openinterpreter/openinterpreter/blob/a786d8474b0d7289320c16f00e852679fae7866e/LICENSE
+  - https://github.com/openinterpreter/openinterpreter/blob/a786d8474b0d7289320c16f00e852679fae7866e/SECURITY.md
+  - https://github.com/openinterpreter/openinterpreter/releases/tag/rust-v0.0.61
   needs_review: true
 - id: opencode
   name: OpenCode
-  summary: Open-source AI coding agent.
+  summary: "MIT-licensed open-source coding agent with independently billed or licensed model providers and optional online services."
   official_url: https://opencode.ai
   categories:
   - developer-experience-local-environments
@@ -1837,18 +1995,29 @@
   lifecycle_stages:
   - develop
   - test
-  use_when: []
-  avoid_when: []
-  deployment_models: []
+  use_when:
+  - "You want an open-source coding agent and can evaluate model provider, shell tools and repository permissions."
+  avoid_when:
+  - "You equate the agent's MIT source licence with free inference, private cloud services or unrestricted third-party model rights."
+  - "You cannot approve prompt/code disclosure and restrict the agent's file, shell and credential access."
+  deployment_models:
+  - "cli"
   license_model: oss
   maturity: unknown
-  status: needs-review
+  status: "active"
   alternatives: []
   tags: []
-  verified_on: '2026-08-03'
+  verified_on: "2026-10-30"
   sources:
-  - legacy:devopstools_final.md#L417
-  needs_review: true
+  - "legacy:devopstools_final.md#L417"
+  - "https://github.com/anomalyco/opencode/tree/92b2ca0dd727942e00aba3523ed141d53e78ea28"
+  - "https://github.com/anomalyco/opencode/blob/92b2ca0dd727942e00aba3523ed141d53e78ea28/LICENSE"
+  - "https://github.com/anomalyco/opencode/blob/92b2ca0dd727942e00aba3523ed141d53e78ea28/README.md"
+  - "https://opencode.ai"
+  needs_review: false
+  repository_url: "https://github.com/anomalyco/opencode"
+  license_spdx: "MIT"
+  repository_archived: false
 - id: openwiki
   name: OpenWiki
   summary: CLI that writes and maintains agent documentation for your codebase.
@@ -1907,9 +2076,11 @@
   needs_review: false
 - id: play-with-docker
   name: Play with Docker
-  summary: Interactive Docker playground; open-source platform with hosted labs site.
+  summary: Source for a browser-based Docker playground. The publisher announced that hosted Play with
+    Docker and Play with Kubernetes labs would become unavailable starting 2026-03-01.
   official_url: https://labs.play-with-docker.com
   repository_url: https://github.com/play-with-docker/play-with-docker
+  documentation_url: https://github.com/play-with-docker/play-with-docker/blob/62cb0727cab93cf4273017d33e965a5f26c83b05/README.md
   categories:
   - developer-experience-local-environments
   subcategories:
@@ -1921,10 +2092,12 @@
   - develop
   - test
   use_when:
-  - Quick Docker experiments, workshops, or demos without installing anything.
+  - You need the historical playground source or want to review its documented self-hosted development
+    setup.
   avoid_when:
-  - For persistent work—sessions are ephemeral.
-  deployment_models: []
+  - You need an available publisher-hosted lab or persistent Docker infrastructure.
+  deployment_models:
+  - self-hosted
   license_model: documentation
   maturity: unknown
   status: needs-review
@@ -1934,6 +2107,8 @@
   sources:
   - legacy:7_Development-Collaboration/README.md#L40
   - legacy:devopstools_final.md#L1070
+  - https://github.com/play-with-docker/play-with-docker/blob/62cb0727cab93cf4273017d33e965a5f26c83b05/README.md
+  - https://github.com/play-with-docker/play-with-docker/blob/62cb0727cab93cf4273017d33e965a5f26c83b05/LICENSE
   needs_review: true
 - id: postman
   name: Postman
@@ -1978,7 +2153,7 @@
   needs_review: false
 - id: prettier
   name: Prettier
-  summary: Opinionated formatter for JSON/YAML/Markdown and more.
+  summary: "Opinionated formatter for JavaScript, TypeScript, JSON, YAML, Markdown and other supported languages."
   official_url: https://prettier.io
   repository_url: https://github.com/prettier/prettier
   categories:
@@ -1995,17 +2170,21 @@
   - You want one formatter for JS/TS/JSON/YAML/Markdown with zero config debates.
   avoid_when:
   - For Python (use Black/Ruff) or languages Prettier doesn't support.
+  - "Formatting is not linting or code security analysis; optional plugins carry separate licenses and runtime constraints."
   deployment_models: []
+  license_spdx: "MIT"
   license_model: oss
   maturity: unknown
-  status: needs-review
+  status: "active"
   alternatives: []
   tags: []
-  verified_on: '2026-08-03'
+  verified_on: "2026-10-26"
   sources:
   - legacy:7_Development-Collaboration/README.md#L75
   - legacy:devopstools_final.md#L1115
-  needs_review: true
+  - "https://github.com/prettier/prettier/blob/3.9.10/LICENSE"
+  - "https://github.com/prettier/prettier/releases/tag/3.9.10"
+  needs_review: false
 - id: psscriptanalyzer
   name: PSScriptAnalyzer
   summary: Static code checker and formatter for PowerShell scripts and modules.
@@ -2094,9 +2273,11 @@
   needs_review: true
 - id: ramalama
   name: RamaLama
-  summary: AI-powered development assistant.
+  summary: CLI for fetching, running, and serving AI models with OCI-oriented workflows. It uses Podman
+    or Docker when available and attempts host execution when neither engine is installed.
   official_url: https://ramalama.ai
   repository_url: https://github.com/containers/ramalama
+  documentation_url: https://github.com/containers/ramalama/blob/58c808965f181c3b7c3fa9c3f6061d25811c053a/README.md
   categories:
   - developer-experience-local-environments
   subcategories:
@@ -2108,20 +2289,27 @@
   - develop
   - test
   use_when:
-  - '* You want to run LLMs locally in containers with OCI-native tooling.'
+  - You want to manage models from registries and run inference locally or serve a model through an API.
   avoid_when:
-  - '* You prefer cloud-hosted AI or don''t need containerized LLM management.'
-  deployment_models: []
+  - You require container-only execution and cannot ensure that a supported engine is available, or cannot
+    verify model and image provenance, GPU access, and effective runtime permissions.
+  deployment_models:
+  - local
+  - self-hosted
   license_model: oss
+  license_spdx: MIT
   maturity: unknown
-  status: needs-review
+  status: active
   alternatives: []
   tags: []
-  verified_on: '2026-08-03'
+  verified_on: '2026-11-23'
   sources:
   - legacy:3_CI-CD-Automation/README.md#L180
   - legacy:devopstools_final.md#L421
-  needs_review: true
+  - https://github.com/containers/ramalama/blob/58c808965f181c3b7c3fa9c3f6061d25811c053a/README.md
+  - https://github.com/containers/ramalama/blob/58c808965f181c3b7c3fa9c3f6061d25811c053a/LICENSE
+  - https://github.com/containers/ramalama/releases/tag/v0.26.0
+  needs_review: false
 - id: renovate
   name: Renovate
   summary: Renovate dependency-update automation that proposes repository changes as pull requests; its
@@ -2201,7 +2389,7 @@
   needs_review: true
 - id: ruff
   name: Ruff
-  summary: Ultra-fast Python linter/formatter.
+  summary: "Python linter and formatter implemented in Rust with configurable rule sets."
   official_url: https://docs.astral.sh/ruff
   repository_url: https://github.com/astral-sh/ruff
   categories:
@@ -2218,16 +2406,61 @@
   - As a drop-in replacement for Flake8 + isort + Black with 10–100× speed gains.
   avoid_when:
   - You depend on niche Flake8 plugins Ruff hasn't yet reimplemented.
+  - "Not a universal drop-in for Black, Flake8 and isort plugins; check supported rules and preview settings."
   deployment_models: []
+  license_spdx: "MIT"
   license_model: oss
   maturity: unknown
-  status: needs-review
+  status: "active"
   alternatives: []
   tags: []
-  verified_on: '2026-08-03'
+  verified_on: "2026-10-26"
   sources:
   - legacy:7_Development-Collaboration/README.md#L76
   - legacy:devopstools_final.md#L1116
+  - "https://github.com/astral-sh/ruff/blob/0.17.2/LICENSE"
+  - "https://github.com/astral-sh/ruff/releases/tag/0.17.2"
+  needs_review: false
+- id: sandscale
+  name: Sandscale
+  summary: "Early-access hosted development service for running coding-agent tasks in on-demand Firecracker microVMs, keeping project files in persistent workspaces and leasing build hosts."
+  official_url: https://sandscale.dev/
+  documentation_url: https://docs.sandscale.dev/
+  categories:
+  - developer-experience-local-environments
+  subcategories:
+  - Developer Environment
+  roles:
+  - platform-engineer
+  - devops-engineer
+  - developer-experience-engineer
+  lifecycle_stages:
+  - develop
+  - test
+  - build
+  use_when:
+  - "You want to provision a sandbox per coding task through an API and run builds or tests away from developer laptops."
+  - "You need a persistent workspace between sessions or a separate host for a single build."
+  avoid_when:
+  - "Your policies prohibit sending source code to hosted environments or require a self-hosted control plane."
+  - "Your workload depends on capacity or features unavailable in your chosen region or plan."
+  deployment_models:
+  - hosted-saas
+  license_model: commercial
+  commercial_offering: true
+  maturity: emerging
+  status: active
+  alternatives: []
+  tags: []
+  verified_on: '2026-12-26'
+  sources:
+  - https://sandscale.dev/
+  - https://docs.sandscale.dev/
+  - https://sandscale.dev/pricing
+  - https://sandscale.dev/legal/terms
+  - https://sandscale.dev/changelog
+  - https://docs.sandscale.dev/concepts/workspaces
+  - https://docs.sandscale.dev/concepts/build-hosts
   needs_review: true
 - id: scrapling
   name: Scrapling
@@ -2257,7 +2490,7 @@
   needs_review: true
 - id: shfmt
   name: shfmt
-  summary: Shell formatter (`shfmt`).
+  summary: "Shell script formatter from the mvdan/sh parser and toolchain."
   official_url: https://pkg.go.dev/mvdan.cc/sh/v3
   repository_url: https://github.com/mvdan/sh
   categories:
@@ -2274,20 +2507,24 @@
   - Ever you have shell scripts in your repo—consistent formatting prevents merge conflicts.
   avoid_when:
   - Only if you have no shell scripts.
+  - "Formatting does not replace ShellCheck security lint; validate shell dialect and Go runtime version."
   deployment_models: []
+  license_spdx: "BSD-3-Clause"
   license_model: oss
   maturity: unknown
-  status: needs-review
+  status: "active"
   alternatives: []
   tags: []
-  verified_on: '2026-08-03'
+  verified_on: "2026-10-26"
   sources:
   - legacy:7_Development-Collaboration/README.md#L77
   - legacy:devopstools_final.md#L1117
-  needs_review: true
+  - "https://github.com/mvdan/sh/blob/v3.14.1/LICENSE"
+  - "https://github.com/mvdan/sh/releases/tag/v3.14.1"
+  needs_review: false
 - id: spec-kit
   name: Spec Kit
-  summary: Toolkit from GitHub for getting started with Spec-Driven Development.
+  summary: "MIT-licensed GitHub toolkit for specification-driven development workflows and templates that integrate with independently operated coding agents."
   repository_url: https://github.com/github/spec-kit
   categories:
   - developer-experience-local-environments
@@ -2299,18 +2536,29 @@
   lifecycle_stages:
   - develop
   - test
-  use_when: []
-  avoid_when: []
-  deployment_models: []
+  use_when:
+  - "You want a repeatable specification-to-plan-to-task workflow before delegating coding to an AI agent."
+  avoid_when:
+  - "You expect Spec Kit to run, validate or secure generated application code autonomously."
+  - "You assume external coding agents, models and hosted providers share Spec Kit's MIT licence."
+  deployment_models:
+  - "cli"
   license_model: oss
   maturity: unknown
-  status: needs-review
+  status: "active"
   alternatives: []
   tags: []
-  verified_on: '2026-08-03'
+  verified_on: "2026-10-30"
   sources:
-  - legacy:devopstools_final.md#L423
-  needs_review: true
+  - "legacy:devopstools_final.md#L423"
+  - "https://github.com/github/spec-kit/tree/2a23a848f888de05f0107061d45232c485d6bae0"
+  - "https://github.com/github/spec-kit/blob/2a23a848f888de05f0107061d45232c485d6bae0/LICENSE"
+  - "https://github.com/github/spec-kit/blob/2a23a848f888de05f0107061d45232c485d6bae0/README.md"
+  - "https://github.github.com/spec-kit/"
+  needs_review: false
+  documentation_url: "https://github.github.com/spec-kit/"
+  license_spdx: "MIT"
+  repository_archived: false
 - id: stackblitz
   name: StackBlitz
   summary: Browser-based development environment powered by in-browser WebContainers.
@@ -2436,9 +2684,12 @@
   commercial_offering: true
 - id: tabby
   name: Tabby
-  summary: Self-hosted AI coding assistant.
+  summary: Self-hosted AI coding assistant from TabbyML with a code completion server and IDE extensions,
+    including separately licensed Enterprise components.
   official_url: https://www.tabbyml.com
   repository_url: https://github.com/TabbyML/tabby
+  repository_archived: true
+  documentation_url: https://tabby.tabbyml.com/docs/welcome/
   categories:
   - developer-experience-local-environments
   subcategories:
@@ -2450,11 +2701,14 @@
   - develop
   - test
   use_when:
-  - '* You want a self-hosted GitHub Copilot alternative with full control over your data and model.'
+  - You can operate a coding-assistant server and review which code context, model backends, and credentials
+    are used.
   avoid_when:
-  - '* You lack GPU infrastructure for self-hosting or want zero-maintenance AI code completion.'
-  deployment_models: []
-  license_model: oss
+  - You need a managed service or cannot govern source-code egress, model rights, and Enterprise terms
+    for your deployment.
+  deployment_models:
+  - self-hosted
+  license_model: open-core
   maturity: unknown
   status: needs-review
   alternatives: []
@@ -2463,12 +2717,21 @@
   sources:
   - legacy:3_CI-CD-Automation/README.md#L184
   - legacy:devopstools_final.md#L424
+  - https://github.com/TabbyML/tabby/blob/21b29048d7bcf6b94f9f482f2d0fd05efadfd19f/README.md
+  - https://github.com/TabbyML/tabby/blob/21b29048d7bcf6b94f9f482f2d0fd05efadfd19f/LICENSE
+  - https://github.com/TabbyML/tabby/blob/21b29048d7bcf6b94f9f482f2d0fd05efadfd19f/ee/LICENSE
+  - https://tabby.tabbyml.com/docs/welcome/
+  - https://tabby.tabbyml.com/docs/administration/license/
+  - https://tabby.tabbyml.com/terms/
+  - https://api.github.com/repos/TabbyML/tabby
   needs_review: true
 - id: tabby-terminal
   name: Tabby (Terminal)
-  summary: Cross-platform terminal emulator with built-in SSH, serial, and theming/plugins.
+  summary: Desktop terminal emulator and SSH and serial client for Windows, macOS, and Linux, with plugin
+    support including optional SFTP.
   official_url: https://tabby.sh
   repository_url: https://github.com/eugeny/tabby
+  documentation_url: https://github.com/Eugeny/tabby/blob/467ce8ebfa467fb88cf6d154c9a5891e3d3647f0/README.md
   categories:
   - developer-experience-local-environments
   subcategories:
@@ -2480,20 +2743,26 @@
   - develop
   - test
   use_when:
-  - You want a modern, extensible terminal with SSH management built in.
+  - You want to manage local shells, remote SSH sessions, or serial connections from one desktop client.
   avoid_when:
-  - You prefer lightweight, native terminals (iTerm2, Windows Terminal) and manage SSH via config files.
-  deployment_models: []
+  - You cannot govern third-party plugins or how SSH keys, agent forwarding, and synchronized connection
+    profiles are handled.
+  deployment_models:
+  - local
   license_model: oss
+  license_spdx: MIT
   maturity: unknown
-  status: needs-review
+  status: active
   alternatives: []
   tags: []
-  verified_on: '2026-08-03'
+  verified_on: '2026-11-23'
   sources:
   - legacy:7_Development-Collaboration/README.md#L41
   - legacy:devopstools_final.md#L1071
-  needs_review: true
+  - https://github.com/Eugeny/tabby/blob/467ce8ebfa467fb88cf6d154c9a5891e3d3647f0/README.md
+  - https://github.com/Eugeny/tabby/blob/467ce8ebfa467fb88cf6d154c9a5891e3d3647f0/LICENSE
+  - https://github.com/Eugeny/tabby/releases/tag/v1.0.238
+  needs_review: false
 - id: termic
   name: Termic
   summary: Desktop development workspace combining agent sessions, terminals, Git worktrees, and review
@@ -2880,7 +3149,7 @@
   needs_review: true
 - id: yamllint
   name: yamllint
-  summary: YAML linter (structure + style checks).
+  summary: "YAML syntax and style linter with configurable formatting and validation rules."
   repository_url: https://github.com/adrienverge/yamllint
   categories:
   - developer-experience-local-environments
@@ -2896,17 +3165,22 @@
   - YAML-heavy projects (k8s manifests, CI configs) need consistent style.
   avoid_when:
   - Prettier already handles your YAML formatting needs.
+  - "Does not validate Kubernetes resource schemas or Helm/Kustomize policies."
   deployment_models: []
+  license_spdx: "GPL-3.0-or-later"
   license_model: oss
   maturity: unknown
-  status: needs-review
+  status: "active"
   alternatives: []
   tags: []
-  verified_on: '2026-08-03'
+  verified_on: "2026-10-26"
   sources:
   - legacy:7_Development-Collaboration/README.md#L78
   - legacy:devopstools_final.md#L1118
-  needs_review: true
+  - "https://github.com/adrienverge/yamllint/blob/v1.38.0/LICENSE"
+  - "https://github.com/adrienverge/yamllint/releases/tag/v1.38.0"
+  - "https://github.com/adrienverge/yamllint/blob/v1.38.0/pyproject.toml"
+  needs_review: false
 - id: yazi
   name: Yazi
   summary: Blazing-fast terminal file manager written in Rust with async I/O.

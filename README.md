@@ -17,15 +17,15 @@ The DevOps ecosystem changes faster than a static list can safely represent: pro
 
 | Measure | Current value |
 |---|---:|
-| Canonical tool and resource records | **1,426** |
+| Canonical tool and resource records | **1,429** |
 | Categories | **30** |
 | Engineering roles | **13** |
 | Lifecycle stages | **12** |
-| Records not flagged for review | **786** |
-| Records requiring review | **640** |
-| Deprecated, archived, or historical records | **14** |
-| Archived source repositories | **12** |
-| Most recent recorded verification date | **2026-10-22** |
+| Records not flagged for review | **895** |
+| Records requiring review | **534** |
+| Deprecated, archived, or historical records | **17** |
+| Archived source repositories | **20** |
+| Most recent recorded verification date | **2026-12-26** |
 
 Review debt is deliberate and actionable; it is not hidden to improve the numbers. A record marked `needs-review` is useful discovery context, not a verified recommendation.
 
@@ -45,13 +45,15 @@ Review debt is deliberate and actionable; it is not hidden to improve the number
 
 ## How the catalog is built
 
+Maintainers review primary sources and record the evidence in canonical YAML. Schema and policy checks validate the records. The generator then builds the category, role and lifecycle pages. These views and the maintained decision guides help readers compare tools.
+
 ```mermaid
 flowchart LR
     A[Primary sources] --> B[Evidence review]
     B --> C[Canonical YAML]
     C --> D[Schema and policy validation]
     D --> E[Generated documentation]
-    E --> F[Category, role, lifecycle and decision views]
+    E --> F[Category, role and lifecycle views]
 ```
 
 - `data/tools/*.yaml` stores the canonical records; `data/taxonomy.yaml` defines the allowed vocabulary.
@@ -96,25 +98,25 @@ needs_review: false
 | [Virtualization, bare metal and homelab](docs/categories/virtualization-bare-metal-homelab.md) | 72 |
 | [Containers and image tooling](docs/categories/containers-image-tooling.md) | 23 |
 | [Kubernetes distributions and operations](docs/categories/kubernetes-distributions-operations.md) | 152 |
-| [Kubernetes networking, storage and add-ons](docs/categories/kubernetes-networking-storage-addons.md) | 136 |
-| [CI, build and testing](docs/categories/ci-build-testing.md) | 87 |
+| [Kubernetes networking, storage and add-ons](docs/categories/kubernetes-networking-storage-addons.md) | 137 |
+| [CI, build and testing](docs/categories/ci-build-testing.md) | 88 |
 | [CD, GitOps, release and promotion](docs/categories/cd-gitops-release-promotion.md) | 36 |
 | [Artifact and package management](docs/categories/artifact-package-management.md) | 21 |
 | [Platform engineering and internal developer platforms](docs/categories/platform-engineering-idp.md) | 13 |
-| [Developer experience and local environments](docs/categories/developer-experience-local-environments.md) | 111 |
-| [Monitoring, metrics, logs and tracing](docs/categories/monitoring-metrics-logs-tracing.md) | 102 |
+| [Developer experience and local environments](docs/categories/developer-experience-local-environments.md) | 112 |
+| [Monitoring, metrics, logs and tracing](docs/categories/monitoring-metrics-logs-tracing.md) | 100 |
 | [SRE, incident response and on-call](docs/categories/sre-incident-response-on-call.md) | 24 |
 | [Backup, disaster recovery and resilience](docs/categories/backup-disaster-recovery-resilience.md) | 16 |
 | [Chaos and performance engineering](docs/categories/chaos-performance-engineering.md) | 26 |
 | [Application and cloud security](docs/categories/application-cloud-security.md) | 186 |
 | [IAM, secrets and certificate management](docs/categories/iam-secrets-certificates.md) | 44 |
-| [Software supply-chain security](docs/categories/software-supply-chain-security.md) | 21 |
+| [Software supply-chain security](docs/categories/software-supply-chain-security.md) | 22 |
 | [Policy, governance and compliance](docs/categories/policy-governance-compliance.md) | 5 |
 | [FinOps and sustainability](docs/categories/finops-sustainability.md) | 32 |
 | [Databases, caching and data infrastructure](docs/categories/databases-caching-data-infrastructure.md) | 30 |
 | [Serverless, edge and WebAssembly](docs/categories/serverless-edge-webassembly.md) | 10 |
 | [Workflow automation and ChatOps](docs/categories/workflow-automation-chatops.md) | 18 |
-| [MLOps, LLMOps and AI infrastructure](docs/categories/mlops-llmops-ai-infrastructure.md) | 83 |
+| [MLOps, LLMOps and AI infrastructure](docs/categories/mlops-llmops-ai-infrastructure.md) | 84 |
 | [Documentation, learning and career resources](docs/categories/documentation-learning-career.md) | 64 |
 | [Emerging and experimental tools](docs/categories/emerging-experimental.md) | 57 |
 | [Deprecated and historical tools](docs/categories/deprecated-historical.md) | 8 |
@@ -131,23 +133,23 @@ needs_review: false
 
 | Model | Meaning | Records |
 |---|---|---:|
-| `oss` | Source claims an OSI-approved licence; verify SPDX before adoption. | 934 |
-| `source-available` | Source is visible under a non-OSI or restricted licence. | 27 |
-| `open-core` | OSS/community core with commercial features or service. | 113 |
-| `commercial` | Proprietary commercial product. | 163 |
+| `oss` | Source claims an OSI-approved licence; verify SPDX before adoption. | 935 |
+| `source-available` | Source is visible under a non-OSI or restricted licence. | 31 |
+| `open-core` | OSS/community core with commercial features or service. | 109 |
+| `commercial` | Proprietary commercial product. | 193 |
 | `free-saas` | Hosted service with a free offering. | 6 |
-| `documentation` | Learning or documentation resource. | 106 |
-| `unknown` | Reliable licence evidence has not been recorded. | 77 |
+| `documentation` | Learning or documentation resource. | 103 |
+| `unknown` | Reliable licence evidence has not been recorded. | 52 |
 
 ## Project-status legend
 
 | Status | Meaning | Records |
 |---|---|---:|
-| `active` | Maintained according to recorded primary-source evidence. | 772 |
-| `needs-review` | Imported but not yet fully verified. | 640 |
+| `active` | Maintained according to recorded primary-source evidence. | 883 |
+| `needs-review` | Imported but not yet fully verified. | 529 |
 | `deprecated` | Superseded or discouraged by its maintainer. | 2 |
-| `archived` | Repository or product is archived. | 10 |
-| `historical` | Retained for context or migration work. | 2 |
+| `archived` | Repository or product is archived. | 12 |
+| `historical` | Retained for context or migration work. | 3 |
 
 ## Methodology and trust model
 
@@ -160,6 +162,8 @@ Metadata is evidence-backed, not guaranteed forever. Consumers should re-check c
 Edit canonical YAML, provide primary-source evidence, regenerate documentation, and open a focused pull request. Do not manually edit generated pages or resolve review flags without evidence. Start with [CONTRIBUTING.md](CONTRIBUTING.md) or use a [structured issue template](https://github.com/goozcena-gnl/devops-tools-catalog/issues/new/choose).
 
 Security concerns belong in [SECURITY.md](SECURITY.md), not a public issue.
+
+See [catalog accessibility and barrier reporting](ACCESSIBILITY.md) for alternative reading paths and ways to report a documentation barrier.
 
 ## Validation
 

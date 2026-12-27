@@ -1,20 +1,20 @@
 {
-  "canonical_records": 1426,
+  "canonical_records": 1429,
   "categories": 30,
   "license_models": {
-    "commercial": 163,
-    "documentation": 106,
+    "commercial": 193,
+    "documentation": 103,
     "free-saas": 6,
-    "open-core": 113,
-    "oss": 934,
-    "source-available": 27,
-    "unknown": 77
+    "open-core": 109,
+    "oss": 935,
+    "source-available": 31,
+    "unknown": 52
   },
   "statuses": {
-    "active": 772,
-    "archived": 10,
+    "active": 883,
+    "archived": 12,
     "deprecated": 2,
-    "historical": 2,
-    "needs-review": 640
+    "historical": 3,
+    "needs-review": 529
   }
 }

@@ -28,53 +28,53 @@
 - [Apache CloudStack](https://cloudstack.apache.org) — Open source infrastructure-as-a-service platform for building and managing private and public clouds.
 - [Apache HBase](https://hbase.apache.org/) — Distributed wide-column datastore integrated with the Hadoop ecosystem.
 - [Apache HTTP Server](https://httpd.apache.org/) — Modular HTTP server supporting web hosting, TLS, authentication, and reverse proxying.
-- [Apache Kafka](https://kafka.apache.org) — Distributed event streaming platform.
+- [Apache Kafka](https://kafka.apache.org) — Distributed event streaming platform for replicated topic logs, independent consumers and replay.
 - [Apache Tomcat](https://tomcat.apache.org/) — Java web application server implementing Jakarta servlet and related specifications.
 - [Apache ZooKeeper](https://zookeeper.apache.org/) — Distributed coordination service for naming, configuration, and synchronization.
 - [Aralez](https://github.com/sadoyan/aralez) — Rust reverse proxy built on Cloudflare Pingora, with TLS, authentication, load balancing, and dynamic discovery through Consul and Kubernetes.
 - [Arcane](https://getarcane.app/) — Self-hosted web interface for managing Docker containers, images, networks, and Compose projects.
 - [Argo CD](https://argo-cd.readthedocs.io/en/stable/) — Declarative GitOps continuous delivery for Kubernetes.
-- [ArgoCD Agent](https://argocd-agent.readthedocs.io/latest) — Agent-based architecture for ArgoCD to manage remote clusters.
+- [ArgoCD Agent](https://argocd-agent.readthedocs.io/latest) — Agent and principal components for managing remote Argo CD clusters over authenticated mTLS connections; a separate project from Argo CD core.
 - [ArgoCD Diff Preview](https://dag-andersen.github.io/argocd-diff-preview/) — Pull-request diff tool for previewing Argo CD application manifest changes before sync.
 - [ArgoCD Image Updater](https://argocd-image-updater.readthedocs.io/en/stable/) — Automated image updates for ArgoCD.
 - [ArgoCD Vault Plugin](https://argocd-vault-plugin.readthedocs.io/en/stable/) — Integrates secrets from external stores into ArgoCD.
-- [Arize Phoenix](https://arize.com/docs/phoenix) — LLM observability and evaluation platform.
+- [Arize Phoenix](https://arize.com/docs/phoenix) — Self-hostable AI and LLM observability platform for OpenTelemetry/OpenInference tracing, evaluations and experiments; Phoenix server is ELv2 licensed.
 - [ARM Templates](https://learn.microsoft.com/en-us/azure/azure-resource-manager/templates/overview) — Azure Resource Manager JSON template format for declarative Azure deployments, with Bicep recommended for new authoring.
 - [Atlantis](https://www.runatlantis.io) — Self-hosted pull-request automation for Terraform and OpenTofu plans and applies.
 - [atmos](https://atmos.tools) — Runtime and framework for orchestrating Terraform, OpenTofu, and Helmfile configurations at scale.
 - [Atmosly](https://atmosly.com) — Platform engineering automation for self-service environments and app delivery.
 - [AttuneOps](https://attuneops.io/) — Infrastructure orchestration application for authoring and running resumable multi-host automation procedures.
-- [AutoGen](https://microsoft.github.io/autogen/stable/index.html) — Microsoft framework for building single-agent and multi-agent applications, runtimes, and extensions.
+- [AutoGen](https://microsoft.github.io/autogen/stable/index.html) (review required) — Archived Microsoft multi-agent framework retained for legacy use and migration.
 - [Awesome Kubernetes Architecture Diagrams](https://github.com/philippemerle/Awesome-Kubernetes-Architecture-Diagrams) — Collection of Kubernetes architecture diagrams.
 - [awesome-codex-subagents](https://github.com/VoltAgent/awesome-codex-subagents) — Collection of 130+ specialized Codex subagents for a wide range of development use cases.
 - [AWS ACK RDS Controller](https://github.com/aws-controllers-k8s/rds-controller) — AWS Controllers for Kubernetes (ACK) operator for managing RDS resources.
-- [AWS Billing and Cost Management MCP Server](https://aws.amazon.com/blogs/aws-cloud-financial-management/aws-announces-billing-and-cost-management-mcp-server) — MCP server for AWS Billing & Cost Management use cases (announced by AWS).
+- [AWS Billing and Cost Management MCP Server](https://aws.amazon.com/blogs/aws-cloud-financial-management/aws-announces-billing-and-cost-management-mcp-server) — Apache-2.0 AWS Labs MCP server wrapping Billing and Cost Management APIs using caller AWS credentials; API quotas and charges still apply.
 - [AWS CDK](https://aws.amazon.com/cdk) — Infrastructure as code framework that defines cloud resources in familiar programming languages.
 - [AWS CLI](https://aws.amazon.com/cli/) — Official command-line interface for administering Amazon Web Services from shells and automation.
 - [AWS CloudFormation](https://aws.amazon.com/cloudformation) — Managed AWS infrastructure provisioning service for modeling resources as templates and stacks.
 - [AWS Fargate](https://aws.amazon.com/fargate/) — AWS-managed serverless container compute execution model used by Amazon ECS tasks and Amazon EKS pods.
 - [AWS Lambda](https://aws.amazon.com/lambda) — Serverless compute service by AWS.
-- [AWS MCP](https://awslabs.github.io/mcp) — AWS implementation of Model Context Protocol.
+- [AWS MCP](https://awslabs.github.io/mcp) — AWS Labs collection of Apache-2.0 MCP servers for AWS services; individual servers require separate IAM and runtime configuration.
 - [AWS Storage Gateway](https://aws.amazon.com/storagegateway/) — Hybrid cloud storage service.
-- [Azure AI Foundry](https://learn.microsoft.com/en-us/azure/ai-foundry/what-is-azure-ai-foundry) — Azure platform for building, deploying, and operating AI solutions (models, agents, evaluation, safety).
+- [Azure AI Foundry](https://learn.microsoft.com/en-us/azure/ai-foundry/what-is-azure-ai-foundry) — Microsoft Foundry (formerly Azure AI Foundry) is an Azure-managed platform for models, agents and AI application operations, billed separately from its SDKs.
 - [Azure Bicep](https://learn.microsoft.com/en-us/azure/azure-resource-manager/bicep/overview) — Declarative IaC language for Azure Resource Manager deployments.
 - [Azure Container Apps](https://azure.microsoft.com/en-us/products/container-apps) — Azure service for running containerized apps.
 - [Azure Functions](https://azure.microsoft.com/en-us/products/functions) — Commercial managed Azure PaaS for event-driven and scheduled compute; the separately catalogued Functions Host runtime is open source.
 - [Azure Functions Host](https://github.com/Azure/azure-functions-host) — The runtime host and core execution engine for Azure Functions.
 - [Azure Linux](https://learn.microsoft.com/en-us/azure/azure-linux/azure-linux-overview) — Microsoft's CBL-Mariner-based Linux distribution optimized for container and cloud workloads on Azure.
-- [Azure MCP Server](https://learn.microsoft.com/en-us/azure/developer/azure-mcp-server) — Azure MCP server implementation.
+- [Azure MCP Server](https://learn.microsoft.com/en-us/azure/developer/azure-mcp-server) — Microsoft MCP server connecting AI agents to Azure services and resource operations; maintained in microsoft/mcp.
 - [Azure Service Operator](https://azure.github.io/azure-service-operator) — Azure Service Operator reconciles Azure resources from Kubernetes custom resources using Azure Resource Manager.
 - [Azure Verified Modules (AVM)](https://azure.github.io/Azure-Verified-Modules) — Microsoft-led Azure Verified Modules initiative defining standards and indexes for Bicep and Terraform resource and pattern modules; the central repository hosts governance and documentation, while implementations live in separate module repositories and registries.
-- [AzureNamingTool](https://github.com/Azure/AzureNamingTool) — NET Blazor app with REST API for generating and validating Azure resource names with SQLite-backed configuration.
+- [AzureNamingTool](https://github.com/Azure/AzureNamingTool) — Microsoft Azure Naming Tool web app and REST API for generating Azure resource names from administrator-defined conventions.
 - [Backstage](https://backstage.io) — Internal developer portal (IDP) / software catalog for improving developer experience.
-- [bbolt](https://pkg.go.dev/go.etcd.io/bbolt) — Embedded key/value store for Go applications.
+- [bbolt](https://pkg.go.dev/go.etcd.io/bbolt) — Embedded transactional key-value database for Go using a local file and a single writer.
 - [Bito](https://bito.ai) — Commercial AI code-review and codebase-intelligence platform for repositories, IDEs, CLIs, and engineering workflows.
 - [blocky](https://0xerr0r.github.io/blocky/latest/) — Configurable DNS proxy and ad blocker with upstream groups, caching, filtering, and Prometheus metrics.
 - [BotKube](https://botkube.io) — Kubernetes troubleshooting and monitoring platform with chat integrations and automation plugins.
 - [Bottlerocket](https://bottlerocket.dev) — Linux-based, security-hardened operating system purpose-built for running containers.
 - [BunkerWeb](https://www.bunkerweb.io) — Open source, cloud-native web application firewall and security gateway for reverse-proxy deployments.
 - [Bunnyshell](https://www.bunnyshell.com) — Environment-as-a-service platform for preview, staging, and ephemeral cloud environments driven by environment-as-code workflows.
-- [Caddy](https://caddyserver.com) — Extensible web server and reverse proxy with automatic HTTPS.
+- [Caddy](https://caddyserver.com) — Extensible web server, reverse proxy and HTTPS endpoint with automatic certificate management; not a GitOps reconciliation controller.
 - [Camunda 8](https://camunda.com) — Commercial process-orchestration platform for BPMN workflows and DMN decisions, offered as SaaS or Self-Managed with separate production licensing.
 - [Canonical Kubernetes](https://ubuntu.com/kubernetes) — Canonical's open-source Kubernetes distribution for production clusters across public cloud, on-premises, and edge infrastructure.
 - [Capacitor Next](https://gimlet.io/capacitor-next/) — Local-first web interface for Kubernetes resources, Helm history, and Flux reconciliation state.
@@ -86,24 +86,24 @@
 - [CasaVue](https://casavue.app) — Open-source progressive web application that indexes Kubernetes Ingress resources into a customizable application dashboard.
 - [Ceph](https://ceph.io/en) — Distributed storage system for object, block, and file storage.
 - [cert-manager](https://cert-manager.io) — Kubernetes X.509 certificate-management controller issuing and renewing certificates through configured issuers such as ACME and external CAs; it is distinct from Let's Encrypt, certbot and general secrets backends.
-- [CFEngine](https://cfengine.com) — Policy-based configuration management; community + commercial editions.
+- [CFEngine](https://cfengine.com) — Policy-driven convergent configuration management with GPL-licensed Community components and separately licensed Enterprise features.
 - [Chef Infra](https://www.chef.io/products/chef-infra) — Commercially distributed infrastructure configuration-management tooling with separately Apache-licensed upstream source.
-- [Chisel Operator](https://chisel.fyralabs.com) — Operator for managing Chisel tunnels in Kubernetes.
+- [Chisel Operator](https://chisel.fyralabs.com) — Kubernetes operator for exposing LoadBalancer services via Chisel SSH tunnels and external exit nodes.
 - [Cilium](https://cilium.io) — EBPF-based networking, observability, and security for Kubernetes.
 - [Civo](https://www.civo.com) — Cloud infrastructure provider focused on Kubernetes.
 - [ClickHouse](https://clickhouse.com) — Columnar database commonly used as an observability backend.
 - [Clonezilla](https://clonezilla.org/) — Bootable disk-imaging and cloning system for bare-metal backup, recovery, and machine deployment.
 - [Cloud Run functions](https://cloud.google.com/functions) — Managed event-driven functions deployed on the unified Google Cloud Run platform.
 - [CloudCustodian](https://cloudcustodian.io) — Cloud governance rules engine.
-- [Cloudflare Kubernetes Gateway](https://github.com/pl4nty/cloudflare-kubernetes-gateway) — Cloudflare gateway for Kubernetes clusters.
+- [Cloudflare Kubernetes Gateway](https://github.com/pl4nty/cloudflare-kubernetes-gateway) — Independently maintained Kubernetes Gateway API controller for exposing selected services via Cloudflare Tunnels.
 - [CloudFuze](https://www.cloudfuze.com) — Cloud file transfer and management.
 - [Cloudify](https://cloudify.co) — Cloud orchestration framework for automating application and infrastructure lifecycle across hybrid and multi-cloud environments.
 - [CloudNativePG](https://cloudnative-pg.io) — CloudNativePG operator manages PostgreSQL clusters on Kubernetes, including HA, backups, failover and recovery workflows.
 - [Cluster API](https://cluster-api.sigs.k8s.io) — Declarative APIs and tooling for provisioning, upgrading, and operating multiple Kubernetes clusters.
-- [Cluster API Provider AWS](https://cluster-api-aws.sigs.k8s.io) — Kubernetes-native declarative infrastructure provider for creating and operating self-managed and EKS clusters on AWS.
+- [Cluster API Provider AWS](https://cluster-api-aws.sigs.k8s.io) — Kubernetes Cluster API infrastructure provider for AWS self-managed Kubernetes clusters and EKS integrations.
 - [Cluster Bare Autoscaler](https://github.com/docent-net/cluster-bare-autoscaler) — Bare-metal Kubernetes autoscaler that powers nodes on or off based on cluster demand while safely cordoning and draining them.
 - [codebase-memory-mcp](https://github.com/DeusData/codebase-memory-mcp) — High-performance code intelligence MCP server that indexes repositories into a persistent knowledge graph.
-- [Composio](https://composio.dev) — Agent tooling platform for managed auth, app connectors, triggers, and sandboxed tool execution across developer and business apps.
+- [Composio](https://composio.dev) — MIT-licensed Composio SDK for agent tool integrations alongside distinct managed authentication, connectors and hosted workbench services.
 - [Compute Gardener](https://www.compute-gardener.com) — Carbon-aware Kubernetes scheduler for sustainable computing.
 - [Concierto Cloud](https://www.concierto.cloud) — Cloud management platform.
 - [Confidential Containers](https://confidentialcontainers.org) — CNCF project for running Kubernetes pods inside hardware-backed Trusted Execution Environments (TEEs).
@@ -124,7 +124,7 @@
 - [crossview](https://github.com/crossplane-contrib/crossview) — Standard UI dashboard for Crossplane resources.
 - [crun](https://github.com/containers/crun) — OCI container runtime implemented in C for running Linux containers.
 - [crust-gather](https://deepwiki.com/crust-gather/crust-gather) — Kubectl plugin for collecting Kubernetes cluster state, logs, and events into browsable snapshots for debugging and post-mortem analysis.
-- [ctop](https://ctop.sh) — Container metrics viewer (top-like).
+- [ctop](https://ctop.sh) — Terminal interface for Docker and runc container metrics, process state and interactive troubleshooting.
 - [Dapr](https://dapr.io) — Distributed application runtime for microservices.
 - [Datree](https://github.com/datreeio/datree) — Kubernetes policy enforcement tool.
 - [DC/OS](https://dcos.io) — Open-source datacenter operating system built on Apache Mesos for running containers and distributed services.
@@ -139,7 +139,7 @@
 - [Docker Agent](https://docker.github.io/docker-agent/) — Declarative multi-agent framework from Docker for defining AI agents, tools, and orchestration flows with YAML-based configuration.
 - [Docker Compose](https://docs.docker.com/compose/) — Declarative tool for defining and running multi-container applications from a Compose file.
 - [Docker Desktop](https://www.docker.com/products/docker-desktop) — Proprietary desktop application bundling Docker container, image, Kubernetes, and developer tooling for macOS, Windows, and Linux.
-- [Docker Hub MCP](https://hub.docker.com/mcp) — Docker Hub surface for discovering the containerized servers in Docker's MCP Catalog.
+- [Docker Hub MCP](https://hub.docker.com/mcp) — Docker Hub's discovery catalog for container-packaged MCP servers; it is distinct from the MIT-licensed Docker MCP Gateway and registry repositories.
 - [Docker MCP Gateway](https://github.com/docker/mcp-gateway) — Docker CLI plugin and gateway for discovering, running, and routing MCP servers in containers.
 - [Docker Swarm](https://docs.docker.com/engine/swarm) — Ambiguous umbrella name spanning current Swarm mode embedded in Docker Engine and the archived historical standalone Docker Swarm project.
 - [Dockhand](https://dockhand.pro/) — Self-hosted Docker management application for containers, Compose stacks, images, volumes, networks, and multiple Docker environments.
@@ -152,32 +152,32 @@
 - [EasyMile PostgreSQL Operator](https://easymile.github.io/postgresql-operator) — Kubernetes operator for managing PostgreSQL instances.
 - [ecc.tools](https://ecc.tools) — OSS-first ecosystem for agent skills, agents, and security tooling around AI coding workflows.
 - [Eclipse Jetty](https://jetty.org/) — Java HTTP server and servlet container usable standalone or embedded.
-- [EKS Node Viewer](https://github.com/awslabs/eks-node-viewer) — Visualize EKS node usage and capacity.
+- [EKS Node Viewer](https://github.com/awslabs/eks-node-viewer) — Terminal view of EKS node allocatable capacity against scheduled pod resource requests, not measured usage.
 - [Elemental](https://elemental.docs.rancher.com/) — Rancher-integrated stack for centrally managing immutable operating-system images on Kubernetes nodes.
 - [env zero](https://www.envzero.com/) — Commercial infrastructure-as-code control platform for self-service environments, workflow automation, policy, governance, and cloud-cost management.
 - [Envoy](https://www.envoyproxy.io) — Cloud-native L4/L7 proxy used for edge routing, service networking, and observability-aware traffic control.
 - [Envoy Gateway](https://gateway.envoyproxy.io) — Application-gateway control plane that provisions and configures Envoy Proxy using Kubernetes Gateway API resources; Envoy Proxy supplies the traffic dataplane and Gateway API defines the configuration standard.
-- [etcd](https://etcd.io) — Distributed, reliable key-value store used as the primary data store for Kubernetes.
-- [etckeeper](https://etckeeper.branchable.com) — Version control for `/etc` (tracks config changes in Git).
+- [etcd](https://etcd.io) — Distributed consistent key-value store for control-plane state, including Kubernetes cluster metadata.
+- [etckeeper](https://etckeeper.branchable.com) — Tracks /etc configuration and metadata in a version-control system, with Git as the default.
 - [Eureka](https://github.com/Netflix/eureka) — Service registry supporting client-side discovery and failover.
-- [Evidently](https://github.com/evidentlyai/evidently) — Open-source evaluation and monitoring framework for ML and AI systems.
+- [Evidently](https://www.evidentlyai.com/) — Apache-2.0 Python framework for data quality, drift monitoring and ML/LLM evaluations; separate Evidently Cloud offers managed capabilities.
 - [Exoscale SKS](https://www.exoscale.com/sks/) — Exoscale managed Kubernetes service with managed control planes and cloud infrastructure integration.
 - [Exoway](https://www.exoway.io) — Cloud infrastructure and hosting services.
 - [External Secrets Operator](https://external-secrets.io/main) — Sync external secrets into Kubernetes.
 - [ExternalDNS](https://kubernetes-sigs.github.io/external-dns/latest) — Kubernetes controller that observes resources such as Services and Ingresses and synchronizes DNS records through configured provider integrations; it is not a DNS server, ingress controller or DNS provider.
 - [Falco](https://falco.org) — Runtime security for cloud-native environments.
 - [Firecracker](https://firecracker-microvm.github.io) — Lightweight virtualization for microVMs.
-- [flannel](https://github.com/flannel-io/flannel) — Simple Layer 3 network fabric (CNI) for Kubernetes.
+- [flannel](https://github.com/flannel-io/flannel) — Kubernetes layer-3 network fabric for pod traffic across nodes; network policy requires a separate controller.
 - [Flatcar Container Linux](https://www.flatcar.org) — Immutable Linux distro for containers.
 - [Flawless](https://github.com/William-Lu-stack/Flawless) — AI SRE AgenticOps agent for autonomous incident detection, diagnosis, and remediation across Kubernetes and cloud infrastructure.
 - [Flux](https://fluxcd.io) — Open and extensible GitOps toolkit for Kubernetes.
 - [Flux Operator](https://fluxoperator.dev) — ControlPlane-maintained Kubernetes operator installing, configuring and upgrading Flux CD instances through FluxInstance resources, with additional self-service APIs. Its AGPL-3.0 software is separate from Flux CD core and commercial ControlPlane distribution/support terms.
-- [flux9s](https://flux9s.ca) — K9s-inspired terminal UI for Flux resources, controller health, and GitOps state.
-- [Forecastle](https://github.com/stakater/Forecastle) — Kubernetes dashboard that discovers and displays application URLs from Ingress annotations as a dynamic launchpad.
+- [flux9s](https://flux9s.ca) — Terminal UI for inspecting Flux GitOps controllers and Kubernetes workloads, with RBAC-gated cluster operations.
+- [Forecastle](https://github.com/stakater/Forecastle) — Kubernetes application launchpad that discovers configured application URLs across namespaces and custom resources.
 - [FreeLens](https://freelensapp.github.io) — Community-maintained Kubernetes IDE fork.
 - [fulling](https://github.com/FullAgent/fulling) — AI-powered full-stack engineer agent built with Next.js, Claude, and PostgreSQL, using Kubernetes as infrastructure.
 - [FuturFusion](https://futurfusion.io) — Commercial virtualization management and migration suite built on open-source infrastructure for operating and moving workloads away from VMware estates.
-- [Garage](https://garagehq.deuxfleurs.fr) — Lightweight S3-compatible object storage.
+- [Garage](https://garagehq.deuxfleurs.fr) — Self-hosted S3-compatible distributed object store for small to medium geo-distributed clusters.
 - [Garage WebUI](https://github.com/khairul169/garage-webui) — Independent, self-hosted web administration interface for Garage object storage, packaged as a container and maintained separately from Garage itself.
 - [Garden](https://garden.io) — Developer-first automation for building/testing/deploying cloud-native apps.
 - [Gardener](https://gardener.cloud/) — Kubernetes API-driven system for creating and operating homogeneous managed Kubernetes clusters across infrastructure providers.
@@ -185,22 +185,22 @@
 - [genai-agentos](https://github.com/genai-works-org/genai-agentos) — Framework for building, running, and managing multi-agent AI workflows.
 - [git-sync](https://github.com/kubernetes/git-sync) — Sidecar app that clones a Git repository and keeps it synchronized with upstream.
 - [GitHub Actions](https://github.com/features/actions) — GitHub's CI/CD platform on GitHub.com or self-hosted GitHub Enterprise Server, with platform terms separate from the MIT runner and independent action licences.
-- [GitHub Copilot](https://github.com/features/copilot) — AI-powered code completion assistant.
-- [GitHub MCP Server](https://github.com/github/github-mcp-server) — GitHub's MCP server implementation.
+- [GitHub Copilot](https://github.com/features/copilot) — GitHub's managed AI coding assistant and agent offerings with account- and feature-dependent plans, usage quotas and data policies.
+- [GitHub MCP Server](https://github.com/github/github-mcp-server) — Official GitHub MCP server exposing repository, issue and pull-request operations through local or GitHub-hosted connections.
 - [GitLab](https://about.gitlab.com) — GitLab source-control and CI/CD product family, offered as GitLab.com SaaS and Self-Managed deployments, with MIT base code and separately licensed Enterprise features and subscriptions.
 - [GitLab CI](https://docs.gitlab.com/ci/) — GitLab's CI/CD pipeline platform across GitLab.com and self-managed editions, with separately deployed GitLab Runner and distinct Community, Enterprise and service terms.
-- [GitLab MCP Server](https://docs.gitlab.com/user/gitlab_duo/model_context_protocol/mcp_server) — GitLab MCP server documentation.
+- [GitLab MCP Server](https://docs.gitlab.com/user/model_context_protocol/mcp_server/) — GitLab's documented MCP server interface for authorized GitLab-project tools; editions, account entitlements, OAuth scopes and instance configuration must be checked.
 - [GitOps Bridge](https://github.com/gitops-bridge-dev/gitops-bridge) — GitOps Bridge is a community pattern and example repository passing cluster-provisioning metadata from IaC to GitOps-managed Kubernetes addons and workloads. Its Terraform/Argo CD example is described as stable; Flux integration is listed as in progress, not universal executable-platform support.
 - [GoCD](https://www.gocd.org) — Apache-2.0 continuous-delivery server with agents, pipeline dependencies, materials and value-stream visibility; plugins and support terms remain separate.
 - [Goldilocks](https://goldilocks.docs.fairwinds.com/) — Kubernetes resource requests/limits right-sizing dashboard (VPA-based).
 - [Google Cloud Platform](https://cloud.google.com) — Cloud services by Google.
 - [Google Cloud Run](https://cloud.google.com/run) — Fully managed Google Cloud application platform for running services, jobs, worker pools, and functions from code or containers.
 - [Google Kubernetes Engine (GKE)](https://cloud.google.com/kubernetes-engine) — Managed Kubernetes service with Standard and Autopilot operating modes on Google Cloud.
-- [Grafana MCP](https://github.com/grafana/mcp-grafana) — Model Context Protocol for Grafana.
-- [gVisor](https://gvisor.dev) — Application kernel and container sandbox runtime that provides strong isolation between containers and the host.
+- [Grafana MCP](https://github.com/grafana/mcp-grafana) — MCP server for Grafana observability queries and permission-controlled dashboard and alerting operations.
+- [gVisor](https://gvisor.dev) — Linux container sandbox providing a userspace application kernel and OCI-compatible runsc runtime for stronger isolation.
 - [HAMi](https://project-hami.io) — Heterogeneous AI computing virtualization middleware.
-- [Hanoi CLI](https://github.com/k-krew/hanoi-cli) — Interactive rebalance advisor for Kubernetes.
-- [HAProxy](https://www.haproxy.org) — Reliable, high-performance TCP/HTTP load balancer.
+- [Hanoi CLI](https://github.com/k-krew/hanoi-cli) — Read-only Kubernetes node-balance advisor that analyzes pod placement and suggests simulated redistribution plans.
+- [HAProxy](https://www.haproxy.org) — General-purpose high-performance TCP/HTTP reverse proxy and load balancer, distinct from HAProxy Kubernetes Ingress.
 - [HAProxy Data Plane API](https://www.haproxy.com/documentation/dataplaneapi/) — API for managing HAProxy configuration, runtime operations, stats, and logs.
 - [HAProxy Kubernetes Ingress Controller](https://www.haproxy.com/documentation/kubernetes-ingress) — HAProxy-powered Kubernetes ingress controller for high-performance Layer 7 traffic management.
 - [Harvester](https://harvesterhci.io/) — Kubernetes-based hyperconverged infrastructure platform integrating KubeVirt virtualization and Longhorn storage.
@@ -229,12 +229,11 @@
 - [Hortator](https://hortator.ai) — Kubernetes operator and CLI for allowing AI agents to spawn guarded child-agent workloads.
 - [HPE Morpheus Software](https://www.hpe.com/us/en/products/software/morpheus-software.html) — HPE hybrid-cloud management software, with Enterprise capabilities for self-service provisioning, orchestration and governance across private and public clouds.
 - [Humanitec](https://humanitec.com) — Commercial platform orchestrator for building internal developer platforms across cloud and Kubernetes infrastructure.
-- [HwameiStor](https://hwameistor.io) — Cloud-native local storage system.
-- [Hybernate](https://okedeji.io/hybernate) — Kubernetes controller for scheduling pod hibernation (sleep and wake) to reduce resource consumption during off-peak hours.
+- [HwameiStor](https://hwameistor.io) — Kubernetes CSI local storage system providing local LVM and disk volumes, including replicated HA configurations.
 - [Hyper-V](https://learn.microsoft.com/en-us/windows-server/virtualization/hyper-v/overview) — Microsoft's native hypervisor for creating and running virtual machines on Windows and Windows Server.
 - [IBM Cloud](https://www.ibm.com/products/cloud) — Enterprise cloud services and infrastructure by IBM.
 - [Incus](https://linuxcontainers.org/incus/) — Modern system container and VM manager.
-- [Incus OS](https://linuxcontainers.org/incus-os) — Operating system images and distribution tooling for Incus environments.
+- [Incus OS](https://linuxcontainers.org/incus-os) — Immutable, API-managed host OS dedicated to Incus, with UEFI Secure Boot, TPM 2.0, and atomic A/B updates.
 - [Infracost](https://www.infracost.io) — Cost estimates for IaC projects.
 - [ingress2gateway](https://github.com/kubernetes-sigs/ingress2gateway) — Translate Ingress and provider-specific resources into Gateway API manifests.
 - [ipman](https://dialohq.github.io/ipman/) — Kubernetes operator that establishes encrypted IPsec connectivity between selected cluster networks.
@@ -246,47 +245,47 @@
 - [Juju](https://canonical.com/juju) — Open-source application orchestration engine for deploying and operating charm-based applications across machines and Kubernetes.
 - [k0rdent](https://docs.k0rdent.io/latest) — Kubernetes-native platform for distributed cluster lifecycle and multi-cluster service management.
 - [k0s](https://k0sproject.io) — Kubernetes distribution.
-- [k0smotron](https://k0smotron.io) — Kubernetes operator and Cluster API provider for managing hosted k0s control planes and child clusters inside Kubernetes.
+- [k0smotron](https://k0smotron.io) — Hosted k0s control-plane operator for managing child Kubernetes clusters through Cluster API.
 - [k10ls](https://github.com/besrabasant/k10ls) — Native Kubernetes API-based CLI for keeping port-forwards to pods and services open across clusters and contexts.
-- [k3d](https://k3d.io/stable) — Lightweight wrapper to run k3s (Rancher Lab's minimal Kubernetes distribution) in Docker.
+- [k3d](https://k3d.io/stable) — Docker-based local cluster wrapper running the lightweight k3s Kubernetes distribution.
 - [k3s](https://k3s.io) — Lightweight Kubernetes by Rancher.
 - [k3sup](https://github.com/alexellis/k3sup) — Command-line installer for bootstrapping and joining remote K3s nodes over SSH.
-- [K8s Cleaner (Sveltos)](https://gianlucam76.github.io/k8s-cleaner/) — Kubernetes resource cleaner.
-- [K8s Diagram Builder](https://www.k8sdiagram.fun/) — Open-source visual editor that imports Kubernetes YAML into resource diagrams and generates YAML from edited topologies.
-- [k8s-csi-s3](https://github.com/yandex-cloud/k8s-csi-s3) — CSI driver for mounting S3-compatible object storage as Kubernetes persistent volumes.
-- [k8s-d2](https://github.com/vieitesss/k8s-d2) — Generate D2 diagrams from Kubernetes topology and resources.
-- [k8s-mechanic](https://github.com/lenaxia/k8s-mechanic) — Kubernetes controller that proposes GitOps pull requests for observed cluster failures with human approval.
+- [K8s Cleaner (Sveltos)](https://gianlucam76.github.io/k8s-cleaner/) — Kubernetes controller that finds stale or unhealthy resources and can notify, transform or delete them.
+- [K8s Diagram Builder](https://k8sdiagram.kazekit.com/) — Open-source visual editor that imports Kubernetes YAML into resource diagrams and generates YAML from edited topologies.
+- [k8s-csi-s3](https://github.com/yandex-cloud/k8s-csi-s3) — Kubernetes CSI driver that exposes S3-compatible object storage through FUSE-mounted persistent volumes.
+- [k8s-d2](https://github.com/vieitesss/k8s-d2) — CLI that converts observed Kubernetes resource topology into D2 diagrams, with optional SVG rendering.
+- [k8s-mechanic](https://github.com/lenaxia/k8s-mechanic) — In-cluster Kubernetes failure investigator that opens proposed GitOps remediation pull requests for human review.
 - [k8s-sidecar](https://github.com/kiwigrid/k8s-sidecar) — Kubernetes sidecar container that watches ConfigMaps/Secrets and syncs files.
-- [K8sGPT](https://k8sgpt.ai) — AI-powered Kubernetes troubleshooting.
-- [k8sql](https://github.com/ndenev/k8sql) — Query Kubernetes clusters with SQL and PRQL.
+- [K8sGPT](https://k8sgpt.ai) — Kubernetes analyzers for diagnostic triage with optional explanations from a configured AI backend.
+- [k8sql](https://github.com/ndenev/k8sql) — SQL and PRQL query CLI for Kubernetes resources, including multi-cluster queries and custom resource discovery.
 - [K8Studio](https://k8studio.io/) — Commercial, agent-free desktop Kubernetes IDE for local multi-cluster operations, visualization, logs, RBAC, and Helm workflows.
 - [K8up](https://k8up.io/) — Kubernetes backup operator that schedules Restic-based PVC and application-aware backups and restores.
 - [K9s](https://k9scli.io) — Terminal UI to manage Kubernetes clusters.
-- [k9sight](https://github.com/doganarif/k9sight) — Keyboard-driven TUI for debugging Kubernetes workloads and resources.
+- [k9sight](https://github.com/doganarif/k9sight) — Keyboard-driven Kubernetes debugging TUI with logs, pod exec, port forwarding, scaling and restarts.
 - [Kagent](https://kagent.dev) — AI-powered Kubernetes agent for cluster management.
 - [Kairos](https://kairos.io/) — Immutable Linux meta-distribution for building edge appliances and Kubernetes-based operating-system images.
 - [Kamaji](https://kamaji.clastix.io) — Kubernetes control plane manager (multi-tenancy/security).
-- [Kamal](https://kamal-deploy.org) — Deploy web apps anywhere with zero-downtime deploys over SSH using containers.
+- [Kamal](https://kamal-deploy.org) — Deploy and roll containerized web applications onto remote servers over SSH using Kamal and kamal-proxy, without requiring Kubernetes.
 - [Kargo](https://kargo.io) — GitOps promotion workflow for Kubernetes.
 - [Karpenter](https://github.com/kubernetes-sigs/karpenter) — Kubernetes node autoscaling project with shared APIs and controllers plus separate provider implementations; provisions nodes for unschedulable pods and manages node lifecycle rather than workload replica counts.
 - [Kata Containers](https://katacontainers.io) — Secure containers with lightweight VMs.
 - [Katello](https://theforeman.org/plugins/katello/) — Foreman plugin for repository synchronization, content views, lifecycle environments, and host patch content.
 - [KCL](https://www.kcl-lang.io) — Constraint-based configuration and policy language for Kubernetes and cloud-native environments.
-- [kcli](https://kcli.readthedocs.io/en/latest) — Unified CLI for provisioning VMs, Kubernetes clusters, and infrastructure across libvirt, cloud, and virtualization providers.
-- [KDash](https://kdash-rs.github.io) — Fast terminal dashboard for Kubernetes.
+- [kcli](https://kcli.readthedocs.io/en/latest) — CLI for provisioning VMs and Kubernetes environments across libvirt, vSphere and supported cloud providers.
+- [KDash](https://kdash-rs.github.io) — Rust terminal dashboard for Kubernetes resources with inspection and authorized edit, delete and restart actions.
 - [KEDA](https://keda.sh) — Event-driven Kubernetes workload autoscaling that manages HPA resources and supplies external metrics, with workload activation from zero and event-driven Jobs; separate from node provisioning and the Metrics Server resource pipeline.
 - [keda-gpu-scaler](https://keda-gpu-scaler.readthedocs.io/en/latest) — GPU-aware autoscaling extension for KEDA workloads.
 - [Keel](https://keel.sh) — Automated Kubernetes deployment updates.
 - [Kelos](https://github.com/kelos-dev/kelos) — Kubernetes-native framework for orchestrating autonomous AI coding agents.
-- [KGateway](https://kgateway.dev) — Kubernetes gateway networking.
-- [KHI (Kubernetes History Inspector)](https://github.com/GoogleCloudPlatform/khi?tab=readme-ov-file) — Visualize and inspect Kubernetes cluster event history.
+- [KGateway](https://kgateway.dev) — Envoy-based Kubernetes Gateway API control plane for routing applications and API traffic.
+- [KHI (Kubernetes History Inspector)](https://github.com/GoogleCloudPlatform/khi) — Agentless Kubernetes log visualizer for diagnosing historical incidents through resource timelines and topology.
 - [KICS](https://kics.io) — IaC scanning for security issues.
-- [kimspect](https://github.com/koithos/kimspect) — Inspect container images used by pods, nodes, namespaces, and registries from the CLI.
+- [kimspect](https://github.com/koithos/kimspect) — Kubernetes CLI and kubectl plugin for listing container images deployed across Pods, namespaces and nodes.
 - [kind](https://kind.sigs.k8s.io) — Kubernetes IN Docker - local clusters for testing.
 - [Kloak](https://getkloak.io/) — eBPF-based Kubernetes runtime proxy that can keep application secrets out of workload processes.
 - [Knative](https://knative.dev/) — Kubernetes-based platform APIs for deploying, scaling, and delivering serverless workloads and events.
 - [Kogaro](https://github.com/topiaruss/kogaro) — Kubernetes configuration hygiene agent that catches silent failures and misconfigurations before they become incidents.
-- [Kolla-Ansible](https://docs.openstack.org/kolla-ansible/latest) — Ansible playbooks for deploying OpenStack.
+- [Kolla-Ansible](https://docs.openstack.org/kolla-ansible/latest) — Deploys and operates containerized OpenStack services with Ansible playbooks and Kolla images.
 - [Komodo](https://komo.do/) — Self-hosted platform for building, deploying, and operating containerized workloads across servers.
 - [Kompose](https://kompose.io) — Convert Docker Compose to Kubernetes.
 - [Kong Gateway](https://developer.konghq.com/gateway/install/) — API gateway with an open-source core and commercial management and enterprise capabilities.
@@ -300,32 +299,32 @@
 - [kro](https://kro.run/) — Kubernetes SIG Cloud Provider subproject that composes resources into reusable custom APIs through ResourceGraphDefinitions.
 - [kroc](https://github.com/pawelcit/kroc) — Kubernetes Reactive Object Creator for event-driven resource automation.
 - [KRouter](https://krouter.cloud/) — Kubernetes Gateway API implementation for HTTP, gRPC, TCP, UDP, and TLS routing.
-- [KServe](https://kserve.github.io/website) — Model serving on Kubernetes.
+- [KServe](https://kserve.github.io/website) — Apache-2.0 Kubernetes inference platform for predictive and generative models, requiring cluster, model-runtime and networking operations.
 - [Kthena](https://kthena.volcano.sh) — Kubernetes-native AI serving platform for scalable multi-model deployment, routing, and intelligent auto-scaling.
 - [kuba](https://github.com/hcgatewood/kuba) — Fuzzy, multi-cluster kubectl companion for faster day-to-day Kubernetes operations.
 - [kubara](https://kubara.io/) — Open-source GitOps-first CLI for packaging, generating, and bootstrapping reusable Kubernetes platform architectures.
 - [Kube Copilot](https://github.com/feiskyer/kube-copilot) — AI assistant for Kubernetes operations.
 - [Kube-Argus](https://manishchaudhary101.github.io/kube-argus) — Open-source real-time Kubernetes operations dashboard with cluster state, drain, YAML, access, cost, and diagnostic workflows.
-- [Kube-OVN](https://www.kube-ovn.io) — CloudNative Network for KubeVirt and Multi-Tenancy.
+- [Kube-OVN](https://www.kube-ovn.io) — OVN and Open vSwitch-based Kubernetes CNI supporting VPCs, overlays, underlays, and KubeVirt networking.
 - [kube-score](https://kube-score.com) — Static Kubernetes object analysis that recommends reliability and security improvements for manifests, including probes, resource limits and security contexts.
-- [kubeadm](https://kubernetes.io/docs/reference/setup-tools/kubeadm) — Tool for bootstrapping Kubernetes clusters.
+- [kubeadm](https://kubernetes.io/docs/reference/setup-tools/kubeadm) — Upstream Kubernetes bootstrap and upgrade CLI for creating and managing control-plane and worker node configuration.
 - [KubeArmor](https://kubearmor.io/) — Runtime security enforcement system for applying workload policies through Linux Security Modules.
 - [kubebuilder Book](https://book.kubebuilder.io) — Guide for building Kubernetes APIs using `kubebuilder`.
 - [kubecfg](https://github.com/kadirbelkuyu/kubecfg) — CLI/TUI for managing kubeconfig contexts and namespaces.
-- [KubeChecks](https://kubechecks.readthedocs.io/en/latest) — Pre-merge validation for Kubernetes GitOps changes.
+- [KubeChecks](https://kubechecks.readthedocs.io/en/latest) — Pre-merge Kubernetes GitOps application change review that integrates with Kubernetes and Argo CD rather than reconciling deployments itself.
 - [KubeClipper](https://kubeclipper.io/en) — Web-based tool for rapid deployment and management of Kubernetes clusters.
 - [KubeCM](https://kubecm.cloud/) — Command-line utility for merging, switching, and managing kubeconfig files and contexts.
 - [kubeconform](https://github.com/yannh/kubeconform) — Kubernetes manifest validator that checks JSON schemas locally or in CI, with configurable schemas for custom resources and offline operation.
-- [kubectl](https://kubernetes.io/docs/reference/kubectl) — Kubernetes command-line tool.
+- [kubectl](https://kubernetes.io/docs/reference/kubectl) — Kubernetes command-line client for inspecting and managing cluster resources, including declarative manifests.
 - [kubectl Quick Reference](https://kubernetes.io/docs/reference/kubectl/quick-reference) — Cheat sheet for `kubectl` commands.
 - [kubectl-ai](https://github.com/GoogleCloudPlatform/kubectl-ai) — GoogleCloudPlatform-hosted, community kubectl AI assistant that can execute kubectl and shell tools using configured Kubernetes credentials and local or hosted model backends.
 - [kubectl-browse-pvc](https://github.com/clbx/kubectl-browse-pvc) — Browse Kubernetes PVCs from the CLI.
-- [kubectl-df-pv](https://github.com/yashbhutwala/kubectl-df-pv) — Show disk usage for Kubernetes persistent volumes.
+- [kubectl-df-pv](https://github.com/yashbhutwala/kubectl-df-pv) — kubectl plugin for reporting persistent-volume space usage when compatible node and storage metrics are available.
 - [kubectl-explore](https://github.com/keisku/kubectl-explore) — Interactive kubectl resource explorer.
-- [kubectl-klock](https://software.opensuse.org/package/kubectl-klock) — Lock resources in Kubernetes clusters.
+- [kubectl-klock](https://github.com/applejag/kubectl-klock) — Stream and display Kubernetes resource watch updates in a readable terminal view.
 - [kubectx + kubens](https://github.com/ahmetb/kubectx) — Companion kubectx and kubens CLIs for switching kubectl contexts and namespaces, with shell completion, optional fzf selection and context-shell conveniences.
 - [Kubedock](https://github.com/joyrex2001/kubedock) — Minimal Docker API implementation that orchestrates containers on Kubernetes clusters.
-- [KubeEdge](https://kubeedge.io) — Extend Kubernetes to edge computing.
+- [KubeEdge](https://kubeedge.io) — Kubernetes-native edge computing framework connecting cloud control planes with edge devices and nodes.
 - [KubeElasti](https://kubeelasti.dev/) — Kubernetes controller and request proxy for scaling HTTP workloads to zero and restoring them on demand.
 - [KubeFlame](https://kubeflame.github.io) — Kubernetes flame graph profiling tool.
 - [Kubeflow](https://www.kubeflow.org) — ML workflows on Kubernetes.
@@ -334,25 +333,25 @@
 - [KubeKey](https://github.com/kubesphere/kubekey) — Command-line tool for installing Kubernetes, KubeSphere, and related cluster add-ons across Linux hosts.
 - [KubeLinter](https://docs.kubelinter.io/) — Static analysis tool for Kubernetes YAML and Helm manifests that detects security and reliability anti-patterns.
 - [KubeMarine](https://github.com/Netcracker/KubeMarine) — Python-based automation framework for deploying and maintaining Kubernetes clusters on Linux hosts.
-- [Kubently](https://kubently.io) — Apache-licensed Kubernetes diagnosis engine with full self-hosted operation and an optional managed cloud service.
+- [Kubently](https://github.com/kubently/kubently) — Apache-licensed Kubernetes diagnosis engine with full self-hosted operation and an optional managed cloud service.
 - [KubePlumber](https://github.com/David-VTUK/KubePlumber) — Kubernetes connectivity diagnostic utility that creates test workloads for internal/external DNS, inter-node HTTP and bandwidth checks and displays results in a web UI.
 - [Kubernetes](https://kubernetes.io) — CNCF-hosted orchestration system for deploying, scaling, and managing containerized applications.
 - [Kubernetes Autoscaler](https://github.com/kubernetes/autoscaler) — Repository of Kubernetes autoscaling components including Cluster Autoscaler, Vertical Pod Autoscaler and Addon Resizer; Horizontal Pod Autoscaler is a separate Kubernetes-core API and controller.
 - [Kubernetes Common Errors & Fixes](https://middleware.io/blog/kubernetes-common-errors-fix) — Troubleshooting Kubernetes.
-- [Kubernetes MCP Server](https://github.com/containers/kubernetes-mcp-server) — Go-native MCP server for Kubernetes and OpenShift with direct API server integration, multi-cluster support, Helm/Tekton toolsets, and no external CLI dependencies (Apache-2.0).
+- [Kubernetes MCP Server](https://github.com/containers/kubernetes-mcp-server) — Go-native MCP server for Kubernetes and OpenShift with direct API access, multi-cluster configuration and optional ecosystem toolsets.
 - [Kubernetes Monitoring Mixins](https://monitoring.mixins.dev/kubernetes) — Jsonnet monitoring mixin that generates Kubernetes Prometheus alerting and recording rules and Grafana dashboards, maintained under kubernetes-sigs rather than a standalone monitoring server.
 - [Kubernetes The Hard Way](https://github.com/kelseyhightower/kubernetes-the-hard-way) — Guide to bootstrapping Kubernetes the hard way.
 - [kubernetes-skill for Claude Code](https://lukasniessen.github.io/kubernetes-skill) — Claude Code agent skill for interacting with Kubernetes clusters.
 - [Kubescape](https://kubescape.io/) — Kubernetes security platform for posture, vulnerability, compliance, and runtime risk assessment.
 - [Kubesec](https://kubesec.io) — Kubernetes manifest security risk scoring through local CLI/container, a self-hosted HTTP API or a best-effort public v2 API, with schema validation and scored recommendations.
 - [Kubeshark](https://kubeshark.com/) — Kubernetes network observability platform for packet capture, protocol analysis, dashboards, and MCP-based investigation.
-- [KubeSolo](https://www.kubesolo.io) — Native macOS application to run a local Kubernetes cluster.
+- [KubeSolo](https://www.kubesolo.io) — Lightweight single-node Kubernetes implementation for edge and server hosts, with container-mode use for development.
 - [KubeSpec](https://kubespec.dev) — Interactive Kubernetes API specification reference.
-- [KubeSphere](https://kubesphere.io) — Kubernetes multi-tenant management platform.
+- [KubeSphere](https://kubesphere.io) — Kubernetes multi-tenant management platform; KubeSphere 4.x imposes additional commercial-use and distribution restrictions.
 - [Kubespray](https://github.com/kubernetes-sigs/kubespray) — Ansible-based Kubernetes cluster deployment and lifecycle automation maintained by Kubernetes SIGs.
 - [kubeswitch](https://github.com/danielfoehrKn/kubeswitch) — Command-line context switcher for Kubernetes operators managing multiple clusters and kubeconfig stores.
 - [Kubetail](https://www.kubetail.com/) — Apache-licensed real-time Kubernetes logging dashboard for terminal, local web, container, and in-cluster use.
-- [KubeTUI](https://github.com/sarub0b0/kubetui) — Terminal UI for Kubernetes clusters.
+- [KubeTUI](https://github.com/sarub0b0/kubetui) — Kubernetes terminal UI for exploring resource views, filtering workloads and querying container logs.
 - [KubeUI](https://kubeui.com/) — Desktop Kubernetes client for browsing resources, logs, events, and YAML.
 - [KubeVela](https://kubevela.io) — Application delivery platform on Kubernetes.
 - [Kubevious](https://kubevious.io) — Kubernetes configuration analysis.
@@ -366,20 +365,20 @@
 - [Kyverno](https://kyverno.io) — Kubernetes policy engine for validation, mutation, generation, cleanup and image verification with YAML/CEL policies; signing tools, OPA/Gatekeeper and other Kyverno subprojects remain separate.
 - [LangChain](https://www.langchain.com) — LLM application framework; OSS libraries with commercial companion products.
 - [Langflow](https://www.langflow.org) — Low-code builder for agentic and RAG applications.
-- [Langfuse](https://langfuse.com) — LLM observability and analytics; OSS self-hosted core with commercial cloud offering.
+- [Langfuse](https://langfuse.com) — Open-core LLM tracing and evaluation platform with a self-hostable MIT core, separately licensed Enterprise modules and managed Cloud offering.
 - [LangGraph](https://www.langchain.com/langgraph) — MIT-licensed orchestration framework and runtime for building stateful, long-running agents.
-- [LangSmith](https://smith.langchain.com) — LLM application development platform with observability, testing, and evaluation (LangChain-affiliated).
+- [LangSmith](https://smith.langchain.com) — Commercial LangSmith platform for LLM and agent observability, evaluations and debugging, with Cloud, Hybrid and Enterprise-licensed self-hosted deployment options.
 - [last30days-skill](https://github.com/mvanhorn/last30days-skill) — Agent skill that researches current topics across web and social sources and synthesizes grounded summaries.
-- [Lazydocker](https://github.com/jesseduffield/lazydocker) — Terminal UI for Docker and Docker Compose.
-- [Lens](https://lenshq.io) — Kubernetes IDE (the former open-source core has been retired; current product is proprietary).
+- [Lazydocker](https://github.com/jesseduffield/lazydocker) — Interactive terminal UI for Docker and Compose containers, images, services and log inspection.
+- [Lens](https://lenshq.io) — Commercial Mirantis Lens Desktop Kubernetes IDE; its formerly open-source core is retired.
 - [lfk](https://github.com/janosmiko/lfk) — Lightning-fast, keyboard-focused TUI for navigating and managing Kubernetes clusters with a three-column Miller columns layout and owner-based resource hierarchy.
-- [libvirt](https://libvirt.org) — API/daemon for managing virtualization platforms.
-- [Lima](https://lima-vm.io) — Linux VMs on macOS (and more).
+- [libvirt](https://libvirt.org) — C library, API, and daemons for managing virtualization through drivers such as QEMU/KVM and Xen.
+- [Lima](https://lima-vm.io) — Runs Linux virtual machines on macOS and Linux hosts for local container and development workflows.
 - [Linkerd](https://linkerd.io) — Lightweight service mesh for Kubernetes.
-- [LINSTOR](https://linbit.com/linstor) — Distributed storage management (DRBD-based) with community and enterprise support.
+- [LINSTOR](https://linbit.com/linstor) — Open-source software-defined block storage management with controller and satellite services, including DRBD integration.
 - [Linux Containers (LXC/LXD)](https://linuxcontainers.org) — System containers and VM manager.
 - [Linux kernel](https://www.kernel.org/) — Operating-system kernel underpinning Linux server, cloud, and container hosts.
-- [LiteLLM](https://www.litellm.ai) — Gateway and proxy for 100+ LLM providers with budgets, rate limiting, logging, and spend tracking.
+- [LiteLLM](https://www.litellm.ai) — LLM SDK and gateway with an MIT-licensed community core and separately licensed Enterprise components; MIT does not cover the whole product.
 - [LitmusChaos](https://litmuschaos.io) — Chaos engineering for Kubernetes. ✅ **Use when** you want a CNCF project with a hub of pre-built experiments and GitOps-friendly CRD workflows. ❌ **Avoid when** your environment is non-Kubernetes or you find ChaosHub's experiment catalog doesn't cover your stack.
 - [llm-d](https://github.com/llm-d) — Kubernetes-native high-performance distributed LLM inference framework for serving models at scale.
 - [llmfit](https://github.com/AlexsJones/llmfit) — Hardware-aware CLI/TUI for recommending which LLM models fit local RAM, CPU, and GPU capacity.
@@ -396,32 +395,33 @@
 - [mcpsnoop](https://github.com/kerlenton/mcpsnoop) — Transparent MCP proxy for inspecting live tool calls between clients and servers.
 - [Meilisearch](https://www.meilisearch.com) — Fast, typo-tolerant search and AI retrieval engine.
 - [Mem0](https://mem0.ai/) — Memory layer for AI applications that can run as an embedded library, self-hosted service, or managed platform.
-- [Memcached](https://memcached.org) — High-performance, distributed memory object caching system.
+- [Memcached](https://memcached.org) — Distributed in-memory key-value cache for accelerating applications without durable persistence.
 - [Metal3](https://metal3.io/) — Kubernetes-native components for provisioning and managing bare-metal hosts, including Cluster API integration.
 - [MetalLB](https://metallb.io) — Kubernetes LoadBalancer-service implementation for bare-metal clusters that allocates service IPs and advertises them through Layer 2 or BGP; separate from ingress controllers, CNIs and service meshes.
 - [Metrics Server](https://github.com/kubernetes-sigs/metrics-server) — Collects current CPU and memory resource metrics from kubelets and exposes the Kubernetes Metrics API for HPA, VPA and kubectl top; it is not historical time-series storage or a general monitoring platform.
-- [MicroK8s](https://microk8s.io) — Lightweight Kubernetes by Canonical.
+- [MicroK8s](https://microk8s.io) — Canonical-packaged lightweight Kubernetes distribution with Snap tracks and optional add-ons.
 - [Microsoft Azure](https://azure.microsoft.com) — Microsoft's commercial cloud platform for compute, data, AI, networking, security, and hybrid and multicloud management services.
 - [Migratowl](https://migratowl.bitkaio.com) — AI-powered dependency migration analyzer.
 - [Milvus](https://milvus.io) — Distributed vector database for large-scale similarity search and retrieval workloads.
 - [MiniBlue](https://miniblue.io) — Local Azure emulator that emulates 26+ Azure services in a single binary for development and testing without an Azure account.
 - [Minikube](https://minikube.sigs.k8s.io/docs) — Local Kubernetes development environment.
-- [Mitogen for Ansible](https://mitogen.networkgenomics.com/ansible_detailed.html) — Ansible accelerator to speed up module execution and reduce SSH overhead.
-- [MLflow](https://mlflow.org) — Platform for managing ML lifecycles.
-- [MOCO](https://cybozu-go.github.io/moco) — MySQL Operator for Kubernetes by Cybozu.
+- [Mitogen for Ansible](https://mitogen.networkgenomics.com/ansible_detailed.html) — Python-based acceleration and connection layer for Ansible, using persistent remote interpreters to reduce execution overhead.
+- [MLflow](https://mlflow.org) — Apache-2.0 open-source AI engineering platform for ML experiments, model lifecycle, LLM evaluation and tracing; hosted offerings are separate.
+- [MOCO](https://cybozu-go.github.io/moco) — Kubernetes operator for MySQL clusters using GTID-based semi-synchronous replication, with primary failover and backup/PITR support.
 - [Model Express](https://github.com/ai-dynamo/modelexpress) — Rust service that stages model data near inference systems to reduce startup time.
 - [MongoDB](https://www.mongodb.com/) — Document database server whose Community Edition source uses SSPL, with separate commercial Enterprise Advanced and managed Atlas offerings.
-- [Multus CNI](https://github.com/k8snetworkplumbingwg/multus-cni) — CNI meta-plugin for attaching multiple network interfaces to Kubernetes pods.
+- [Multus CNI](https://github.com/k8snetworkplumbingwg/multus-cni) — Kubernetes CNI meta-plugin that delegates to other CNIs to attach multiple network interfaces to pods.
 - [MySQL](https://www.mysql.com) — Relational database server with transactional storage, replication, and a large application ecosystem.
 - [MySQL Operator for Kubernetes](https://github.com/mysql/mysql-operator) — Kubernetes operator from the MySQL team for managing MySQL InnoDB Cluster lifecycle, backups, and upgrades.
+- [Napwake (formerly Hybernate)](https://github.com/napwake/napwake) — Kubernetes operator that pauses idle workloads and wakes them on demand to reduce non-production resource consumption.
 - [Nautobot](https://docs.nautobot.com/) — Network source-of-truth and automation platform with extensible data models and application plugins.
 - [Nelm](https://github.com/werf/nelm) — Helm-compatible Kubernetes deployment tool and Helm alternative with release planning and resource lifecycle management; not proven a drop-in replacement for every Helm plugin.
-- [nerdctl](https://github.com/containerd/nerdctl) — Docker-compatible CLI for containerd.
+- [nerdctl](https://github.com/containerd/nerdctl) — Docker-compatible CLI for containerd, with Compose support and optional BuildKit and rootless integrations.
 - [Netlify](https://www.netlify.com/) — Managed web application platform for Git- and API-driven deployment, previews, functions, and global delivery.
 - [Nextcloud](https://nextcloud.com/) — Self-hosted collaboration platform for files, groupware, communication, and extensible applications.
 - [NGINX](https://nginx.org) — Web server, reverse proxy, load balancer, and HTTP cache.
 - [NGINX Ingress Controller](https://docs.nginx.com/nginx-ingress-controller/) — F5-maintained Kubernetes ingress controller that runs with NGINX Open Source or subscription-licensed NGINX Plus.
-- [nginx-gateway-fabric](https://github.com/nginx/nginx-gateway-fabric) — NGINX-powered implementation of the Kubernetes Gateway API for managing north-south traffic.
+- [nginx-gateway-fabric](https://github.com/nginx/nginx-gateway-fabric) — Kubernetes Gateway API controller using NGINX as data plane for HTTP, gRPC, and supported TCP/UDP traffic.
 - [Nocalhost](https://nocalhost.dev) — Cloud-native app development tool.
 - [Nomad](https://www.nomadproject.io) — HashiCorp workload orchestrator for containerized and non-containerized jobs; Community Edition is source-available and Enterprise features and support require separate entitlements.
 - [Notary Project](https://notaryproject.dev/) — Notary Project umbrella for OCI artifact-signing and verification specifications and tools, including Notation CLI/libraries; component grants and deployment differ, and legacy Notary workflows and Sigstore/Cosign remain distinct.
@@ -431,17 +431,17 @@
 - [Octopus Deploy](https://octopus.com) — Deployment and release automation for applications and infrastructure across environments, including Kubernetes.
 - [OIDC-Guard](https://github.com/IvanJosipovic/OIDC-Guard) — External-authentication API service for JWT and cookie validation at Kubernetes ingress.
 - [OKD](https://okd.io) — Community Kubernetes distribution upstream of OpenShift.
-- [Ollama](https://ollama.com) — Local LLM runtime and model manager; open-source core (model licenses vary).
+- [Ollama](https://ollama.com) — MIT-licensed model runtime and manager supporting local inference and optional cloud features; model licenses are separate.
 - [OmniRoute](https://omniroute.online/) — Self-hosted gateway that presents multiple AI model providers behind one routing and fallback endpoint.
 - [OneDev](https://onedev.io) — Self-hosted Git and CI/CD platform with MIT-licensed Community software, issue/package management and a separately licensed commercial Enterprise module.
 - [Open vSwitch](https://www.openvswitch.org) — Production-quality multilayer virtual switch for network automation, programmatic control, and virtualized environments.
-- [Open WebUI](https://openwebui.com) — Self-hosted web UI for running and managing local AI model backends (e.g., Ollama).
+- [Open WebUI](https://openwebui.com) — Self-hosted AI web platform for Ollama and compatible APIs; current code uses the custom Open WebUI License with branding conditions, alongside legacy BSD-3-Clause and MIT code.
 - [OpenDepot](https://tonedefdev.github.io/opendepot/) — Kubernetes-native registry for publishing and consuming OpenTofu and Terraform providers and modules.
 - [OpenFaaS](https://www.openfaas.com) — Functions-as-a-Service framework for Kubernetes; OSS core with commercial Pro features.
 - [OpenFeature](https://openfeature.dev) — Open standard for feature flag management.
 - [OpenKruise](https://openkruise.io) — OpenKruise adds advanced Kubernetes workload controllers and lifecycle operations such as in-place updates and sidecar management.
 - [OpenKruise Agents](https://github.com/openkruise/agents) — Kubernetes sandboxing and operator patterns for running and managing AI agent workloads.
-- [OpenLens](https://github.com/MuhammedKalkan/OpenLens) — Open source distribution of Lens features.
+- [OpenLens](https://github.com/MuhammedKalkan/OpenLens) (review required) — Historical third-party binary builds of the former open Lens IDE, with further updates no longer expected by the publisher and distributed-binary licensing still unverified.
 - [OpenRun](https://openrun.dev) — Open-source, self-hosted GitOps platform for deploying web apps and internal tools to Docker, Podman, or Kubernetes.
 - [OpenStack](https://www.openstack.org) — Open-source cloud infrastructure platform for operating compute, networking, storage, identity, and related services.
 - [OpenStack Ironic](https://ironicbaremetal.org/) — Bare-metal provisioning service supporting hardware inspection, deployment, and power management.
@@ -458,45 +458,45 @@
 - [Orbit](https://gitlab.com/RMJx1/orbit) — Kubernetes multi-cluster management.
 - [OrbStack](https://orbstack.dev) — Local macOS environment for Docker containers, Kubernetes and Linux virtual machines.
 - [oVirt](https://www.ovirt.org/) — Open-source virtualization management platform for KVM hosts, virtual machines, storage, and networks.
-- [OVN-Kubernetes](https://ovn-kubernetes.io) — Networking for Kubernetes using OVN.
+- [OVN-Kubernetes](https://ovn-kubernetes.io) — Kubernetes network plugin based on OVN and Open vSwitch; a separate project from Kube-OVN.
 - [Pacemaker](https://clusterlabs.org/projects/pacemaker/) — High-availability cluster resource manager that detects failures and coordinates service recovery across nodes.
 - [peerd](https://peerd.ai) — Browser-native harness for AI agents.
 - [pgvector](https://github.com/pgvector/pgvector) — PostgreSQL extension that adds vector data types, similarity search, and vector indexes.
 - [phpIPAM](https://phpipam.net/) — Web application for IP address management, subnet planning, and address-space documentation.
 - [PikaPods](https://www.pikapods.com/) — Managed hosting service for deploying supported open-source applications as isolated pods.
 - [Piku](https://piku.github.io) — Heroku-like mini PaaS.
-- [Pluralith](https://www.pluralith.com) — Visualize and document Terraform infrastructure with automatically generated architecture diagrams.
+- [Pluralith](https://www.pluralith.com) — Terraform plan and state diagramming CLI with a separately accessed UI/API; service licensing and current CLI maintenance still require verification.
 - [Pluto](https://github.com/FairwindsOps/pluto) — Command-line utility for detecting deprecated Kubernetes API versions in live clusters and manifests.
 - [Pocket ID](https://pocket-id.org/) — Self-hosted OpenID Connect provider that authenticates users with passkeys.
 - [PocketBase](https://pocketbase.io/) — Embedded backend service combining SQLite, authentication, file storage, realtime subscriptions, and an HTTP API.
-- [Podman](https://podman.io) — Daemonless container engine for developing and managing containers.
+- [Podman](https://podman.io) — Daemonless OCI container and pod engine on Linux, with rootless operation and VM-backed macOS/Windows clients.
 - [Polykube](https://github.com/Kismet-Engineering/polykube) — Experimental GitOps-driven operators for portable workloads across Kubernetes clusters.
 - [Port](https://www.port.io/) — Internal developer portal and service catalog with automations/workflows.
-- [Portainer](https://www.portainer.io) — Container management platform.
-- [Porter](https://github.com/porter-dev) — PaaS for deploying apps to Kubernetes.
-- [Portworx](https://portworx.com) — Kubernetes data services platform.
+- [Portainer](https://www.portainer.io) — Self-hosted Docker and Kubernetes management with an open-source Community Edition and a separately licensed Business Edition.
+- [Porter](https://github.com/porter-dev) — Porter cloud platform for deploying applications into user-owned Kubernetes clusters; current commercial and source-licence boundaries require review.
+- [Portworx](https://portworx.com) — Commercial Kubernetes storage platform providing persistent storage and data services through Portworx Enterprise.
 - [PostgreSQL](https://www.postgresql.org) — Extensible open-source relational database with strong transactional, indexing, and SQL capabilities.
 - [Praesto](https://github.com/federicolepera/praesto) — Kubernetes-native model cache system using an operator, node agent, and CSI driver to stage model artifacts on cluster nodes.
 - [Predictive Horizontal Pod Autoscaler](https://predictive-horizontal-pod-autoscaler.readthedocs.io/en/latest) — Predictive scaling for Kubernetes workloads.
-- [Project Contour](https://projectcontour.io) — Envoy-powered Kubernetes ingress controller with the HTTPProxy API, dynamic reconfiguration, and secure multi-team delegation.
+- [Project Contour](https://projectcontour.io) — Envoy-powered Kubernetes ingress controller supporting Ingress, HTTPProxy and Gateway API resources.
 - [Project Sveltos](https://projectsveltos.io/latest) — Project Sveltos distributes and reconciles cluster add-ons, Helm charts, Kustomize resources and manifests across Kubernetes fleets.
-- [Promptfoo](https://www.promptfoo.dev) — Test and evaluate LLM prompts.
-- [Proxmox Datacenter Manager](https://www.proxmox.com/en/products/proxmox-datacenter-manager/overview) — Proxmox datacenter management product.
-- [Proxmox Virtual Environment (VE)](https://github.com/proxmox) — Open source virtualization platform (KVM + LXC) with optional enterprise subscription.
+- [Promptfoo](https://www.promptfoo.dev) — MIT-licensed CLI for LLM regression evaluation and red-team testing in CI; generation, grading, sharing and telemetry may use external services.
+- [Proxmox Datacenter Manager](https://www.proxmox.com/en/products/proxmox-datacenter-manager/overview) — Centralizes inventory, monitoring, and operations across independent Proxmox VE and Proxmox Backup Server remotes.
+- [Proxmox Virtual Environment (VE)](https://www.proxmox.com/en/products/proxmox-virtual-environment/overview) — Open-source server virtualization platform with a web UI for KVM VMs and LXC containers. Optional subscriptions provide enterprise repository access and support.
 - [proxmox-optimizer](https://github.com/dtouzeau/proxmox-optimizer) — Proxmox optimization utilities.
 - [Pulumi](https://www.pulumi.com) — IaC using real programming languages.
-- [Puppet](https://puppet.com) — Configuration management and automation; open source core with enterprise features.
-- [pv-migrate](https://github.com/utkuozdemir/pv-migrate) — CLI tool for migrating data between Kubernetes Persistent Volumes.
+- [Puppet](https://www.puppet.com/) — Declarative configuration management with Apache-licensed open-source Puppet and separately licensed Core and Enterprise offerings.
+- [pv-migrate](https://github.com/utkuozdemir/pv-migrate) — CLI and kubectl plugin for copying Kubernetes PVC data and backing up or restoring PVC contents through object storage.
 - [Qdrant](https://qdrant.tech/) — Vector database and similarity-search engine available for self-hosted and managed deployments.
 - [Qovery](https://www.qovery.com) — Commercial Kubernetes control-plane platform with a GPL-licensed orchestration engine that operates workloads and infrastructure in customer cloud accounts.
-- [RabbitMQ](https://www.rabbitmq.com) — Open-source message broker and streaming platform for reliable asynchronous communication.
+- [RabbitMQ](https://www.rabbitmq.com) — Message broker supporting queues, pub/sub routing and streams for asynchronous applications.
 - [Railway](https://railway.com/) — Managed application platform for building, deploying, networking, scaling, and observing services from source repositories or containers.
 - [Rakazo](https://rakazo.com/) — Self-hosted agent workspace with sandboxed browser and shell sessions, routines, approvals, and audit history.
-- [Rancher Desktop](https://rancherdesktop.io) — Desktop Kubernetes and container management.
-- [Rancher k3k](https://rancher.github.io/k3k-product-docs/k3k/latest/en/introduction.html) — Run and manage k3s clusters via Kubernetes (see docs).
+- [Rancher Desktop](https://rancherdesktop.io) — Local container management on Windows, macOS, and Linux, with optional Kubernetes.
+- [Rancher k3k](https://rancher.github.io/k3k-product-docs/k3k/latest/en/introduction.html) — Kubernetes-in-Kubernetes control-plane tooling for shared or virtual k3s guest clusters.
 - [Rancher Manager](https://rancher.com) — SUSE Rancher open-source Kubernetes cluster management platform for provisioning, importing and governing clusters; Rancher Prime adds commercial support and distribution services.
 - [Ray](https://www.ray.io/) — Apache-licensed distributed computing framework and AI compute engine for scaling Python and machine-learning workloads.
-- [Red Hat Ansible Automation Platform](https://www.redhat.com/en/technologies/management/ansible) — Enterprise automation platform built around Ansible.
+- [Red Hat Ansible Automation Platform](https://www.redhat.com/en/technologies/management/ansible) — Subscription-based Red Hat enterprise automation platform with self-managed and managed deployment options.
 - [Red Hat OpenShift](https://www.redhat.com/en/technologies/cloud-computing/openshift) — Commercial Red Hat application-platform family with self-managed editions and managed cloud services; OKD is a separate upstream community distribution.
 - [Redis](https://redis.io) — In-memory data structure store, used as a database, cache, and message broker. **Licensing varies by version:** Redis ≤7.2 uses BSD (OSS); Redis CE 7.4–7.8 uses RSAL/SSPL (source-available); Redis 8+ uses tri-license (AGPL option available).
 - [Redis Operator](https://redis-operator.opstree.dev) — Kubernetes operator for provisioning and managing Redis clusters.
@@ -505,28 +505,28 @@
 - [reShapr](https://reshapr.io) — No-code MCP server that translates existing REST, GraphQL, and gRPC APIs into MCP endpoints with security controls and flexible deployment (Apache-2.0).
 - [restart-operator](https://github.com/archsyscall/restart-operator) — Kubernetes operator for scheduling recurring restarts of Deployments, StatefulSets, and DaemonSets with cron expressions.
 - [RKE2](https://docs.rke2.io) — SUSE Rancher Kubernetes Engine 2, an Apache-licensed Kubernetes distribution focused on security and compliance, with documented CIS hardening and FIPS component boundaries.
-- [Rook](https://rook.io) — Storage orchestrator for Kubernetes.
-- [RootlessKit](https://github.com/rootless-containers/rootlesskit) — Rootless container toolkit.
-- [Rudder](https://www.rudder.io) — Continuous configuration and automation platform.
-- [runc](https://github.com/opencontainers/runc) — OCI runtime for containers.
+- [Rook](https://rook.io) — Kubernetes operator for deploying, provisioning, monitoring and managing Ceph storage clusters.
+- [RootlessKit](https://github.com/rootless-containers/rootlesskit) — Linux user-namespace and network plumbing to support rootless Docker, containerd and related container stacks.
+- [Rudder](https://www.rudder.io) — Continuous configuration and compliance platform with GPL-licensed Rudder Core and separately licensed enterprise plugins.
+- [runc](https://github.com/opencontainers/runc) — Low-level CLI for creating and running Linux containers according to the OCI Runtime Specification.
 - [RustFS](https://rustfs.com) — S3-compatible object storage system implemented in Rust.
 - [Rūsternetes](https://calfonso.github.io/rusternetes) — Educational reimplementation of Kubernetes in Rust.
 - [Sablier](https://sablierapp.dev/) — Workload scaler that starts containerized services on demand and idles them after inactivity.
-- [Salt](https://saltproject.io) — Event-driven automation and configuration management.
+- [Salt](https://saltproject.io) — Open-source event-driven remote execution, configuration management and infrastructure automation.
 - [Scaleway](https://www.scaleway.com/en/) — Commercial European cloud and AI platform providing compute, storage, networking, managed databases, Kubernetes, serverless, and bare-metal services.
 - [Scaleway Kubernetes Kapsule](https://www.scaleway.com/en/kubernetes-kapsule/) — Scaleway managed Kubernetes service for clusters running on Scaleway compute, network, and storage resources.
 - [Scaleway Kubernetes Kosmos](https://www.scaleway.com/en/kubernetes-kosmos/) — Scaleway managed Kubernetes control plane for clusters whose nodes can span cloud and on-premises infrastructure.
-- [Scalr](https://github.com/Scalr) — Terraform automation and collaboration software.
+- [Scalr](https://scalr.com/) — Commercial Terraform/OpenTofu remote operations platform for central runs, state, policy and drift detection, with optional private run agents.
 - [Score](https://score.dev) — Score is a platform-agnostic container workload specification expressed in score.yaml; separate implementations such as score-compose and score-k8s translate it into platform configuration. The specification repository is not a Kubernetes deployment platform.
-- [Seabird](https://getseabird.github.io) — Native desktop app for exploring and managing Kubernetes clusters with an integrated terminal and manifest editor (MPL-2.0).
+- [Seabird](https://getseabird.github.io) — Native Kubernetes desktop IDE with terminal, logs and resource editing; MPL-2.0 source and paid software with an unlimited free trial.
 - [Sealed Secrets](https://github.com/bitnami-labs/sealed-secrets) — Encrypt Kubernetes secrets for GitOps workflows.
 - [Sealos](https://sealos.io) — Cloud operating system for Kubernetes.
-- [SeaweedFS](https://seaweedfs.com) — Distributed storage system for files, objects, and volumes.
+- [SeaweedFS](https://seaweedfs.com) — Distributed file and object storage with S3 gateway, filer metadata and volume servers.
 - [Security Contexts](https://learnkube.com/security-contexts) — Kubernetes security context configuration.
 - [security-profiles-operator](https://github.com/kubernetes-sigs/security-profiles-operator) — Security Profiles Operator manages and optionally records Linux seccomp, SELinux and AppArmor profiles for Kubernetes workloads.
 - [Seesaw](https://github.com/google/seesaw) — Linux Virtual Server-based load-balancing platform with redundant nodes and network configuration.
 - [Semaphore CI](https://semaphore.io/) — Semaphore CI/CD product family with hosted Cloud, self-hosted Apache-2.0 Community code outside ee/, and a separately licensed commercial Enterprise edition.
-- [Sim](https://www.sim.ai) — AI workspace for building, deploying, and monitoring agentic workflows.
+- [Sim](https://www.sim.ai) — Apache-2.0 source for Sim's AI-agent and workflow builder, with separately operated hosted services, connectors and inference billing.
 - [sk8r](https://github.com/mvklingeren/sk8r) — Kubernetes dashboard.
 - [Skaffold](https://skaffold.dev) — Client-side container-development CLI for build, test, push, deploy and debug loops with Kubernetes and other supported targets; upstream plans repository archival on 29 January 2027.
 - [Skupper](https://skupper.io/) — Application-networking platform that securely connects services across Kubernetes clusters and local systems.
@@ -549,22 +549,22 @@
 - [Tekton](https://tekton.dev) — Kubernetes-native CI/CD framework and ecosystem built around Tekton Pipelines, with complementary triggers, tooling and supply-chain components.
 - [Telepresence](https://www.telepresence.io) — Local dev against remote Kubernetes.
 - [Terraform Community Edition](https://www.terraform.io) — HashiCorp infrastructure-as-code CLI for provisioning and managing infrastructure and state, with separately licensed providers; HCP Terraform and Terraform Enterprise are distinct offerings.
-- [Terraform MCP Server](https://github.com/hashicorp/terraform-mcp-server) — MCP server for Terraform automation and infrastructure-as-code workflows.
-- [terraform-aws-eks-operation-scheduler](https://github.com/gianniskt/terraform-aws-eks-operation-scheduler) — Terraform module that schedules AWS EKS node groups to scale up and down with Lambda and EventBridge for cost savings.
+- [Terraform MCP Server](https://github.com/hashicorp/terraform-mcp-server) — HashiCorp MCP server for Terraform Registry discovery and authenticated HCP Terraform/Terraform Enterprise workspace and run workflows.
+- [terraform-aws-eks-operation-scheduler](https://github.com/gianniskt/terraform-aws-eks-operation-scheduler) — Terraform module scheduling Amazon EKS worker-node capacity using Lambda and EventBridge; does not pause EKS control-plane billing.
 - [terraform-skill](https://github.com/antonbabenko/terraform-skill) — Claude Code skill for Terraform and OpenTofu best practices, testing, modules, CI/CD, and security.
 - [Terragrunt](https://terragrunt.com/) — Gruntwork open-source orchestration CLI for scaling OpenTofu and Terraform infrastructure with reusable configuration, units and dependencies.
-- [terravision](https://github.com/patrickchugh/terravision) — Generate professional cloud architecture diagrams automatically from Terraform code (AWS, Google, Azure).
-- [TiKV](https://tikv.org) — Distributed transactional key-value database with horizontal scalability and strong consistency.
+- [terravision](https://github.com/patrickchugh/terravision) — Cloud architecture diagram generator from Terraform for AWS, Azure and Google Cloud, with optional AI/MCP integration.
+- [TiKV](https://tikv.org) — Distributed transactional key-value store using Raft replication and Placement Driver coordination.
 - [Tinkerbell](https://tinkerbell.org/) — Bare-metal provisioning stack for declarative machine installation workflows.
 - [Tinyauth](https://tinyauth.app/) — Lightweight self-hosted authentication gateway for protecting applications behind a reverse proxy.
 - [Tofu Controller](https://flux-iac.github.io/tofu-controller) — Tofu Controller is the flux-iac Kubernetes controller integrating Flux with OpenTofu/Terraform reconciliation, plans, applies and drift detection through runner Pods; it is separate from Flux CD core, Flux Operator and either IaC CLI.
 - [Traefik Proxy](https://traefik.io/traefik) — Reverse proxy and ingress controller with dynamic service discovery.
 - [Trivy](https://aquasecurity.github.io/trivy) — Vulnerability scanner for containers and Kubernetes.
-- [TrueNAS](https://www.truenas.com) — Storage platform/OS for NAS and SAN with community and enterprise editions.
+- [TrueNAS](https://www.truenas.com) — ZFS-based NAS and SAN storage platform with Community and licensed Enterprise functionality.
 - [Tuning Linux Swap for Kubernetes](https://kubernetes.io/blog/2025/08/19/tuning-linux-swap-for-kubernetes-a-deep-dive) — Guide to optimizing swap for Kubernetes nodes.
-- [Typhoon](https://typhoon.psdn.io) — Minimal, Terraform-based Kubernetes distribution for cloud and bare-metal platforms.
-- [Uncloud](https://uncloud.run) — Multi-node Docker Compose for running containerized apps in production without Kubernetes.
-- [Unraid](https://unraid.net) — Operating system for network-attached storage and virtualization.
+- [Typhoon](https://typhoon.psdn.io) — Minimal Kubernetes distribution and Terraform provisioning toolkit for cloud and bare-metal clusters.
+- [Uncloud](https://uncloud.run) — Deploy and operate containerized workloads across Docker hosts with service discovery and HTTPS ingress, without a Kubernetes control plane.
+- [Unraid](https://unraid.net) — Commercial, self-hosted operating system for network-attached storage, Docker containers, and virtual machines.
 - [Upjet](https://github.com/crossplane/upjet) — Code generation and controller runtime for building Crossplane providers from Terraform providers.
 - [Uyuni](https://www.uyuni-project.org/) — Open-source systems management platform for software channels, configuration, patching, and client lifecycle.
 - [Valkey Operator](https://github.com/valkey-io/valkey-operator) — Kubernetes operator for deploying and managing Valkey clusters, including scaling and failover.
@@ -581,13 +581,13 @@
 - [VoltAgent](https://voltagent.dev) — Open-source TypeScript framework for building AI agents.
 - [VPA](https://github.com/kubernetes/autoscaler/tree/master/vertical-pod-autoscaler) — Vertical Pod Autoscaler.
 - [Vultr](https://www.vultr.com) — Commercial public cloud platform for virtual machines, bare metal, GPU compute, managed Kubernetes, storage, networking, and databases.
-- [Waypoint](https://developer.hashicorp.com/waypoint) — Application build, deploy, and release workflow platform from HashiCorp.
-- [Weaveworks GitOps](https://docs.gitops.weaveworks.org) — GitOps automation for Kubernetes and cloud-native apps.
+- [Waypoint](https://developer.hashicorp.com/waypoint) — Archived HashiCorp Waypoint Community Edition build, deploy and release CLI; distinct from the later HCP Waypoint SaaS platform.
+- [Weaveworks GitOps](https://docs.gitops.weaveworks.org) — Flux-based Kubernetes GitOps management UI; the project advertises a transition to community stewardship and maintenance support remains under review.
 - [webernetes](https://github.com/ngrok/webernetes) — Run Kubernetes entirely in the browser for learning and experimentation.
 - [Webmin](https://webmin.com/) — Web-based administration interface for Unix systems and common server services.
 - [Woodpecker CI](https://woodpecker-ci.org) — Apache-2.0 self-hosted CI/CD engine with a server and agents, forge integration and backend-dependent Docker, Kubernetes or local execution.
 - [WSL container](https://learn.microsoft.com/en-us/windows/wsl/wsl-container) — Run Linux containers directly inside WSL 2 without a Docker daemon.
-- [WSO2 API Platform](https://wso2.com/api-platform/) — API lifecycle platform with gateway, governance, and developer-portal capabilities across deployment models.
+- [WSO2 API Platform](https://github.com/wso2/api-platform) — API lifecycle platform with gateway, governance, and developer-portal capabilities across deployment models.
 - [Xata](https://xata.io) — Managed Postgres platform with branching workflows for databases.
 - [XCP-ng](https://xcp-ng.org/) — Xen-based open-source virtualization platform for managing hosts, resource pools, and virtual machines.
 - [YAML](https://yaml.org) — Data serialization format used in Kubernetes.

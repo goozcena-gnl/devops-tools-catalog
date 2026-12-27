@@ -397,9 +397,11 @@
   - deploy
   - operate
   use_when:
-  - You need battle-tested, unified distributed storage at scale with multi-protocol support.
+  - You need unified distributed block, file and object storage and can operate the underlying storage
+    cluster.
   avoid_when:
-  - Your team lacks the expertise to manage Ceph's operational complexity or cloud-native storage suffices.
+  - A simpler managed storage service meets your requirements, or your team cannot operate storage failure
+    domains, capacity and recovery.
   deployment_models: []
   license_model: oss
   maturity: unknown
@@ -410,7 +412,12 @@
   sources:
   - legacy:4_Kubernetes-Containers/README.md#L171
   - legacy:devopstools_final.md#L675
+  - https://github.com/ceph/ceph/blob/b060042deb05d33e6cc358970cfb8221240bcf3e/README.md
+  - https://github.com/ceph/ceph/blob/b060042deb05d33e6cc358970cfb8221240bcf3e/COPYING
+  - https://github.com/ceph/ceph/blob/b060042deb05d33e6cc358970cfb8221240bcf3e/doc/index.rst
+  - https://github.com/ceph/ceph/blob/e8559c00d218beab20d0f516710299454f9bb631/doc/releases/releases.yml
   needs_review: true
+  documentation_url: https://github.com/ceph/ceph/blob/b060042deb05d33e6cc358970cfb8221240bcf3e/doc/index.rst
 - id: cert-manager
   name: cert-manager
   summary: Kubernetes X.509 certificate-management controller issuing and renewing certificates through
@@ -460,7 +467,7 @@
   repository_archived: false
 - id: chisel-operator
   name: Chisel Operator
-  summary: Operator for managing Chisel tunnels in Kubernetes.
+  summary: "Kubernetes operator for exposing LoadBalancer services via Chisel SSH tunnels and external exit nodes."
   official_url: https://chisel.fyralabs.com
   repository_url: https://github.com/FyraLabs/chisel-operator
   categories:
@@ -478,16 +485,22 @@
   - You need to expose Kubernetes services through HTTP tunnels without public IPs.
   avoid_when:
   - You have proper ingress, VPN, or cloud load balancers available.
+  - "You cannot secure SSH exit-node access, exposed service endpoints, or cloud API and operator credentials."
+  - "You require a verified exact GPL-3.0-only versus -or-later grant or confirmed long-term production support."
   deployment_models: []
+  repository_archived: false
   license_model: oss
   maturity: unknown
-  status: needs-review
+  status: "needs-review"
   alternatives: []
   tags: []
-  verified_on: '2026-08-03'
+  verified_on: "2026-10-25"
   sources:
   - legacy:4_Kubernetes-Containers/README.md#L78
   - legacy:devopstools_final.md#L539
+  - https://github.com/FyraLabs/chisel-operator/blob/v0.7.1/LICENSE.md
+  - https://github.com/FyraLabs/chisel-operator/blob/v0.7.1/README.md
+  - https://github.com/FyraLabs/chisel-operator/releases/tag/v0.7.1
   needs_review: true
 - id: cilium
   name: Cilium
@@ -534,7 +547,7 @@
   needs_review: false
 - id: cloudflare-kubernetes-gateway
   name: Cloudflare Kubernetes Gateway
-  summary: Cloudflare gateway for Kubernetes clusters.
+  summary: "Independently maintained Kubernetes Gateway API controller for exposing selected services via Cloudflare Tunnels."
   repository_url: https://github.com/pl4nty/cloudflare-kubernetes-gateway
   categories:
   - kubernetes-networking-storage-addons
@@ -551,16 +564,23 @@
   - You want to expose Kubernetes services through Cloudflare Tunnels using the Gateway API.
   avoid_when:
   - You don't use Cloudflare or need a vendor-neutral ingress solution.
+  - "You require full Gateway API v1 Core, weighted routes, or automatic cleanup of obsolete Cloudflare DNS records."
+  - "You cannot protect and rotate scoped Cloudflare Tunnel and DNS tokens stored in Kubernetes Secrets."
   deployment_models: []
+  repository_archived: false
   license_model: oss
+  license_spdx: "MIT"
   maturity: unknown
-  status: needs-review
+  status: "needs-review"
   alternatives: []
   tags: []
-  verified_on: '2026-08-03'
+  verified_on: "2026-10-25"
   sources:
   - legacy:4_Kubernetes-Containers/README.md#L80
   - legacy:devopstools_final.md#L543
+  - https://github.com/pl4nty/cloudflare-kubernetes-gateway/blob/v0.10.1/LICENSE
+  - https://github.com/pl4nty/cloudflare-kubernetes-gateway/blob/v0.10.1/README.md
+  - https://github.com/pl4nty/cloudflare-kubernetes-gateway/releases/tag/v0.10.1
   needs_review: true
 - id: cloudnativepg
   name: CloudNativePG
@@ -1160,7 +1180,7 @@
   needs_review: false
 - id: flannel
   name: flannel
-  summary: Simple Layer 3 network fabric (CNI) for Kubernetes.
+  summary: "Kubernetes layer-3 network fabric for pod traffic across nodes; network policy requires a separate controller."
   repository_url: https://github.com/flannel-io/flannel
   categories:
   - kubernetes-networking-storage-addons
@@ -1173,18 +1193,25 @@
   lifecycle_stages:
   - deploy
   - operate
-  use_when: []
-  avoid_when: []
+  use_when:
+  - "You need straightforward layer-3 Kubernetes inter-node networking."
+  avoid_when:
+  - "You require native NetworkPolicy enforcement in flanneld; deploy a compatible policy controller."
   deployment_models: []
+  repository_archived: false
   license_model: oss
+  license_spdx: "Apache-2.0"
   maturity: unknown
-  status: needs-review
+  status: "active"
   alternatives: []
   tags: []
-  verified_on: '2026-08-03'
+  verified_on: "2026-10-25"
   sources:
   - legacy:devopstools_final.md#L557
-  needs_review: true
+  - https://github.com/flannel-io/flannel/blob/v0.28.10/LICENSE
+  - https://github.com/flannel-io/flannel/blob/v0.28.10/README.md
+  - https://github.com/flannel-io/flannel/releases/tag/v0.28.10
+  needs_review: false
 - id: git-sync
   name: git-sync
   summary: Sidecar app that clones a Git repository and keeps it synchronized with upstream.
@@ -1245,7 +1272,7 @@
   needs_review: true
 - id: haproxy
   name: HAProxy
-  summary: Reliable, high-performance TCP/HTTP load balancer.
+  summary: "General-purpose high-performance TCP/HTTP reverse proxy and load balancer, distinct from HAProxy Kubernetes Ingress."
   official_url: https://www.haproxy.org
   repository_url: https://github.com/haproxy/haproxy
   categories:
@@ -1263,16 +1290,21 @@
   - You need a battle-tested L4/L7 load balancer with fine-grained traffic control.
   avoid_when:
   - Cloud-native load balancers or an ingress controller (NGINX/Envoy) already handle your traffic.
+  - "You assume HAProxy core is the separate Kubernetes ingress-controller project."
+  - "You need a single SPDX conclusion without verifying GPL, LGPL header, and OpenSSL exceptions for a specific version."
   deployment_models: []
+  repository_archived: false
   license_model: oss
   maturity: unknown
-  status: needs-review
+  status: "needs-review"
   alternatives: []
   tags: []
-  verified_on: '2026-08-03'
+  verified_on: "2026-10-25"
   sources:
   - legacy:4_Kubernetes-Containers/README.md#L90
   - legacy:devopstools_final.md#L560
+  - https://github.com/haproxy/haproxy/blob/master/LICENSE
+  - https://github.com/haproxy/haproxy/blob/master/README.md
   needs_review: true
 - id: haproxy-data-plane-api
   name: HAProxy Data Plane API
@@ -1844,7 +1876,8 @@
   needs_review: true
 - id: hwameistor
   name: HwameiStor
-  summary: Cloud-native local storage system.
+  summary: Kubernetes CSI local storage system providing local LVM and disk volumes, including replicated
+    HA configurations.
   official_url: https://hwameistor.io
   repository_url: https://github.com/hwameistor/hwameistor
   categories:
@@ -1859,9 +1892,10 @@
   - deploy
   - operate
   use_when:
-  - You need high-performance local persistent storage with HA and volume migration on bare metal.
+  - You need local persistent storage and can select suitable non-HA or replicated HA volume configurations.
   avoid_when:
-  - Cloud-provided block storage (EBS/PD) or distributed storage (Ceph/Longhorn) is available.
+  - Workloads require unsupported platforms, storage configurations or host kernel capabilities, or simpler
+    managed storage meets the requirements.
   deployment_models: []
   license_model: oss
   maturity: unknown
@@ -1872,12 +1906,21 @@
   sources:
   - legacy:4_Kubernetes-Containers/README.md#L102
   - legacy:devopstools_final.md#L576
+  - https://github.com/hwameistor/hwameistor/blob/1d2d50ccf095a8a8a54aecac677cd6441269e4f1/README.md
+  - https://github.com/hwameistor/hwameistor/blob/1d2d50ccf095a8a8a54aecac677cd6441269e4f1/LICENSE
+  - https://github.com/hwameistor/hwameistor/blob/1d2d50ccf095a8a8a54aecac677cd6441269e4f1/docs/docs/modules/ls.md
+  - https://github.com/hwameistor/hwameistor/releases/tag/v1.1.2
+  - https://hwameistor.io/docs/install/prereq
   needs_review: true
+  documentation_url: https://hwameistor.io/docs/install/prereq
+  license_spdx: Apache-2.0
 - id: hybernate
-  name: Hybernate
-  summary: Kubernetes controller for scheduling pod hibernation (sleep and wake) to reduce resource consumption
-    during off-peak hours.
-  official_url: https://okedeji.io/hybernate
+  name: Napwake (formerly Hybernate)
+  summary: Kubernetes operator that pauses idle workloads and wakes them on demand to reduce
+    non-production resource consumption.
+  official_url: https://github.com/napwake/napwake
+  repository_url: https://github.com/napwake/napwake
+  documentation_url: https://docs.napwake.dev/
   categories:
   - kubernetes-networking-storage-addons
   subcategories:
@@ -1893,13 +1936,17 @@
   avoid_when: []
   deployment_models: []
   license_model: oss
+  license_spdx: Apache-2.0
   maturity: unknown
   status: needs-review
   alternatives: []
   tags: []
-  verified_on: '2026-08-03'
+  verified_on: '2026-10-25'
   sources:
   - legacy:devopstools_final.md#L575
+  - https://github.com/napwake/napwake
+  - https://github.com/napwake/napwake/blob/main/LICENSE
+  - https://docs.napwake.dev/
   needs_review: true
 - id: ipman
   name: ipman
@@ -1965,7 +2012,8 @@
   repository_archived: false
 - id: k8s-csi-s3
   name: k8s-csi-s3
-  summary: CSI driver for mounting S3-compatible object storage as Kubernetes persistent volumes.
+  summary: Kubernetes CSI driver that exposes S3-compatible object storage through FUSE-mounted persistent
+    volumes.
   repository_url: https://github.com/yandex-cloud/k8s-csi-s3
   categories:
   - kubernetes-networking-storage-addons
@@ -1978,8 +2026,12 @@
   lifecycle_stages:
   - deploy
   - operate
-  use_when: []
-  avoid_when: []
+  use_when:
+  - Applications require mounted access to S3-compatible objects and tolerate the selected mounter's documented
+    filesystem semantics.
+  avoid_when:
+  - Workloads require native block storage, strict POSIX or transactional consistency guarantees, or privileged
+    CSI containers are prohibited.
   deployment_models: []
   license_model: oss
   maturity: unknown
@@ -1989,7 +2041,12 @@
   verified_on: '2026-08-03'
   sources:
   - legacy:devopstools_final.md#L578
+  - https://github.com/yandex-cloud/k8s-csi-s3/blob/cd2d29f0e655e30812c75fa5fb4c212cc04631b4/README.md
+  - https://github.com/yandex-cloud/k8s-csi-s3/blob/cd2d29f0e655e30812c75fa5fb4c212cc04631b4/LICENSE
+  - https://github.com/yandex-cloud/k8s-csi-s3/releases/tag/v0.43.7
   needs_review: true
+  documentation_url: https://github.com/yandex-cloud/k8s-csi-s3/blob/cd2d29f0e655e30812c75fa5fb4c212cc04631b4/README.md
+  license_spdx: Apache-2.0
 - id: k8s-sidecar
   name: k8s-sidecar
   summary: Kubernetes sidecar container that watches ConfigMaps/Secrets and syncs files.
@@ -2247,7 +2304,7 @@
   needs_review: true
 - id: kgateway
   name: KGateway
-  summary: Kubernetes gateway networking.
+  summary: "Envoy-based Kubernetes Gateway API control plane for routing applications and API traffic."
   official_url: https://kgateway.dev
   repository_url: https://github.com/kgateway-dev/kgateway
   categories:
@@ -2265,17 +2322,23 @@
   - You want an Envoy-based Gateway API implementation with advanced routing.
   avoid_when:
   - Your existing ingress controller already supports Gateway API.
+  - "You require unsupported Gateway API extensions or assume v2.5 prereleases have stable-series support."
   deployment_models: []
+  repository_archived: false
   license_model: oss
+  license_spdx: "Apache-2.0"
   maturity: unknown
-  status: needs-review
+  status: "active"
   alternatives: []
   tags: []
-  verified_on: '2026-08-03'
+  verified_on: "2026-10-25"
   sources:
   - legacy:4_Kubernetes-Containers/README.md#L109
   - legacy:devopstools_final.md#L585
-  needs_review: true
+  - https://github.com/kgateway-dev/kgateway/blob/v2.4.7/LICENSE
+  - https://github.com/kgateway-dev/kgateway/releases/tag/v2.4.7
+  - https://kgateway.dev/docs/envoy/latest/reference/versions/
+  needs_review: false
 - id: kong
   name: Kong Gateway
   summary: API gateway with an open-source core and commercial management and enterprise capabilities.
@@ -2539,7 +2602,7 @@
   needs_review: false
 - id: kube-ovn
   name: Kube-OVN
-  summary: CloudNative Network for KubeVirt and Multi-Tenancy.
+  summary: "OVN and Open vSwitch-based Kubernetes CNI supporting VPCs, overlays, underlays, and KubeVirt networking."
   official_url: https://www.kube-ovn.io
   repository_url: https://github.com/kubeovn/kube-ovn
   categories:
@@ -2557,17 +2620,23 @@
   - You need advanced networking features like subnet isolation, VPC, QoS, and traffic mirroring.
   avoid_when:
   - A simpler CNI (Calico/Flannel/Cilium) provides sufficient network policy and performance.
+  - "You need a minimal pod network without the operational complexity of OVN and OVS."
   deployment_models: []
+  repository_archived: false
   license_model: oss
+  license_spdx: "Apache-2.0"
   maturity: unknown
-  status: needs-review
+  status: "active"
   alternatives: []
   tags: []
-  verified_on: '2026-08-03'
+  verified_on: "2026-10-25"
   sources:
   - legacy:4_Kubernetes-Containers/README.md#L117
   - legacy:devopstools_final.md#L596
-  needs_review: true
+  - https://github.com/kubeovn/kube-ovn/blob/v1.16.15/LICENSE
+  - https://github.com/kubeovn/kube-ovn/blob/v1.16.15/README.md
+  - https://github.com/kubeovn/kube-ovn/releases/tag/v1.16.15
+  needs_review: false
 - id: kubeelasti
   name: KubeElasti
   summary: Kubernetes controller and request proxy for scaling HTTP workloads to zero and restoring them on demand.
@@ -2588,10 +2657,10 @@
 - id: kubently
   name: Kubently
   summary: Apache-licensed Kubernetes diagnosis engine with full self-hosted operation and an optional managed cloud service.
-  official_url: https://kubently.io
+  official_url: https://github.com/kubently/kubently
   repository_url: https://github.com/kubently/kubently
   repository_archived: false
-  documentation_url: https://kubently.io/guides/quick-start/
+  documentation_url: https://github.com/kubently/kubently/blob/main/docs/QUICK_START.md
   categories:
   - kubernetes-networking-storage-addons
   subcategories:
@@ -2735,6 +2804,37 @@
   sources:
   - legacy:devopstools_final.md#L598
   needs_review: true
+- id: kwatcher
+  name: Kwatcher
+  summary: Kubernetes operator that polls external configuration into ConfigMaps and triggers controlled Deployment rollouts.
+  repository_url: https://github.com/Berg-it/Kwatcher
+  categories:
+  - kubernetes-networking-storage-addons
+  subcategories:
+  - Kubernetes Ecosystem & Add-ons
+  roles:
+  - devops-engineer
+  - site-reliability-engineer
+  - observability-engineer
+  lifecycle_stages:
+  - operate
+  - monitor
+  use_when:
+  - You need to synchronize remote configuration into Kubernetes ConfigMaps and roll out affected Deployments.
+  avoid_when:
+  - You need Kubernetes event streaming; review external URL trust, Secret access, RBAC, polling frequency, and rollout change controls.
+  deployment_models: []
+  license_model: oss
+  maturity: unknown
+  status: needs-review
+  alternatives: []
+  tags: []
+  verified_on: '2026-08-03'
+  sources:
+  - legacy:5_Monitoring-Observability/README.md#L32
+  - legacy:devopstools_final.md#L733
+  - https://github.com/Berg-it/Kwatcher/blob/d31e98aafb39878dab12fc97fa65b0b80ad0fbfe/README.md
+  needs_review: true
 - id: kyverno
   name: Kyverno
   summary: Kubernetes policy engine for validation, mutation, generation, cleanup and image verification
@@ -2821,7 +2921,8 @@
   needs_review: false
 - id: linstor
   name: LINSTOR
-  summary: Distributed storage management (DRBD-based) with community and enterprise support.
+  summary: Open-source software-defined block storage management with controller and satellite services,
+    including DRBD integration.
   official_url: https://linbit.com/linstor
   repository_url: https://github.com/LINBIT/linstor-server
   categories:
@@ -2836,11 +2937,12 @@
   - deploy
   - operate
   use_when:
-  - You need synchronous replication with DRBD for low-latency block storage on bare metal.
+  - You need managed Linux block storage and optional DRBD replication across storage nodes.
   avoid_when:
-  - Longhorn or Ceph (via Rook) provides sufficient performance with simpler operations.
+  - The environment cannot satisfy LINSTOR and DRBD host, network or quorum requirements, or simpler storage
+    meets your needs.
   deployment_models: []
-  license_model: open-core
+  license_model: oss
   maturity: unknown
   status: needs-review
   alternatives: []
@@ -2849,7 +2951,13 @@
   sources:
   - legacy:4_Kubernetes-Containers/README.md#L172
   - legacy:devopstools_final.md#L676
+  - https://github.com/LINBIT/linstor-server/blob/75d5fa72d504ccfe55c421ccccda9505af8371f8/README.md
+  - https://github.com/LINBIT/linstor-server/blob/75d5fa72d504ccfe55c421ccccda9505af8371f8/LICENSE
+  - https://github.com/LINBIT/linstor-server/blob/75d5fa72d504ccfe55c421ccccda9505af8371f8/debian/copyright
+  - https://github.com/LINBIT/linstor-server/releases/tag/v1.35.3
+  - https://linbit.com/drbd-user-guide/linstor-guide-1_0-en/
   needs_review: true
+  documentation_url: https://linbit.com/drbd-user-guide/linstor-guide-1_0-en/
 - id: litmuschaos
   name: LitmusChaos
   summary: Chaos engineering for Kubernetes. ✅ **Use when** you want a CNCF project with a hub of pre-built
@@ -3169,7 +3277,8 @@
   official_url: https://github.com/kubernetes-sigs/metrics-server
 - id: moco
   name: MOCO
-  summary: MySQL Operator for Kubernetes by Cybozu.
+  summary: Kubernetes operator for MySQL clusters using GTID-based semi-synchronous replication, with
+    primary failover and backup/PITR support.
   official_url: https://cybozu-go.github.io/moco
   repository_url: https://github.com/cybozu-go/moco
   categories:
@@ -3184,23 +3293,31 @@
   - deploy
   - operate
   use_when:
-  - You need automated MySQL InnoDB Cluster management on Kubernetes with GTID-based replication.
+  - You need automated management of MySQL primary and replica instances using GTID-based semi-synchronous
+    replication on Kubernetes.
   avoid_when:
-  - A managed MySQL service (RDS/Cloud SQL) reduces your operational burden.
+  - You specifically require MySQL InnoDB Cluster or Group Replication, or a managed database service
+    better meets your operational needs.
   deployment_models: []
   license_model: oss
-  maturity: unknown
-  status: needs-review
+  maturity: growing
+  status: active
   alternatives: []
   tags: []
-  verified_on: '2026-08-03'
+  verified_on: '2026-11-26'
   sources:
   - legacy:4_Kubernetes-Containers/README.md#L125
   - legacy:devopstools_final.md#L609
-  needs_review: true
+  - https://github.com/cybozu-go/moco/blob/acb2716d1ef13a8953dd18d55cf230c0edf90f04/README.md
+  - https://github.com/cybozu-go/moco/blob/acb2716d1ef13a8953dd18d55cf230c0edf90f04/LICENSE
+  - https://github.com/cybozu-go/moco/releases/tag/v0.38.0
+  - https://cybozu-go.github.io/moco/
+  needs_review: false
+  documentation_url: https://cybozu-go.github.io/moco/
+  license_spdx: Apache-2.0
 - id: multus-cni
   name: Multus CNI
-  summary: CNI meta-plugin for attaching multiple network interfaces to Kubernetes pods.
+  summary: "Kubernetes CNI meta-plugin that delegates to other CNIs to attach multiple network interfaces to pods."
   repository_url: https://github.com/k8snetworkplumbingwg/multus-cni
   categories:
   - kubernetes-networking-storage-addons
@@ -3213,18 +3330,25 @@
   lifecycle_stages:
   - deploy
   - operate
-  use_when: []
-  avoid_when: []
+  use_when:
+  - "Your Kubernetes workloads require multiple network attachments through delegated CNI plugins."
+  avoid_when:
+  - "You need a standalone primary pod network; Multus requires a pre-existing default CNI."
   deployment_models: []
+  repository_archived: false
   license_model: oss
+  license_spdx: "Apache-2.0"
   maturity: unknown
-  status: needs-review
+  status: "active"
   alternatives: []
   tags: []
-  verified_on: '2026-08-03'
+  verified_on: "2026-10-25"
   sources:
   - legacy:devopstools_final.md#L608
-  needs_review: true
+  - https://github.com/k8snetworkplumbingwg/multus-cni/blob/v4.3.1/LICENSE
+  - https://github.com/k8snetworkplumbingwg/multus-cni/blob/v4.3.1/README.md
+  - https://github.com/k8snetworkplumbingwg/multus-cni/releases/tag/v4.3.1
+  needs_review: false
 - id: mysql-operator-for-kubernetes
   name: MySQL Operator for Kubernetes
   summary: Kubernetes operator from the MySQL team for managing MySQL InnoDB Cluster lifecycle, backups,
@@ -3241,8 +3365,11 @@
   lifecycle_stages:
   - deploy
   - operate
-  use_when: []
-  avoid_when: []
+  use_when:
+  - You need operator-managed MySQL InnoDB Cluster deployment, maintenance, upgrades and backups on Kubernetes.
+  avoid_when:
+  - You require a GTID-based semi-synchronous replication architecture instead of Group Replication, or
+    prefer a managed database service.
   deployment_models: []
   license_model: oss
   maturity: unknown
@@ -3252,7 +3379,12 @@
   verified_on: '2026-08-03'
   sources:
   - legacy:devopstools_final.md#L610
+  - https://github.com/mysql/mysql-operator/blob/e21334e9179ccea6c8a12205dd5a708a46fbad26/README.md
+  - https://github.com/mysql/mysql-operator/blob/e21334e9179ccea6c8a12205dd5a708a46fbad26/LICENSE
+  - https://dev.mysql.com/doc/mysql-operator/en/
+  - https://dev.mysql.com/downloads/operator/
   needs_review: true
+  documentation_url: https://dev.mysql.com/doc/mysql-operator/en/
 - id: nelm
   name: Nelm
   summary: Helm-compatible Kubernetes deployment tool and Helm alternative with release planning and resource lifecycle management; not proven a drop-in replacement for every Helm plugin.
@@ -3363,8 +3495,9 @@
   needs_review: false
 - id: nginx-gateway-fabric
   name: nginx-gateway-fabric
-  summary: NGINX-powered implementation of the Kubernetes Gateway API for managing north-south traffic.
+  summary: "Kubernetes Gateway API controller using NGINX as data plane for HTTP, gRPC, and supported TCP/UDP traffic."
   repository_url: https://github.com/nginx/nginx-gateway-fabric
+  documentation_url: "https://docs.nginx.com/nginx-gateway-fabric/"
   categories:
   - kubernetes-networking-storage-addons
   subcategories:
@@ -3376,18 +3509,27 @@
   lifecycle_stages:
   - deploy
   - operate
-  use_when: []
-  avoid_when: []
+  use_when:
+  - "You want Gateway API routing backed by NGINX with a published version compatibility matrix."
+  avoid_when:
+  - "You require Ingress NGINX behavior or Gateway API features listed as unsupported in its compatibility matrix."
   deployment_models: []
+  repository_archived: false
   license_model: oss
+  license_spdx: "Apache-2.0"
   maturity: unknown
-  status: needs-review
+  status: "active"
   alternatives: []
   tags: []
-  verified_on: '2026-08-03'
+  verified_on: "2026-10-25"
   sources:
   - legacy:devopstools_final.md#L612
-  needs_review: true
+  - https://github.com/nginx/nginx-gateway-fabric/blob/v2.8.0/LICENSE
+  - https://github.com/nginx/nginx-gateway-fabric/blob/v2.8.0/README.md
+  - https://github.com/nginx/nginx-gateway-fabric/releases/tag/v2.8.0
+  - https://docs.nginx.com/nginx-gateway-fabric/overview/technical-specifications/
+  - https://docs.nginx.com/nginx-gateway-fabric/overview/gateway-api-compatibility/
+  needs_review: false
 - id: nginx-ingress-controller
   name: NGINX Ingress Controller
   summary: F5-maintained Kubernetes ingress controller that runs with NGINX Open Source or subscription-licensed NGINX Plus.
@@ -3603,9 +3745,9 @@
   needs_review: false
 - id: ovn-kubernetes
   name: OVN-Kubernetes
-  summary: Networking for Kubernetes using OVN.
+  summary: "Kubernetes network plugin based on OVN and Open vSwitch; a separate project from Kube-OVN."
   official_url: https://ovn-kubernetes.io
-  repository_url: https://github.com/ovn-org/ovn-kubernetes
+  repository_url: "https://github.com/ovn-kubernetes/ovn-kubernetes"
   categories:
   - kubernetes-networking-storage-addons
   subcategories:
@@ -3621,20 +3763,27 @@
   - You need enterprise-grade SDN with OVS/OVN features (network virtualization, multi-tenancy).
   avoid_when:
   - Simpler CNI plugins provide adequate performance and policy enforcement.
+  - "You assume the separate Kube-OVN project or every Kubernetes distribution shares this implementation's support matrix."
   deployment_models: []
+  repository_archived: false
   license_model: oss
+  license_spdx: "Apache-2.0"
   maturity: unknown
-  status: needs-review
+  status: "active"
   alternatives: []
   tags: []
-  verified_on: '2026-08-03'
+  verified_on: "2026-10-25"
   sources:
   - legacy:4_Kubernetes-Containers/README.md#L128
   - legacy:devopstools_final.md#L618
-  needs_review: true
+  - https://github.com/ovn-kubernetes/ovn-kubernetes/blob/v1.4.0/LICENSE
+  - https://github.com/ovn-kubernetes/ovn-kubernetes/blob/v1.4.0/README.md
+  - https://github.com/ovn-kubernetes/ovn-kubernetes/releases/tag/v1.4.0
+  needs_review: false
 - id: portworx
   name: Portworx
-  summary: Kubernetes data services platform.
+  summary: Commercial Kubernetes storage platform providing persistent storage and data services through
+    Portworx Enterprise.
   official_url: https://portworx.com
   categories:
   - kubernetes-networking-storage-addons
@@ -3648,12 +3797,13 @@
   - deploy
   - operate
   use_when:
-  - You need enterprise-grade persistent storage with advanced features (encryption, migration, disaster
-    recovery).
+  - You need enterprise Kubernetes storage and data services supported by the selected Portworx licence
+    and deployment configuration.
   avoid_when:
-  - Open-source alternatives (Longhorn/Rook-Ceph) meet your requirements and budget is a concern.
+  - Open-source or managed storage meets your requirements, or the required Portworx licences and supported
+    infrastructure are unavailable.
   deployment_models: []
-  license_model: unknown
+  license_model: commercial
   maturity: unknown
   status: needs-review
   alternatives: []
@@ -3662,7 +3812,12 @@
   sources:
   - legacy:4_Kubernetes-Containers/README.md#L174
   - legacy:devopstools_final.md#L678
+  - https://docs.portworx.com/portworx-enterprise/platform/license
+  - https://docs.portworx.com/portworx-enterprise/platform/license/features-supported
+  - https://docs.portworx.com/portworx-enterprise/support/support-policy
+  - https://docs.portworx.com/portworx-enterprise/release-notes
   needs_review: true
+  documentation_url: https://docs.portworx.com/portworx-enterprise
 - id: predictive-horizontal-pod-autoscaler
   name: Predictive Horizontal Pod Autoscaler
   summary: Predictive scaling for Kubernetes workloads.
@@ -3696,10 +3851,10 @@
   needs_review: true
 - id: project-contour
   name: Project Contour
-  summary: Envoy-powered Kubernetes ingress controller with the HTTPProxy API, dynamic reconfiguration,
-    and secure multi-team delegation.
+  summary: "Envoy-powered Kubernetes ingress controller supporting Ingress, HTTPProxy and Gateway API resources."
   official_url: https://projectcontour.io
   repository_url: https://github.com/projectcontour/contour
+  documentation_url: "https://projectcontour.io/docs"
   categories:
   - kubernetes-networking-storage-addons
   subcategories:
@@ -3711,18 +3866,26 @@
   lifecycle_stages:
   - deploy
   - operate
-  use_when: []
-  avoid_when: []
+  use_when:
+  - "You need an Envoy-backed ingress controller with HTTPProxy delegation and documented support matrices."
+  avoid_when:
+  - "You require Gateway API features beyond its documented support or an untested Kubernetes and Envoy combination."
   deployment_models: []
+  repository_archived: false
   license_model: oss
+  license_spdx: "Apache-2.0"
   maturity: unknown
-  status: needs-review
+  status: "active"
   alternatives: []
   tags: []
-  verified_on: '2026-08-03'
+  verified_on: "2026-10-25"
   sources:
   - legacy:devopstools_final.md#L620
-  needs_review: true
+  - https://github.com/projectcontour/contour/blob/v1.33.7/LICENSE
+  - https://github.com/projectcontour/contour/blob/v1.33.7/README.md
+  - https://github.com/projectcontour/contour/releases/tag/v1.33.7
+  - https://projectcontour.io/resources/compatibility-matrix/
+  needs_review: false
 - id: project-sveltos
   name: Project Sveltos
   summary: Project Sveltos distributes and reconciles cluster add-ons, Helm charts, Kustomize resources and manifests across Kubernetes fleets.
@@ -3762,7 +3925,8 @@
   needs_review: false
 - id: pv-migrate
   name: pv-migrate
-  summary: CLI tool for migrating data between Kubernetes Persistent Volumes.
+  summary: CLI and kubectl plugin for copying Kubernetes PVC data and backing up or restoring PVC contents
+    through object storage.
   repository_url: https://github.com/utkuozdemir/pv-migrate
   categories:
   - kubernetes-networking-storage-addons
@@ -3776,20 +3940,28 @@
   - deploy
   - operate
   use_when:
-  - You need to move PV data across storage classes, namespaces, or clusters.
+  - You need PVC-to-PVC data migration across supported storage, namespace or cluster boundaries, or file-level
+    backup and restore through object storage.
   avoid_when:
-  - Your storage backend supports native volume cloning or VolSync handles replication.
+  - You require application-consistent backups, managed retention, restore verification or continuous
+    replication without additional controls.
   deployment_models: []
   license_model: oss
-  maturity: unknown
-  status: needs-review
+  maturity: growing
+  status: active
   alternatives: []
   tags: []
-  verified_on: '2026-08-03'
+  verified_on: '2026-11-26'
   sources:
   - legacy:4_Kubernetes-Containers/README.md#L130
   - legacy:devopstools_final.md#L623
-  needs_review: true
+  - https://github.com/utkuozdemir/pv-migrate/blob/7ba089ec1d0dd2b202952ba183d0c4a2198c4323/README.md
+  - https://github.com/utkuozdemir/pv-migrate/blob/7ba089ec1d0dd2b202952ba183d0c4a2198c4323/LICENSE
+  - https://github.com/utkuozdemir/pv-migrate/blob/7ba089ec1d0dd2b202952ba183d0c4a2198c4323/docs/backup-restore.md
+  - https://github.com/utkuozdemir/pv-migrate/releases/tag/v3.8.0
+  needs_review: false
+  documentation_url: https://github.com/utkuozdemir/pv-migrate/blob/7ba089ec1d0dd2b202952ba183d0c4a2198c4323/README.md
+  license_spdx: Apache-2.0
 - id: redis-operator
   name: Redis Operator
   summary: Kubernetes operator for provisioning and managing Redis clusters.
@@ -3890,7 +4062,7 @@
   needs_review: true
 - id: rook
   name: Rook
-  summary: Storage orchestrator for Kubernetes.
+  summary: Kubernetes operator for deploying, provisioning, monitoring and managing Ceph storage clusters.
   official_url: https://rook.io
   repository_url: https://github.com/rook/rook
   categories:
@@ -3905,20 +4077,27 @@
   - deploy
   - operate
   use_when:
-  - You want Kubernetes-native orchestration of Ceph (or NFS) with operator-managed lifecycle.
+  - You need operator-managed Ceph block, file or object storage in Kubernetes.
   avoid_when:
-  - You don't need distributed storage or a managed storage service (EBS/PD) is simpler.
+  - Managed storage meets your requirements, or the cluster cannot satisfy Ceph and Rook storage, host
+    and privilege prerequisites.
   deployment_models: []
   license_model: oss
-  maturity: unknown
-  status: needs-review
+  maturity: established
+  status: active
   alternatives: []
   tags: []
-  verified_on: '2026-08-03'
+  verified_on: '2026-11-26'
   sources:
   - legacy:4_Kubernetes-Containers/README.md#L175
   - legacy:devopstools_final.md#L679
-  needs_review: true
+  - https://github.com/rook/rook/blob/0338330b484066be277e7d2ac34edec99435dd6d/README.md
+  - https://github.com/rook/rook/blob/0338330b484066be277e7d2ac34edec99435dd6d/LICENSE
+  - https://github.com/rook/rook/releases/tag/v1.21.3
+  - https://rook.io/docs/rook/v1.21/Getting-Started/Prerequisites/prerequisites/
+  needs_review: false
+  documentation_url: https://rook.io/docs/rook/v1.21/Getting-Started/Prerequisites/prerequisites/
+  license_spdx: Apache-2.0
 - id: sealed-secrets
   name: Sealed Secrets
   summary: Encrypt Kubernetes secrets for GitOps workflows.
@@ -4282,7 +4461,7 @@
   needs_review: false
 - id: truenas
   name: TrueNAS
-  summary: Storage platform/OS for NAS and SAN with community and enterprise editions.
+  summary: ZFS-based NAS and SAN storage platform with Community and licensed Enterprise functionality.
   official_url: https://www.truenas.com
   categories:
   - kubernetes-networking-storage-addons
@@ -4296,9 +4475,11 @@
   - deploy
   - operate
   use_when:
-  - You need a feature-rich NAS/SAN platform with ZFS for home lab or enterprise file storage.
+  - You need ZFS-based file or block storage and can select hardware and features appropriate to the TrueNAS
+    edition.
   avoid_when:
-  - You need Kubernetes-native distributed block storage (use Longhorn/Rook instead).
+  - You require an independently managed Kubernetes-native distributed storage backend rather than an
+    external storage platform.
   deployment_models: []
   license_model: open-core
   maturity: unknown
@@ -4309,7 +4490,13 @@
   sources:
   - legacy:4_Kubernetes-Containers/README.md#L176
   - legacy:devopstools_final.md#L680
+  - https://github.com/truenas/middleware/blob/29ed02b8082f38494b0d2896bada8151f0d59716/README.md
+  - https://github.com/truenas/middleware/blob/29ed02b8082f38494b0d2896bada8151f0d59716/LICENSE
+  - https://github.com/truenas/middleware/blob/29ed02b8082f38494b0d2896bada8151f0d59716/LICENSE.IX
+  - https://www.truenas.com/docs/scale/26/gettingstarted/useragreements/softwaredevelopmentlifecycle/
+  - https://www.truenas.com/docs/scale/25.10/
   needs_review: true
+  documentation_url: https://www.truenas.com/docs/scale/25.10/
 - id: valkey-operator
   name: Valkey Operator
   summary: Kubernetes operator for deploying and managing Valkey clusters, including scaling and failover.
@@ -4463,7 +4650,7 @@
   - You expect the upstream software licence to provide production subscriptions, managed hosting, or
     vendor update rights.
   maturity: growing
-  official_url: https://wso2.com/api-platform/
+  official_url: https://github.com/wso2/api-platform
   repository_url: https://github.com/wso2/api-platform
   repository_archived: false
   documentation_url: https://github.com/wso2/api-platform/blob/main/README.md

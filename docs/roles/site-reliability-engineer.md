@@ -6,7 +6,7 @@
 | Tool | Categories | Model | Status |
 |---|---|---|---|
 | [Actions Runner Controller](https://github.com/actions/actions-runner-controller) | Kubernetes networking, storage and add-ons | oss | active |
-| [Activepieces](https://www.activepieces.com) | Workflow automation and ChatOps | open-core | needs-review |
+| [Activepieces](https://www.activepieces.com) | Workflow automation and ChatOps | open-core | active |
 | [Agones](https://agones.dev) | Kubernetes networking, storage and add-ons | oss | needs-review |
 | [AI Gateway (Envoy)](https://aigateway.envoyproxy.io) | Kubernetes networking, storage and add-ons | oss | needs-review |
 | [AKS](https://azure.microsoft.com/en-us/products/kubernetes-service) | Kubernetes distributions and operations | commercial | active |
@@ -34,7 +34,7 @@
 | [Better Stack](https://betterstack.com/) | Monitoring, metrics, logs and tracing | commercial | active |
 | [blackbox_exporter](https://github.com/prometheus/blackbox_exporter) | Monitoring, metrics, logs and tracing | oss | active |
 | [bmon](https://jafaral.github.io/bmon/) | Foundations, Linux and scripting | oss | active |
-| [BorgBackup](https://www.borgbackup.org) | Backup, disaster recovery and resilience | oss | needs-review |
+| [BorgBackup](https://www.borgbackup.org) | Backup, disaster recovery and resilience | oss | active |
 | [BotKube](https://botkube.io) | Kubernetes distributions and operations | oss | active |
 | [bottom](https://bottom.pages.dev/stable/) | Monitoring, metrics, logs and tracing | oss | active |
 | [btop](https://github.com/aristocratos/btop) | Foundations, Linux and scripting | oss | active |
@@ -70,7 +70,7 @@
 | [Cloudflare Kubernetes Gateway](https://github.com/pl4nty/cloudflare-kubernetes-gateway) | Kubernetes networking, storage and add-ons | oss | needs-review |
 | [CloudNativePG](https://cloudnative-pg.io) | Kubernetes networking, storage and add-ons | oss | active |
 | [Cluster API](https://cluster-api.sigs.k8s.io) | Kubernetes distributions and operations | oss | active |
-| [Cluster API Provider AWS](https://cluster-api-aws.sigs.k8s.io) | Kubernetes distributions and operations | oss | needs-review |
+| [Cluster API Provider AWS](https://cluster-api-aws.sigs.k8s.io) | Kubernetes distributions and operations | oss | active |
 | [Cluster Bare Autoscaler](https://github.com/docent-net/cluster-bare-autoscaler) | Kubernetes networking, storage and add-ons | oss | needs-review |
 | [Combodo (iTop)](https://combodo.com) | SRE, incident response and on-call | open-core | needs-review |
 | [Compute Gardener](https://www.compute-gardener.com) | Kubernetes networking, storage and add-ons | oss | needs-review |
@@ -105,7 +105,7 @@
 | [External Secrets Operator](https://external-secrets.io/main) | Kubernetes networking, storage and add-ons, IAM, secrets and certificate management | oss | active |
 | [ExternalDNS](https://kubernetes-sigs.github.io/external-dns/latest) | Kubernetes networking, storage and add-ons | oss | active |
 | [Falco](https://falco.org) | Kubernetes networking, storage and add-ons, Application and cloud security | oss | active |
-| [flannel](https://github.com/flannel-io/flannel) | Kubernetes networking, storage and add-ons | oss | needs-review |
+| [flannel](https://github.com/flannel-io/flannel) | Kubernetes networking, storage and add-ons | oss | active |
 | [flow](https://github.com/programmersd21/flow) | SRE, incident response and on-call | oss | needs-review |
 | [FlowG](https://flowg.cloud/) | Monitoring, metrics, logs and tracing | oss | active |
 | [Fluent Bit](https://fluentbit.io) | Monitoring, metrics, logs and tracing | oss | active |
@@ -132,7 +132,7 @@
 | [Grafana Tempo](https://grafana.com/oss/tempo) | Monitoring, metrics, logs and tracing | oss | active |
 | [Gremlin](https://www.gremlin.com) | Chaos and performance engineering, Backup, disaster recovery and resilience | commercial | active |
 | [groundcover](https://www.groundcover.com/) | Monitoring, metrics, logs and tracing | commercial | active |
-| [grove](https://github.com/ai-dynamo/grove) | Monitoring, metrics, logs and tracing | oss | needs-review |
+| [grove](https://github.com/ai-dynamo/grove) | MLOps, LLMOps and AI infrastructure | oss | needs-review |
 | [HAMi](https://project-hami.io) | Kubernetes networking, storage and add-ons | oss | needs-review |
 | [Hanoi CLI](https://github.com/k-krew/hanoi-cli) | Kubernetes distributions and operations | oss | needs-review |
 | [HAProxy](https://www.haproxy.org) | Kubernetes networking, storage and add-ons | oss | needs-review |
@@ -155,7 +155,6 @@
 | [Holos](https://holos.run) | Kubernetes networking, storage and add-ons | oss | needs-review |
 | [Honeycomb](https://www.honeycomb.io) | Monitoring, metrics, logs and tracing | commercial | active |
 | [HwameiStor](https://hwameistor.io) | Kubernetes networking, storage and add-ons | oss | needs-review |
-| [Hybernate](https://okedeji.io/hybernate) | Kubernetes networking, storage and add-ons | oss | needs-review |
 | [HyperDX](https://www.hyperdx.io) | Monitoring, metrics, logs and tracing | oss | active |
 | [hyperfine](https://github.com/sharkdp/hyperfine) | Chaos and performance engineering | oss | active |
 | [Icinga](https://icinga.com) | Monitoring, metrics, logs and tracing | oss | active |
@@ -168,10 +167,10 @@
 | [k0s](https://k0sproject.io) | Kubernetes distributions and operations | oss | active |
 | [k0smotron](https://k0smotron.io) | Kubernetes distributions and operations | oss | needs-review |
 | [k10ls](https://github.com/besrabasant/k10ls) | Kubernetes distributions and operations | oss | needs-review |
-| [k3d](https://k3d.io/stable) | Kubernetes distributions and operations | oss | needs-review |
+| [k3d](https://k3d.io/stable) | Kubernetes distributions and operations | oss | active |
 | [k3s](https://k3s.io) | Kubernetes distributions and operations | oss | active |
 | [K8s Cleaner (Sveltos)](https://gianlucam76.github.io/k8s-cleaner/) | Kubernetes distributions and operations | oss | needs-review |
-| [K8s Diagram Builder](https://www.k8sdiagram.fun/) | Kubernetes distributions and operations | oss | active |
+| [K8s Diagram Builder](https://k8sdiagram.kazekit.com/) | Kubernetes distributions and operations | oss | active |
 | [k8s-csi-s3](https://github.com/yandex-cloud/k8s-csi-s3) | Kubernetes networking, storage and add-ons | oss | needs-review |
 | [k8s-d2](https://github.com/vieitesss/k8s-d2) | Kubernetes distributions and operations | oss | needs-review |
 | [k8s-mechanic](https://github.com/lenaxia/k8s-mechanic) | Kubernetes distributions and operations | oss | needs-review |
@@ -189,8 +188,8 @@
 | [KEDA](https://keda.sh) | Kubernetes networking, storage and add-ons | oss | active |
 | [keda-gpu-scaler](https://keda-gpu-scaler.readthedocs.io/en/latest) | Kubernetes networking, storage and add-ons | oss | needs-review |
 | [Kestra](https://kestra.io/) | Workflow automation and ChatOps | open-core | active |
-| [KGateway](https://kgateway.dev) | Kubernetes networking, storage and add-ons | oss | needs-review |
-| [KHI (Kubernetes History Inspector)](https://github.com/GoogleCloudPlatform/khi?tab=readme-ov-file) | Kubernetes distributions and operations | oss | needs-review |
+| [KGateway](https://kgateway.dev) | Kubernetes networking, storage and add-ons | oss | active |
+| [KHI (Kubernetes History Inspector)](https://github.com/GoogleCloudPlatform/khi) | Kubernetes distributions and operations | oss | needs-review |
 | [kimspect](https://github.com/koithos/kimspect) | Kubernetes distributions and operations | oss | needs-review |
 | [kind](https://kind.sigs.k8s.io) | Kubernetes distributions and operations | oss | active |
 | [Kogaro](https://github.com/topiaruss/kogaro) | Kubernetes distributions and operations | oss | needs-review |
@@ -214,10 +213,10 @@
 | [kube-binpacking-exporter](https://github.com/procore-oss/kube-binpacking-exporter) | Monitoring, metrics, logs and tracing | oss | needs-review |
 | [kube-dump](https://kube-dump.woozymasta.ru) | Backup, disaster recovery and resilience | oss | needs-review |
 | [kube-hunter](https://aquasecurity.github.io/kube-hunter) | Kubernetes distributions and operations | oss | needs-review |
-| [Kube-OVN](https://www.kube-ovn.io) | Kubernetes networking, storage and add-ons | oss | needs-review |
+| [Kube-OVN](https://www.kube-ovn.io) | Kubernetes networking, storage and add-ons | oss | active |
 | [kube-score](https://kube-score.com) | Kubernetes distributions and operations | oss | active |
 | [kube-state-metrics](https://kubernetes.io/docs/concepts/cluster-administration/kube-state-metrics/) | Monitoring, metrics, logs and tracing | oss | active |
-| [kubeadm](https://kubernetes.io/docs/reference/setup-tools/kubeadm) | Kubernetes distributions and operations | oss | needs-review |
+| [kubeadm](https://kubernetes.io/docs/reference/setup-tools/kubeadm) | Kubernetes distributions and operations | oss | active |
 | [Kubeapps](https://kubeapps.com) | Deprecated and historical tools, Kubernetes distributions and operations | oss | archived |
 | [kubebuilder Book](https://book.kubebuilder.io) | Kubernetes distributions and operations | documentation | needs-review |
 | [kubecfg](https://github.com/kadirbelkuyu/kubecfg) | Kubernetes distributions and operations | oss | needs-review |
@@ -229,17 +228,17 @@
 | [kubectl-browse-pvc](https://github.com/clbx/kubectl-browse-pvc) | Kubernetes distributions and operations | oss | needs-review |
 | [kubectl-df-pv](https://github.com/yashbhutwala/kubectl-df-pv) | Kubernetes distributions and operations | oss | needs-review |
 | [kubectl-explore](https://github.com/keisku/kubectl-explore) | Kubernetes distributions and operations | oss | needs-review |
-| [kubectl-klock](https://software.opensuse.org/package/kubectl-klock) | Kubernetes distributions and operations | oss | needs-review |
+| [kubectl-klock](https://github.com/applejag/kubectl-klock) | Kubernetes distributions and operations | oss | needs-review |
 | [kubectx + kubens](https://github.com/ahmetb/kubectx) | Kubernetes distributions and operations | oss | active |
 | [Kubedock](https://github.com/joyrex2001/kubedock) | Kubernetes distributions and operations | oss | needs-review |
-| [KubeEdge](https://kubeedge.io) | Kubernetes distributions and operations | oss | needs-review |
+| [KubeEdge](https://kubeedge.io) | Kubernetes distributions and operations | oss | active |
 | [KubeFlame](https://kubeflame.github.io) | Kubernetes distributions and operations | oss | needs-review |
 | [Kubeflow](https://www.kubeflow.org) | Kubernetes distributions and operations | oss | needs-review |
 | [KubeGUI](https://kubegui.net) | Kubernetes distributions and operations | oss | active |
 | [KubeHatch](https://vclusterlabs-experiments.github.io/kubehatch/) | Kubernetes distributions and operations | oss | active |
 | [KubeInvaders](https://github.com/lucky-sideburn/kubeinvaders) | Chaos and performance engineering | oss | active |
 | [KubeLinter](https://docs.kubelinter.io/) | Kubernetes distributions and operations, Application and cloud security | oss | active |
-| [Kubently](https://kubently.io) | Kubernetes networking, storage and add-ons | oss | active |
+| [Kubently](https://github.com/kubently/kubently) | Kubernetes networking, storage and add-ons | oss | active |
 | [KubePlumber](https://github.com/David-VTUK/KubePlumber) | Kubernetes distributions and operations | oss | active |
 | [Kubernetes](https://kubernetes.io) | Kubernetes distributions and operations | oss | active |
 | [Kubernetes Autoscaler](https://github.com/kubernetes/autoscaler) | Kubernetes networking, storage and add-ons | oss | active |
@@ -250,9 +249,9 @@
 | [Kubescape](https://kubescape.io/) | Kubernetes distributions and operations | oss | active |
 | [Kubesec](https://kubesec.io) | Kubernetes distributions and operations | oss | active |
 | [Kubeshark](https://kubeshark.com/) | Kubernetes distributions and operations | open-core | active |
-| [KubeSolo](https://www.kubesolo.io) | Kubernetes distributions and operations | oss | needs-review |
+| [KubeSolo](https://www.kubesolo.io) | Kubernetes distributions and operations | oss | active |
 | [KubeSpec](https://kubespec.dev) | Kubernetes distributions and operations | documentation | needs-review |
-| [KubeSphere](https://kubesphere.io) | Kubernetes distributions and operations | oss | needs-review |
+| [KubeSphere](https://kubesphere.io) | Kubernetes distributions and operations | source-available | needs-review |
 | [Kubetail](https://www.kubetail.com/) | Kubernetes distributions and operations | oss | active |
 | [KubeTUI](https://github.com/sarub0b0/kubetui) | Kubernetes distributions and operations | oss | needs-review |
 | [KubeVela](https://kubevela.io) | Kubernetes networking, storage and add-ons | oss | needs-review |
@@ -264,14 +263,14 @@
 | [Kueue](https://kueue.sigs.k8s.io) | Kubernetes distributions and operations, Kubernetes networking, storage and add-ons | oss | active |
 | [Kustomize](https://kustomize.io) | Kubernetes distributions and operations | oss | active |
 | [KUTTL](https://kuttl.dev) | Kubernetes networking, storage and add-ons | oss | needs-review |
-| [Kwatcher](https://github.com/Berg-it/Kwatcher) | Monitoring, metrics, logs and tracing | oss | needs-review |
+| [Kwatcher](https://github.com/Berg-it/Kwatcher) | Kubernetes networking, storage and add-ons | oss | needs-review |
 | [KWOK](https://kwok.sigs.k8s.io/) | Kubernetes distributions and operations, Chaos and performance engineering | oss | active |
 | [Kyverno](https://kyverno.io) | Kubernetes networking, storage and add-ons | oss | active |
-| [Lens](https://lenshq.io) | Kubernetes distributions and operations | unknown | needs-review |
+| [Lens](https://lenshq.io) | Kubernetes distributions and operations | commercial | needs-review |
 | [lfk](https://github.com/janosmiko/lfk) | Kubernetes distributions and operations | oss | needs-review |
 | [Linkerd](https://linkerd.io) | Kubernetes networking, storage and add-ons | oss | active |
 | [Linnix](https://github.com/linnix-os/linnix) | Monitoring, metrics, logs and tracing | oss | needs-review |
-| [LINSTOR](https://linbit.com/linstor) | Kubernetes networking, storage and add-ons | open-core | needs-review |
+| [LINSTOR](https://linbit.com/linstor) | Kubernetes networking, storage and add-ons | oss | needs-review |
 | [LitmusChaos](https://litmuschaos.io) | Kubernetes networking, storage and add-ons, Chaos and performance engineering | oss | active |
 | [Loft Vind](https://github.com/loft-sh/vind) | Kubernetes networking, storage and add-ons | oss | needs-review |
 | [Logstash](https://www.elastic.co/logstash) | Monitoring, metrics, logs and tracing | source-available | needs-review |
@@ -280,8 +279,8 @@
 | [M/Monit](https://www.mmonit.com) | Monitoring, metrics, logs and tracing | unknown | needs-review |
 | [m9sweeper](https://m9sweeper.io) | Kubernetes networking, storage and add-ons | oss | needs-review |
 | [Maintenant](https://maintenant.dev) | Monitoring, metrics, logs and tracing | unknown | needs-review |
-| [ManageEngine IT Operations Management](https://www.manageengine.com/it-operations-management) | SRE, incident response and on-call | unknown | needs-review |
-| [ManageEngine NetFlow Analyzer](https://www.manageengine.com/netflow) | SRE, incident response and on-call | unknown | needs-review |
+| [ManageEngine IT Operations Management](https://www.manageengine.com/it-operations-management.html) | SRE, incident response and on-call | unknown | needs-review |
+| [ManageEngine NetFlow Analyzer](https://www.manageengine.com/products/netflow/) | SRE, incident response and on-call | commercial | needs-review |
 | [MariaDB Operator](https://github.com/mariadb-operator/mariadb-operator) | Kubernetes networking, storage and add-ons | oss | active |
 | [MariaDB Server](https://mariadb.org/) | Databases, caching and data infrastructure | oss | active |
 | [Mattermost](https://mattermost.com) | Workflow automation and ChatOps | open-core | needs-review |
@@ -289,32 +288,33 @@
 | [MemTest86](https://www.memtest86.com) | Chaos and performance engineering | unknown | needs-review |
 | [MetalLB](https://metallb.io) | Kubernetes networking, storage and add-ons | oss | active |
 | [Metrics Server](https://github.com/kubernetes-sigs/metrics-server) | Kubernetes networking, storage and add-ons | oss | active |
-| [MicroK8s](https://microk8s.io) | Kubernetes distributions and operations | oss | needs-review |
+| [MicroK8s](https://microk8s.io) | Kubernetes distributions and operations | oss | active |
 | [Minikube](https://minikube.sigs.k8s.io/docs) | Kubernetes distributions and operations | oss | active |
-| [MOCO](https://cybozu-go.github.io/moco) | Kubernetes networking, storage and add-ons | oss | needs-review |
+| [MOCO](https://cybozu-go.github.io/moco) | Kubernetes networking, storage and add-ons | oss | active |
 | [Moogsoft](https://www.moogsoft.com) | SRE, incident response and on-call | unknown | needs-review |
-| [Multus CNI](https://github.com/k8snetworkplumbingwg/multus-cni) | Kubernetes networking, storage and add-ons | oss | needs-review |
+| [Multus CNI](https://github.com/k8snetworkplumbingwg/multus-cni) | Kubernetes networking, storage and add-ons | oss | active |
 | [Munin](https://munin-monitoring.org) | Monitoring, metrics, logs and tracing | oss | needs-review |
 | [MySQL Operator for Kubernetes](https://github.com/mysql/mysql-operator) | Kubernetes networking, storage and add-ons | oss | needs-review |
-| [n8n](https://n8n.io) | Workflow automation and ChatOps | source-available | needs-review |
+| [n8n](https://n8n.io) | Workflow automation and ChatOps | source-available | active |
 | [Nagios](https://www.nagios.org) | Monitoring, metrics, logs and tracing | oss | needs-review |
+| [Napwake (formerly Hybernate)](https://github.com/napwake/napwake) | Kubernetes networking, storage and add-ons | oss | needs-review |
 | [Nelm](https://github.com/werf/nelm) | Kubernetes networking, storage and add-ons | oss | active |
 | [Netdata Cloud](https://www.netdata.cloud) | Monitoring, metrics, logs and tracing | free-saas | active |
 | [NetWatch Labs](https://www.netwatchlabs.com) | SRE, incident response and on-call | oss | needs-review |
 | [New Relic](https://newrelic.com/platform) | Monitoring, metrics, logs and tracing | commercial | active |
 | [NGINX Ingress Controller](https://docs.nginx.com/nginx-ingress-controller/) | Kubernetes networking, storage and add-ons | open-core | active |
-| [nginx-gateway-fabric](https://github.com/nginx/nginx-gateway-fabric) | Kubernetes networking, storage and add-ons | oss | needs-review |
+| [nginx-gateway-fabric](https://github.com/nginx/nginx-gateway-fabric) | Kubernetes networking, storage and add-ons | oss | active |
 | [Nocalhost](https://nocalhost.dev) | Kubernetes networking, storage and add-ons | oss | needs-review |
 | [Node Exporter](https://prometheus.io/docs/guides/node-exporter/) | Monitoring, metrics, logs and tracing | oss | active |
 | [Nomad](https://www.nomadproject.io) | Kubernetes distributions and operations | source-available | active |
 | [ntfy](https://ntfy.sh) | SRE, incident response and on-call | oss | needs-review |
-| [Numaflow](https://numaflow.numaproj.io) | Workflow automation and ChatOps | oss | needs-review |
+| [Numaflow](https://numaflow.numaproj.io) | Workflow automation and ChatOps | oss | active |
 | [OCCT](https://www.ocbase.com) | Chaos and performance engineering | unknown | needs-review |
 | [oha](https://github.com/hatoo/oha) | Chaos and performance engineering | oss | active |
 | [OKD](https://okd.io) | Kubernetes distributions and operations | oss | active |
 | [OpenKruise](https://openkruise.io) | Kubernetes networking, storage and add-ons | oss | active |
 | [OpenKruise Agents](https://github.com/openkruise/agents) | Kubernetes networking, storage and add-ons | oss | needs-review |
-| [OpenLens](https://github.com/MuhammedKalkan/OpenLens) | Kubernetes distributions and operations | oss | needs-review |
+| [OpenLens](https://github.com/MuhammedKalkan/OpenLens) | Kubernetes distributions and operations | oss (recorded; not a licence attestation) | historical (review required) — Historical third-party binary builds of the former open Lens IDE, with further updates no longer expected by the publisher and distributed-binary licensing still unverified. |
 | [OpenObserve](https://openobserve.ai/) | Monitoring, metrics, logs and tracing | open-core | active |
 | [OpenSearch](https://opensearch.org) | Monitoring, metrics, logs and tracing | oss | active |
 | [OpenSRE](https://www.opensre.com/) | SRE, incident response and on-call, MLOps, LLMOps and AI infrastructure | oss | active |
@@ -326,7 +326,7 @@
 | [osquery](https://osquery.io/) | Application and cloud security, Monitoring, metrics, logs and tracing | oss | active |
 | [otel-gui](https://github.com/metafab/otel-gui) | Monitoring, metrics, logs and tracing | oss | needs-review |
 | [oVirt](https://www.ovirt.org/) | Virtualization, bare metal and homelab | oss | active |
-| [OVN-Kubernetes](https://ovn-kubernetes.io) | Kubernetes networking, storage and add-ons | oss | needs-review |
+| [OVN-Kubernetes](https://ovn-kubernetes.io) | Kubernetes networking, storage and add-ons | oss | active |
 | [Pacemaker](https://clusterlabs.org/projects/pacemaker/) | Virtualization, bare metal and homelab, Backup, disaster recovery and resilience | oss | active |
 | [PagerDuty](https://www.pagerduty.com/platform/operations-cloud/) | SRE, incident response and on-call | commercial | active |
 | [Pandora FMS](https://pandorafms.com/en/product-overview/) | Monitoring, metrics, logs and tracing | commercial | needs-review |
@@ -334,17 +334,17 @@
 | [Plane](https://plane.so) | Workflow automation and ChatOps | oss | needs-review |
 | [Pluto](https://github.com/FairwindsOps/pluto) | Kubernetes distributions and operations | oss | active |
 | [Popeye](https://popeyecli.io) | Kubernetes distributions and operations | oss | active |
-| [Portworx](https://portworx.com) | Kubernetes networking, storage and add-ons | unknown | needs-review |
+| [Portworx](https://portworx.com) | Kubernetes networking, storage and add-ons | commercial | needs-review |
 | [Predictive Horizontal Pod Autoscaler](https://predictive-horizontal-pod-autoscaler.readthedocs.io/en/latest) | Kubernetes networking, storage and add-ons | oss | needs-review |
-| [Project Contour](https://projectcontour.io) | Kubernetes networking, storage and add-ons | oss | needs-review |
+| [Project Contour](https://projectcontour.io) | Kubernetes networking, storage and add-ons | oss | active |
 | [Project Sveltos](https://projectsveltos.io/latest) | Kubernetes networking, storage and add-ons | oss | active |
 | [Prometheus](https://prometheus.io) | Monitoring, metrics, logs and tracing | oss | active |
 | [Prometheus Pushgateway](https://prometheus.io/docs/practices/pushing/) | Monitoring, metrics, logs and tracing | oss | active |
 | [Pulse](https://pulserelay.pro) | SRE, incident response and on-call | oss | active |
 | [Pumba](https://github.com/alexei-led/pumba) | Chaos and performance engineering | oss | active |
-| [pv-migrate](https://github.com/utkuozdemir/pv-migrate) | Kubernetes networking, storage and add-ons | oss | needs-review |
+| [pv-migrate](https://github.com/utkuozdemir/pv-migrate) | Kubernetes networking, storage and add-ons | oss | active |
 | [Quickwit](https://quickwit.io) | Monitoring, metrics, logs and tracing | oss | active |
-| [Rancher k3k](https://rancher.github.io/k3k-product-docs/k3k/latest/en/introduction.html) | Kubernetes distributions and operations | oss | needs-review |
+| [Rancher k3k](https://rancher.github.io/k3k-product-docs/k3k/latest/en/introduction.html) | Kubernetes distributions and operations | oss | active |
 | [Rancher Manager](https://rancher.com) | Kubernetes distributions and operations | oss | active |
 | [Rclone](https://rclone.org/) | Backup, disaster recovery and resilience | oss | active |
 | [Red Hat OpenShift](https://www.redhat.com/en/technologies/cloud-computing/openshift) | Kubernetes distributions and operations | commercial | active |
@@ -354,9 +354,9 @@
 | [restic](https://restic.net/) | Backup, disaster recovery and resilience | oss | active |
 | [RKE2](https://docs.rke2.io) | Kubernetes distributions and operations | oss | active |
 | [Robusta](https://home.robusta.dev) | Monitoring, metrics, logs and tracing | open-core | active |
-| [Rook](https://rook.io) | Kubernetes networking, storage and add-ons | oss | needs-review |
+| [Rook](https://rook.io) | Kubernetes networking, storage and add-ons | oss | active |
 | [rsyslog](https://www.rsyslog.com) | Monitoring, metrics, logs and tracing | oss | needs-review |
-| [Rundeck](https://www.rundeck.com) | Workflow automation and ChatOps | oss | needs-review |
+| [Rundeck](https://www.rundeck.com) | Workflow automation and ChatOps | oss | active |
 | [RustNet](https://github.com/domcyrus/rustnet) | SRE, incident response and on-call | oss | needs-review |
 | [Rūsternetes](https://calfonso.github.io/rusternetes) | Kubernetes distributions and operations | oss | needs-review |
 | [Sablier](https://sablierapp.dev/) | Kubernetes distributions and operations | oss | active |
@@ -376,7 +376,7 @@
 | [Sniffnet](https://sniffnet.app/) | Monitoring, metrics, logs and tracing | oss | active |
 | [Spinkube](https://github.com/spinkube) | Kubernetes networking, storage and add-ons | oss | needs-review |
 | [Spinnaker](https://spinnaker.io) | CD, GitOps, release and promotion | oss | active |
-| [Stash](https://stash.run) | Backup, disaster recovery and resilience | oss | needs-review |
+| [Stash](https://stash.run) | Backup, disaster recovery and resilience | source-available | active |
 | [strace-tui](https://github.com/Rodrigodd/strace-tui) | Chaos and performance engineering | oss | needs-review |
 | [Stratoshark](https://stratoshark.org/) | SRE, incident response and on-call | oss | active |
 | [stress](https://github.com/resurrecting-open-source-projects/stress) | Chaos and performance engineering | oss | needs-review |
@@ -397,13 +397,13 @@
 | [Thanos](https://thanos.io) | Monitoring, metrics, logs and tracing | oss | active |
 | [Toxiproxy](https://github.com/Shopify/toxiproxy) | Chaos and performance engineering | oss | active |
 | [Tracetest](https://tracetest.io) | Monitoring, metrics, logs and tracing | open-core | needs-review |
-| [Trilio](https://trilio.io/products/kubernetes-backup-and-recovery) | Backup, disaster recovery and resilience | unknown | needs-review |
+| [Trilio](https://trilio.io/products/kubernetes-backup-and-recovery) | Backup, disaster recovery and resilience | commercial | active |
 | [Trippy](https://trippy.rs/) | Foundations, Linux and scripting | oss | active |
 | [Trivy](https://aquasecurity.github.io/trivy) | Kubernetes networking, storage and add-ons, Application and cloud security | oss | active |
 | [TrueNAS](https://www.truenas.com) | Kubernetes networking, storage and add-ons | open-core | needs-review |
 | [TShark](https://www.wireshark.org/docs/man-pages/tshark.html) | SRE, incident response and on-call | oss | active |
 | [Tuning Linux Swap for Kubernetes](https://kubernetes.io/blog/2025/08/19/tuning-linux-swap-for-kubernetes-a-deep-dive) | Kubernetes distributions and operations | documentation | needs-review |
-| [Typhoon](https://typhoon.psdn.io) | Kubernetes distributions and operations | oss | needs-review |
+| [Typhoon](https://typhoon.psdn.io) | Kubernetes distributions and operations | oss | active |
 | [Uptime Kuma](https://uptime.kuma.pet) | Monitoring, metrics, logs and tracing | oss | active |
 | [UptimeRobot](https://uptimerobot.com) | Monitoring, metrics, logs and tracing | unknown | needs-review |
 | [Uptrace](https://uptrace.dev/) | Monitoring, metrics, logs and tracing | open-core | active |
@@ -415,16 +415,16 @@
 | [VictoriaMetrics](https://victoriametrics.com) | Monitoring, metrics, logs and tracing | oss | active |
 | [VirtualEyes](https://virtualeyes.io/) | Monitoring, metrics, logs and tracing | free-saas | active |
 | [Vitess](https://vitess.io) | Kubernetes networking, storage and add-ons | oss | needs-review |
-| [VolSync](https://volsync.readthedocs.io) | Backup, disaster recovery and resilience | oss | needs-review |
+| [VolSync](https://volsync.readthedocs.io) | Backup, disaster recovery and resilience | oss | active |
 | [VPA](https://github.com/kubernetes/autoscaler/tree/master/vertical-pod-autoscaler) | Kubernetes networking, storage and add-ons | oss | needs-review |
 | [webernetes](https://github.com/ngrok/webernetes) | Kubernetes distributions and operations | oss | needs-review |
 | [WeKan](https://wekan.fi) | Workflow automation and ChatOps | oss | needs-review |
-| [Windmill](https://www.windmill.dev) | Workflow automation and ChatOps | open-core | needs-review |
+| [Windmill](https://www.windmill.dev) | Workflow automation and ChatOps | open-core | active |
 | [Wireshark](https://www.wireshark.org) | SRE, incident response and on-call | oss | needs-review |
 | [Wozz](https://github.com/WozzHQ/wozz) | Kubernetes networking, storage and add-ons, FinOps and sustainability | oss | active |
+| [Xurrent IMR (formerly Zenduty)](https://www.xurrent.com/incident-management-response) | SRE, incident response and on-call | commercial | needs-review |
 | [YAML](https://yaml.org) | Kubernetes networking, storage and add-ons | oss | needs-review |
 | [Zabbix](https://www.zabbix.com) | Monitoring, metrics, logs and tracing | oss | active |
-| [Zenduty](https://github.com/zenduty) | SRE, incident response and on-call | open-core | needs-review |
 | [zeropod](https://github.com/ctrox/zeropod) | Kubernetes networking, storage and add-ons | oss | needs-review |
 | [Zipkin](https://zipkin.io) | Monitoring, metrics, logs and tracing | oss | active |
 

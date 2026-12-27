@@ -5,6 +5,8 @@
 
 [Back to catalogue](../../README.md)
 
+## Tool records
+
 ### AWS Fault Injection Service
 
 **Categories:** Chaos and performance engineering<br>
@@ -503,5 +505,7 @@ MIT-licensed Bash script that benchmarks a Linux server in about a minute with s
 **Consider alternatives when**
 
 - You need network throughput tests, application load testing or long-running stress runs; it measures only CPU, memory and 4k random disk IOPS.
+- The server is running production disk workloads; fio issues 4k random reads and then writes with direct I/O at queue depth 16 for about 15 seconds each, on 256 MB test files under /var/tmp, which competes with other disk traffic and skews the result.
+- You cannot install packages on the host; sysbench and fio are required, and if either is missing the script asks to install it with the system package manager, which needs root or sudo.
 
 [Documentation](https://github.com/vpshostreview/vhr-vps-benchmark/blob/main/README.md) · [Source repository](https://github.com/vpshostreview/vhr-vps-benchmark)

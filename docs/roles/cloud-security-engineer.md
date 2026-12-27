@@ -8,7 +8,7 @@
 | [1Password Connect](https://www.1password.dev/connect) | IAM, secrets and certificate management | commercial | active |
 | [AD Miner](https://github.com/AD-Security/AD_Miner) | Application and cloud security, IAM, secrets and certificate management | oss | active |
 | [AdGuard Home](https://github.com/AdguardTeam/AdGuardHome) | Virtualization, bare metal and homelab, Application and cloud security | oss | active |
-| [Aikido](https://www.aikido.dev) | Application and cloud security | open-core | needs-review |
+| [Aikido](https://www.aikido.dev) | Application and cloud security | commercial | needs-review |
 | [Aircrack-ng](https://www.aircrack-ng.org/) | Application and cloud security | oss | active |
 | [Apiiro](https://apiiro.com) | Application and cloud security | commercial | active |
 | [ArgoCD Vault Plugin](https://argocd-vault-plugin.readthedocs.io/en/stable/) | CD, GitOps, release and promotion, IAM, secrets and certificate management | oss | active |
@@ -30,7 +30,7 @@
 | [Burp Suite](https://portswigger.net/burp) | Application and cloud security | commercial | active |
 | [Burp Suite Community Edition](https://portswigger.net/burp/downloads) | Application and cloud security | commercial | active |
 | [CAI (RobotSec)](https://aliasrobotics.github.io/cai) | Application and cloud security | source-available | archived |
-| [Calico Cloud](https://www.calicocloud.io/home) | Application and cloud security | open-core | needs-review |
+| [Calico Cloud](https://www.calicocloud.io/home) | Application and cloud security | commercial | needs-review |
 | [Capsule](https://projectcapsule.dev/) | Kubernetes networking, storage and add-ons, Application and cloud security | oss | active |
 | [Cartography](https://docs.cartography.dev/) | Application and cloud security | oss | active |
 | [Cato Networks](https://www.catonetworks.com/solutions/sase-platform/) | Application and cloud security | commercial | active |
@@ -60,7 +60,7 @@
 | [Dependency-Track](https://dependencytrack.org) | Software supply-chain security, Application and cloud security | oss | active |
 | [DependencyCheck](https://owasp.org/projects/dependency-check) | Application and cloud security | oss | active |
 | [Descope](https://www.descope.com/) | IAM, secrets and certificate management | commercial | active |
-| [detect-secrets](https://github.com/Yelp/detect-secrets) | Application and cloud security | oss | needs-review |
+| [detect-secrets](https://github.com/Yelp/detect-secrets) | Application and cloud security | oss | active |
 | [Dex](https://dexidp.io) | IAM, secrets and certificate management | oss | active |
 | [DigiCert](https://www.digicert.com/) | Application and cloud security | unknown | needs-review |
 | [docker-socket-proxy](https://github.com/Tecnativa/docker-socket-proxy) | Application and cloud security | oss | needs-review |
@@ -120,13 +120,13 @@
 | [KubeLinter](https://docs.kubelinter.io/) | Kubernetes distributions and operations, Application and cloud security | oss | active |
 | [kubelogin (int128)](https://github.com/int128/kubelogin) | IAM, secrets and certificate management | oss | active |
 | [Kubernetes MCP Guard](https://github.com/mirusser/Kubernetes-MCP-Guard) | Application and cloud security, Emerging and experimental tools | oss | active |
-| [Lade](https://github.com/zifeo/lade) | IAM, secrets and certificate management | oss | needs-review |
+| [Lade](https://github.com/zifeo/lade) | IAM, secrets and certificate management | oss | active |
 | [LOTP (Living Off the Pipeline)](https://boostsecurityio.github.io/lotp) | Application and cloud security | documentation | needs-review |
 | [Lynis](https://cisofy.com/lynis) | Application and cloud security | open-core | needs-review |
 | [ManageEngine Network Configuration Manager](https://www.manageengine.com/network-configuration-manager) | Configuration management, Application and cloud security | commercial | active |
 | [masscan](https://github.com/robertdavidgraham/masscan) | Application and cloud security | oss | active |
 | [MCPDefender](https://mcpdefender.com) | Application and cloud security | oss | needs-review |
-| [MEDUSA](https://pantheonsecurity.io) | Application and cloud security | unknown | needs-review |
+| [MEDUSA](https://pantheonsecurity.io) | Application and cloud security | oss | needs-review |
 | [Metasploit Framework](https://www.metasploit.com/) | Application and cloud security | oss | active |
 | [MFASweep](https://github.com/dafthack/MFASweep) | Application and cloud security | oss | needs-review |
 | [mitmproxy](https://mitmproxy.org) | Application and cloud security | oss | needs-review |
@@ -169,7 +169,7 @@
 | [PEASS-ng](https://github.com/peass-ng/PEASS-ng) | Application and cloud security | oss | active |
 | [PenTest Toolkit Pro](https://github.com/Cyber-Autopsie/PenTest-Toolkit-Pro) | Application and cloud security | oss | needs-review |
 | [pfSense](https://www.pfsense.org) | Application and cloud security | oss | needs-review |
-| [pip-audit](https://pypi.org/project/pip-audit) | Application and cloud security | oss | needs-review |
+| [pip-audit](https://pypi.org/project/pip-audit) | Application and cloud security | oss | active |
 | [piqc](https://github.com/paralleliq/piqc) | Application and cloud security | oss | needs-review |
 | [Pocket ID](https://pocket-id.org/) | IAM, secrets and certificate management | oss | active |
 | [Portmaster](https://safing.io) | Application and cloud security | oss | needs-review |
@@ -191,11 +191,11 @@
 | [Shuffle Automation](https://shuffler.io) | Application and cloud security | oss | needs-review |
 | [SkillSpector](https://github.com/NVIDIA/SkillSpector) | Application and cloud security | oss | needs-review |
 | [SLSA](https://slsa.dev) | Application and cloud security | documentation | needs-review |
-| [slsa-verifier](https://github.com/slsa-framework/slsa-verifier) | Application and cloud security | oss | needs-review |
+| [slsa-verifier](https://github.com/slsa-framework/slsa-verifier) | Application and cloud security | oss (recorded; not a licence attestation) | archived (review required) — Verify SLSA provenance and attestations for artifacts, images, and packages. |
 | [Snipe-IT](https://snipeitapp.com/) | Policy, governance and compliance | open-core | active |
 | [Snort](https://www.snort.org) | Application and cloud security | oss | needs-review |
 | [Snyk](https://snyk.io) | Application and cloud security | commercial | active |
-| [Socket](https://socket.dev) | Application and cloud security | unknown | needs-review |
+| [Socket](https://socket.dev) | Application and cloud security | commercial | needs-review |
 | [SOOS DAST](https://hub.docker.com/r/soosio/dast) | Application and cloud security | open-core | needs-review |
 | [SOPS](https://getsops.io) | IAM, secrets and certificate management | oss | active |
 | [SPIRE](https://spiffe.io/docs/latest/spire-about/) | IAM, secrets and certificate management | oss | active |
@@ -211,25 +211,25 @@
 | [Technitium DNS Server](https://technitium.com/dns/) | Virtualization, bare metal and homelab | oss | active |
 | [Teleport](https://goteleport.com) | IAM, secrets and certificate management | open-core | needs-review |
 | [Teller](https://github.com/tellerops/teller) | IAM, secrets and certificate management | oss | needs-review |
-| [Tenable One](https://github.com/tenable) | Application and cloud security | unknown | needs-review |
+| [Tenable One](https://www.tenable.com/products/tenable-one) | Application and cloud security | commercial | needs-review |
 | [testssl.sh](https://testssl.sh) | Application and cloud security | oss | needs-review |
 | [Tetragon](https://tetragon.io) | Application and cloud security | oss | needs-review |
 | [Thales CipherTrust Manager](https://cpl.thalesgroup.com/encryption/ciphertrust-manager) | IAM, secrets and certificate management | unknown | needs-review |
-| [ThreatLocker](https://www.threatlocker.com) | Application and cloud security | unknown | needs-review |
+| [ThreatLocker](https://www.threatlocker.com) | Application and cloud security | commercial | needs-review |
 | [Tinyauth](https://tinyauth.app/) | IAM, secrets and certificate management | oss | active |
 | [Touti-Cracker](https://github.com/Touti-Sudo/Touti-Cracker) | Application and cloud security | oss | needs-review |
 | [Tracee](https://aquasecurity.github.io/tracee/latest) | Application and cloud security | oss | needs-review |
 | [Trivy](https://aquasecurity.github.io/trivy) | Kubernetes networking, storage and add-ons, Application and cloud security | oss | active |
 | [TruffleHog](https://trufflesecurity.com) | Application and cloud security | open-core | needs-review |
-| [Valqore](https://www.valqore.io) | Application and cloud security | unknown | needs-review |
+| [Valqore](https://www.valqore.io) | Application and cloud security | commercial | needs-review |
 | [Vaultwarden](https://www.vaultwarden.net/) | IAM, secrets and certificate management | oss | active |
 | [Velociraptor](https://docs.velociraptor.app) | Application and cloud security | oss | needs-review |
-| [VirusTotal](https://www.virustotal.com/gui/home/upload) | Application and cloud security | unknown | needs-review |
+| [VirusTotal](https://www.virustotal.com/gui/home/upload) | Application and cloud security | commercial | needs-review |
 | [Wazuh](https://wazuh.com) | Application and cloud security | oss | needs-review |
 | [webssh](https://github.com/bifrost0x/webssh) | IAM, secrets and certificate management | oss | needs-review |
 | [Wifit3](https://github.com/derv82/wifit3) | Application and cloud security | oss | active |
 | [WireGuard](https://www.wireguard.com) | Application and cloud security | oss | needs-review |
-| [Wiz](https://www.wiz.io) | Application and cloud security | unknown | needs-review |
+| [Wiz](https://www.wiz.io) | Application and cloud security | commercial | needs-review |
 | [XCA](https://www.hohnstaedt.de/xca) | IAM, secrets and certificate management | oss | needs-review |
 
 [Back to catalogue](../../README.md)

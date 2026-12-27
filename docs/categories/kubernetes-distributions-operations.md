@@ -5,6 +5,8 @@
 
 [Back to catalogue](../../README.md)
 
+## Tool records
+
 ### AKS
 
 **Categories:** Kubernetes distributions and operations<br>
@@ -238,9 +240,9 @@ Declarative APIs and tooling for provisioning, upgrading, and operating multiple
 **Categories:** Kubernetes distributions and operations<br>
 **Roles:** Platform Engineer, Site Reliability Engineer, Kubernetes Engineer<br>
 **Model:** Oss<br>
-**Status:** Needs Review
+**Status:** Active
 
-Kubernetes-native declarative infrastructure provider for creating and operating self-managed and EKS clusters on AWS.
+Kubernetes Cluster API infrastructure provider for AWS self-managed Kubernetes clusters and EKS integrations.
 
 **Use when**
 
@@ -248,7 +250,7 @@ Kubernetes-native declarative infrastructure provider for creating and operating
 
 **Consider alternatives when**
 
-- Consider alternatives until primary-source, licence, and maintenance verification is complete for your risk profile.
+- You cannot secure AWS IAM, network provisioning costs or align CAPI/CAPA compatibility versions.
 
 [Official site](https://cluster-api-aws.sigs.k8s.io) · [Source repository](https://github.com/kubernetes-sigs/cluster-api-provider-aws)
 
@@ -393,15 +395,15 @@ Developer tool for reasoning about and running complex microservice backends loc
 **Model:** Oss<br>
 **Status:** Needs Review
 
-Visualize EKS node usage and capacity.
+Terminal view of EKS node allocatable capacity against scheduled pod resource requests, not measured usage.
 
 **Use when**
 
-- You need quick CLI visibility into EKS node utilization and Karpenter/CA decisions.
+- Inspect EKS node packing using pod resource requests and allocatable capacity.
 
 **Consider alternatives when**
 
-- You're not on EKS or already have Grafana dashboards for node metrics.
+- You need actual CPU/memory utilization; optional cloud pricing lookups need additional AWS IAM permissions.
 
 [Source repository](https://github.com/awslabs/eks-node-viewer)
 
@@ -450,17 +452,19 @@ Exoscale managed Kubernetes service with managed control planes and cloud infras
 **Model:** Oss<br>
 **Status:** Needs Review
 
-Kubernetes dashboard that discovers and displays application URLs from Ingress annotations as a dynamic launchpad.
+Kubernetes application launchpad that discovers configured application URLs across namespaces and custom resources.
 
 **Use when**
 
-- Use after confirming that the documented capability matches a concrete operational requirement.
+- You need a centralized launchpad for applications exposed from selected Kubernetes or OpenShift namespaces.
+- You can configure namespace discovery and control which application URLs are disclosed to dashboard users.
 
 **Consider alternatives when**
 
-- Consider alternatives until primary-source, licence, and maintenance verification is complete for your risk profile.
+- You need an authorization gateway or identity enforcement rather than an application link directory.
+- You cannot safely expose application metadata, external URLs or cluster discovery permissions to dashboard viewers.
 
-[Source repository](https://github.com/stakater/Forecastle)
+[Documentation](https://github.com/stakater/Forecastle/blob/60137f4f3e190176f2434811385db240bfd23600/README.md) · [Source repository](https://github.com/stakater/Forecastle)
 
 ### FreeLens
 
@@ -564,17 +568,19 @@ Managed Kubernetes service with Standard and Autopilot operating modes on Google
 **Model:** Oss<br>
 **Status:** Needs Review
 
-Interactive rebalance advisor for Kubernetes.
+Read-only Kubernetes node-balance advisor that analyzes pod placement and suggests simulated redistribution plans.
 
 **Use when**
 
-- Use after confirming that the documented capability matches a concrete operational requirement.
+- You want to investigate CPU or memory imbalance and review scheduler-constrained pod redistribution options.
+- You can inspect node and pod requests and evaluate proposed moves before independently choosing any action.
 
 **Consider alternatives when**
 
-- Consider alternatives until primary-source, licence, and maintenance verification is complete for your risk profile.
+- You expect the CLI to rebalance pods automatically or guarantee live scheduler placement.
+- Your kubeconfig lacks suitable read permissions or the simulation is not validated against your workload constraints.
 
-[Source repository](https://github.com/k-krew/hanoi-cli)
+[Documentation](https://github.com/k-krew/hanoi-cli/blob/29c42b3675d3a3c2ee244eee6b9ead00b7d54a68/README.md) · [Source repository](https://github.com/k-krew/hanoi-cli)
 
 ### Harvester
 
@@ -625,11 +631,11 @@ Translate Ingress and provider-specific resources into Gateway API manifests.
 
 **Use when**
 
-- Use after confirming that the documented capability matches a concrete operational requirement.
+- Create candidate Gateway API resources from supported Kubernetes Ingress resources during a reviewed migration.
 
 **Consider alternatives when**
 
-- Consider alternatives until primary-source, licence, and maintenance verification is complete for your risk profile.
+- Provider-specific annotations or unsupported fields cannot be independently reviewed for conversion gaps.
 
 [Source repository](https://github.com/kubernetes-sigs/ingress2gateway)
 
@@ -716,15 +722,15 @@ Kubernetes distribution.
 **Model:** Oss<br>
 **Status:** Needs Review
 
-Kubernetes operator and Cluster API provider for managing hosted k0s control planes and child clusters inside Kubernetes.
+Hosted k0s control-plane operator for managing child Kubernetes clusters through Cluster API.
 
 **Use when**
 
-- Use after confirming that the documented capability matches a concrete operational requirement.
+- Provision hosted k0s child control planes using Cluster API with validated version and isolation requirements.
 
 **Consider alternatives when**
 
-- Consider alternatives until primary-source, licence, and maintenance verification is complete for your risk profile.
+- Management cluster isolation or compatibility is not established; repository docs use CC-BY-SA-4.0 rather than the code's Apache-2.0.
 
 [Official site](https://k0smotron.io) · [Source repository](https://github.com/k0sproject/k0smotron)
 
@@ -752,9 +758,9 @@ Native Kubernetes API-based CLI for keeping port-forwards to pods and services o
 **Categories:** Kubernetes distributions and operations<br>
 **Roles:** Platform Engineer, Site Reliability Engineer, Kubernetes Engineer<br>
 **Model:** Oss<br>
-**Status:** Needs Review
+**Status:** Active
 
-Lightweight wrapper to run k3s (Rancher Lab's minimal Kubernetes distribution) in Docker.
+Docker-based local cluster wrapper running the lightweight k3s Kubernetes distribution.
 
 **Use when**
 
@@ -762,7 +768,7 @@ Lightweight wrapper to run k3s (Rancher Lab's minimal Kubernetes distribution) i
 
 **Consider alternatives when**
 
-- Consider alternatives until primary-source, licence, and maintenance verification is complete for your risk profile.
+- You require production high availability or cannot secure the local Docker socket and host resources.
 
 [Official site](https://k3d.io/stable) · [Source repository](https://github.com/k3d-io/k3d)
 
@@ -811,15 +817,15 @@ Command-line installer for bootstrapping and joining remote K3s nodes over SSH.
 **Model:** Oss<br>
 **Status:** Needs Review
 
-Kubernetes resource cleaner.
+Kubernetes controller that finds stale or unhealthy resources and can notify, transform or delete them.
 
 **Use when**
 
-- You have stale resources (completed jobs, orphaned configmaps) accumulating.
+- Apply an approved cleanup policy to Kubernetes resources with carefully scoped RBAC.
 
 **Consider alternatives when**
 
-- You already have TTL controllers or namespace-level lifecycle policies.
+- Delete or transform operations could damage protected resources; verify selections with dry-run first.
 
 [Official site](https://gianlucam76.github.io/k8s-cleaner/) · [Source repository](https://github.com/gianlucam76/k8s-cleaner)
 
@@ -840,7 +846,7 @@ Open-source visual editor that imports Kubernetes YAML into resource diagrams an
 
 - You need authoritative live-cluster topology, broad resource coverage, or production policy validation.
 
-[Official site](https://www.k8sdiagram.fun/) · [Documentation](https://github.com/abhayraghuwanshi/k8s-ingress-gen/blob/main/README.md) · [Source repository](https://github.com/abhayraghuwanshi/k8s-ingress-gen)
+[Official site](https://k8sdiagram.kazekit.com/) · [Documentation](https://github.com/abhayraghuwanshi/k8s-ingress-gen/blob/main/README.md) · [Source repository](https://github.com/abhayraghuwanshi/k8s-ingress-gen)
 
 ### k8s-d2
 
@@ -849,17 +855,19 @@ Open-source visual editor that imports Kubernetes YAML into resource diagrams an
 **Model:** Oss<br>
 **Status:** Needs Review
 
-Generate D2 diagrams from Kubernetes topology and resources.
+CLI that converts observed Kubernetes resource topology into D2 diagrams, with optional SVG rendering.
 
 **Use when**
 
-- Use after confirming that the documented capability matches a concrete operational requirement.
+- You need visual documentation of namespaces, workloads and services from a reachable Kubernetes cluster.
+- You can verify the cluster access scope and control whether optional remote diagram rendering is permitted.
 
 **Consider alternatives when**
 
-- Consider alternatives until primary-source, licence, and maintenance verification is complete for your risk profile.
+- You require historical topology evidence or a complete runtime security posture assessment.
+- Your topology contains sensitive resource metadata that must not be sent to an external SVG rendering endpoint.
 
-[Source repository](https://github.com/vieitesss/k8s-d2)
+[Documentation](https://github.com/vieitesss/k8s-d2/blob/6a31b5f6335c2a8f7d87d9700357294e8c94f703/README.md) · [Source repository](https://github.com/vieitesss/k8s-d2)
 
 ### k8s-mechanic
 
@@ -868,17 +876,19 @@ Generate D2 diagrams from Kubernetes topology and resources.
 **Model:** Oss<br>
 **Status:** Needs Review
 
-Kubernetes controller that proposes GitOps pull requests for observed cluster failures with human approval.
+In-cluster Kubernetes failure investigator that opens proposed GitOps remediation pull requests for human review.
 
 **Use when**
 
-- You are evaluating read-only, human-reviewed remediation proposals for a GitOps-managed cluster.
+- You are evaluating in-cluster incident investigations that propose GitOps changes without directly applying them.
+- You can isolate the agent, review its repository access and Kubernetes RBAC, and require human approval for each PR.
 
 **Consider alternatives when**
 
-- Avoid granting write access or relying on generated fixes without independent review and secret-redaction validation.
+- You expect AI-generated changes to be safe to merge without independent validation and policy checks.
+- Secret exposure, prompt injection, excessive repository credentials or controller permissions are not controlled.
 
-[Source repository](https://github.com/lenaxia/k8s-mechanic)
+[Documentation](https://github.com/lenaxia/k8s-mechanic/blob/a4cb60a8d911af568710ac43414410c40e5d7fe5/README.md) · [Source repository](https://github.com/lenaxia/k8s-mechanic)
 
 ### k8sql
 
@@ -887,17 +897,19 @@ Kubernetes controller that proposes GitOps pull requests for observed cluster fa
 **Model:** Oss<br>
 **Status:** Needs Review
 
-Query Kubernetes clusters with SQL and PRQL.
+SQL and PRQL query CLI for Kubernetes resources, including multi-cluster queries and custom resource discovery.
 
 **Use when**
 
-- Use after confirming that the documented capability matches a concrete operational requirement.
+- You want to filter and aggregate Kubernetes API objects using SQL or PRQL across allowed namespaces or contexts.
+- You can constrain kubeconfig permissions and separately secure any interactive or PostgreSQL-compatible query interface.
 
 **Consider alternatives when**
 
-- Consider alternatives until primary-source, licence, and maintenance verification is complete for your risk profile.
+- You need application data SQL storage or assume this query interface is a Kubernetes metrics time-series database.
+- Cross-cluster access, queried secrets or a network-facing query endpoint would exceed your read permissions.
 
-[Source repository](https://github.com/ndenev/k8sql)
+[Documentation](https://github.com/ndenev/k8sql/blob/9126a23daa29d35009a4f5e0363c1254c46854a1/README.md) · [Source repository](https://github.com/ndenev/k8sql)
 
 ### K8Studio
 
@@ -944,17 +956,19 @@ Terminal UI to manage Kubernetes clusters.
 **Model:** Oss<br>
 **Status:** Needs Review
 
-Keyboard-driven TUI for debugging Kubernetes workloads and resources.
+Keyboard-driven Kubernetes debugging TUI with logs, pod exec, port forwarding, scaling and restarts.
 
 **Use when**
 
-- Use after confirming that the documented capability matches a concrete operational requirement.
+- You need interactive workload diagnosis using logs, events and resource details from an authorized kubeconfig.
+- You can restrict or approve write-capable actions such as scaling, restart, exec and delete using Kubernetes RBAC.
 
 **Consider alternatives when**
 
-- Consider alternatives until primary-source, licence, and maintenance verification is complete for your risk profile.
+- You require a strictly read-only viewer because the tool exposes mutating or interactive operations.
+- A shared terminal session or kubeconfig could expose sensitive logs, container shells or privileged actions.
 
-[Source repository](https://github.com/doganarif/k9sight)
+[Documentation](https://github.com/doganarif/k9sight/blob/00ce0851fac74e071987c113d8e82c2dcefdc904/README.md) · [Source repository](https://github.com/doganarif/k9sight)
 
 ### Kairos
 
@@ -982,17 +996,19 @@ Immutable Linux meta-distribution for building edge appliances and Kubernetes-ba
 **Model:** Oss<br>
 **Status:** Needs Review
 
-Fast terminal dashboard for Kubernetes.
+Rust terminal dashboard for Kubernetes resources with inspection and authorized edit, delete and restart actions.
 
 **Use when**
 
-- You want a lightweight Rust-based TUI alternative to k9s.
+- You want a terminal dashboard to inspect workloads, logs and Kubernetes resource state.
+- You have appropriate RBAC for any interactive edit, delete, shell, restart or port-forward operation.
 
 **Consider alternatives when**
 
-- You need the richer plugin ecosystem of k9s.
+- You need an immutable read-only cluster display rather than a TUI with management commands.
+- You cannot safely provide the kubeconfig credentials or permissions required by the selected action.
 
-[Official site](https://kdash-rs.github.io) · [Source repository](https://github.com/kdash-rs/kdash)
+[Official site](https://kdash-rs.github.io) · [Documentation](https://github.com/kdash-rs/kdash/blob/c30367346640266485ad4abdc662adb9c754dce2/README.md) · [Source repository](https://github.com/kdash-rs/kdash)
 
 ### kftray
 
@@ -1020,17 +1036,17 @@ Desktop and terminal tools for managing Kubernetes port-forwarding sessions.
 **Model:** Oss<br>
 **Status:** Needs Review
 
-Visualize and inspect Kubernetes cluster event history.
+Agentless Kubernetes log visualizer for diagnosing historical incidents through resource timelines and topology.
 
 **Use when**
 
-- You need to reconstruct incident timelines from cluster events.
+- Reconstruct incident timelines using available Kubernetes log and audit records.
 
 **Consider alternatives when**
 
-- You already aggregate events into a SIEM or observability platform.
+- Necessary logs or audit events are unavailable, or their access conflicts with retention and privacy controls.
 
-[Source repository](https://github.com/GoogleCloudPlatform/khi?tab=readme-ov-file)
+[Source repository](https://github.com/GoogleCloudPlatform/khi)
 
 ### kimspect
 
@@ -1039,17 +1055,19 @@ Visualize and inspect Kubernetes cluster event history.
 **Model:** Oss<br>
 **Status:** Needs Review
 
-Inspect container images used by pods, nodes, namespaces, and registries from the CLI.
+Kubernetes CLI and kubectl plugin for listing container images deployed across Pods, namespaces and nodes.
 
 **Use when**
 
-- Use after confirming that the documented capability matches a concrete operational requirement.
+- You need an inventory of in-use container image names, registries, digests or nodes from the Kubernetes API.
+- You can grant the required pod and node read scope without exposing unrelated namespaces.
 
 **Consider alternatives when**
 
-- Consider alternatives until primary-source, licence, and maintenance verification is complete for your risk profile.
+- You need vulnerability scanning, image signature verification or SBOM generation rather than an image inventory.
+- You cannot safely enumerate cross-namespace image metadata or lack the required Kubernetes read permissions.
 
-[Source repository](https://github.com/koithos/kimspect)
+[Documentation](https://github.com/koithos/kimspect/blob/09df10ea59eeca64a8fe358e04f92c96e75d69be/README.md) · [Source repository](https://github.com/koithos/kimspect)
 
 ### kind
 
@@ -1292,9 +1310,9 @@ Static Kubernetes object analysis that recommends reliability and security impro
 **Categories:** Kubernetes distributions and operations<br>
 **Roles:** Platform Engineer, Site Reliability Engineer, Kubernetes Engineer<br>
 **Model:** Oss<br>
-**Status:** Needs Review
+**Status:** Active
 
-Tool for bootstrapping Kubernetes clusters.
+Upstream Kubernetes bootstrap and upgrade CLI for creating and managing control-plane and worker node configuration.
 
 **Use when**
 
@@ -1303,8 +1321,9 @@ Tool for bootstrapping Kubernetes clusters.
 **Consider alternatives when**
 
 - A managed service (EKS/GKE/AKS) or lightweight distro (k3s) would reduce operational burden.
+- You expect kubeadm alone to provision machines, networking, storage or a complete managed Kubernetes service.
 
-[Official site](https://kubernetes.io/docs/reference/setup-tools/kubeadm) · [Source repository](https://github.com/kubernetes/kubeadm)
+[Official site](https://kubernetes.io/docs/reference/setup-tools/kubeadm) · [Source repository](https://github.com/kubernetes/kubernetes/tree/master/cmd/kubeadm)
 
 ### Kubeapps
 
@@ -1431,17 +1450,17 @@ Kubernetes manifest validator that checks JSON schemas locally or in CI, with co
 **Model:** Oss<br>
 **Status:** Needs Review
 
-Kubernetes command-line tool.
+Kubernetes command-line client for inspecting and managing cluster resources, including declarative manifests.
 
 **Use when**
 
-- Interacting with any Kubernetes cluster—it's the essential baseline tool.
+- Inspect Kubernetes resources, troubleshoot workloads or apply declarative manifests with approved access.
 
 **Consider alternatives when**
 
-- You should be using declarative GitOps instead of imperative commands in production.
+- The kubectl client is outside supported version skew or unreviewed changes would bypass GitOps controls.
 
-[Official site](https://kubernetes.io/docs/reference/kubectl)
+[Official site](https://kubernetes.io/docs/reference/kubectl) · [Documentation](https://kubernetes.io/docs/reference/kubectl/)
 
 ### kubectl Quick Reference
 
@@ -1511,15 +1530,15 @@ Browse Kubernetes PVCs from the CLI.
 **Model:** Oss<br>
 **Status:** Needs Review
 
-Show disk usage for Kubernetes persistent volumes.
+kubectl plugin for reporting persistent-volume space usage when compatible node and storage metrics are available.
 
 **Use when**
 
-- You need a quick `df`-like view of PV utilization.
+- Inspect PV utilization with suitable node API access, RBAC and compatible storage metrics.
 
 **Consider alternatives when**
 
-- You already monitor PV usage via Prometheus/Grafana.
+- Your storage provisioner lacks supported metrics, or AKS/EKS compatibility has not been tested.
 
 [Source repository](https://github.com/yashbhutwala/kubectl-df-pv)
 
@@ -1549,17 +1568,17 @@ Interactive kubectl resource explorer.
 **Model:** Oss<br>
 **Status:** Needs Review
 
-Lock resources in Kubernetes clusters.
+Stream and display Kubernetes resource watch updates in a readable terminal view.
 
 **Use when**
 
-- You need to prevent accidental deletion of critical resources.
+- You need a readable live view of Kubernetes resource changes using the Kubernetes watch API.
 
 **Consider alternatives when**
 
-- RBAC policies and admission webhooks already guard your resources.
+- You need to prevent resource deletion or enforce access policies; this plugin only displays watch output.
 
-[Official site](https://software.opensuse.org/package/kubectl-klock) · [Source repository](https://github.com/applejag/kubectl-klock)
+[Official site](https://github.com/applejag/kubectl-klock) · [Source repository](https://github.com/applejag/kubectl-klock)
 
 ### kubectl-view-allocations
 
@@ -1644,9 +1663,9 @@ Minimal Docker API implementation that orchestrates containers on Kubernetes clu
 **Categories:** Kubernetes distributions and operations<br>
 **Roles:** Platform Engineer, Site Reliability Engineer, Kubernetes Engineer<br>
 **Model:** Oss<br>
-**Status:** Needs Review
+**Status:** Active
 
-Extend Kubernetes to edge computing.
+Kubernetes-native edge computing framework connecting cloud control planes with edge devices and nodes.
 
 **Use when**
 
@@ -1655,6 +1674,7 @@ Extend Kubernetes to edge computing.
 **Consider alternatives when**
 
 - Your edge devices are too resource-constrained or a simpler agent model (e.g., k3s) suffices.
+- You cannot manage cloud-edge identities, certificate lifecycle, connectivity loss and device trust boundaries.
 
 [Official site](https://kubeedge.io) · [Source repository](https://github.com/kubeedge/kubeedge)
 
@@ -1957,9 +1977,9 @@ Kubernetes network observability platform for packet capture, protocol analysis,
 **Categories:** Kubernetes distributions and operations<br>
 **Roles:** Platform Engineer, Site Reliability Engineer, Kubernetes Engineer<br>
 **Model:** Oss<br>
-**Status:** Needs Review
+**Status:** Active
 
-Native macOS application to run a local Kubernetes cluster.
+Lightweight single-node Kubernetes implementation for edge and server hosts, with container-mode use for development.
 
 **Use when**
 
@@ -1967,7 +1987,7 @@ Native macOS application to run a local Kubernetes cluster.
 
 **Consider alternatives when**
 
-- Consider alternatives until primary-source, licence, and maintenance verification is complete for your risk profile.
+- You need multi-node scheduling or high availability, or assume a native macOS IDE rather than a single-node Kubernetes runtime.
 
 [Official site](https://www.kubesolo.io) · [Source repository](https://github.com/portainer/kubesolo)
 
@@ -1994,10 +2014,10 @@ Interactive Kubernetes API specification reference.
 
 **Categories:** Kubernetes distributions and operations<br>
 **Roles:** Platform Engineer, Site Reliability Engineer, Kubernetes Engineer<br>
-**Model:** Oss<br>
+**Model:** Source Available<br>
 **Status:** Needs Review
 
-Kubernetes multi-tenant management platform.
+Kubernetes multi-tenant management platform; KubeSphere 4.x imposes additional commercial-use and distribution restrictions.
 
 **Use when**
 
@@ -2006,6 +2026,7 @@ Kubernetes multi-tenant management platform.
 **Consider alternatives when**
 
 - You prefer composing best-of-breed tools (ArgoCD + Grafana + etc.).
+- You require unmodified OSI Apache-2.0 licence permissions for KubeSphere v4.x or intend third-party commercial redistribution without authorization.
 
 [Official site](https://kubesphere.io) · [Source repository](https://github.com/kubesphere/kubesphere)
 
@@ -2073,17 +2094,19 @@ Apache-licensed real-time Kubernetes logging dashboard for terminal, local web, 
 **Model:** Oss<br>
 **Status:** Needs Review
 
-Terminal UI for Kubernetes clusters.
+Kubernetes terminal UI for exploring resource views, filtering workloads and querying container logs.
 
 **Use when**
 
-- You want a lightweight terminal-first UI for day-to-day cluster navigation and troubleshooting.
+- You want terminal-based navigation of Pods, Nodes, Services, Gateway API objects and logs.
+- You can constrain context and namespace visibility through your kubeconfig and Kubernetes RBAC.
 
 **Consider alternatives when**
 
-- You already standardize on k9s/KDash or prefer GUI tools like Lens/FreeLens.
+- You need historical observability storage or guaranteed security visibility beyond the resources exposed by the API.
+- You cannot grant the required log and resource access or must avoid exposure of sensitive workload output.
 
-[Source repository](https://github.com/sarub0b0/kubetui)
+[Documentation](https://github.com/sarub0b0/kubetui/blob/352b08add9d8046c173ca195dd8a94a6e5100c50/README.md) · [Source repository](https://github.com/sarub0b0/kubetui)
 
 ### KubeUI
 
@@ -2263,20 +2286,20 @@ Kubernetes SIGs toolkit that simulates large numbers of nodes and pods without r
 
 **Categories:** Kubernetes distributions and operations<br>
 **Roles:** Platform Engineer, Site Reliability Engineer, Kubernetes Engineer<br>
-**Model:** Unknown<br>
+**Model:** Commercial<br>
 **Status:** Needs Review
 
-Kubernetes IDE (the former open-source core has been retired; current product is proprietary).
+Commercial Mirantis Lens Desktop Kubernetes IDE; its formerly open-source core is retired.
 
 **Use when**
 
-- You want a polished GUI with enterprise support and extensions.
+- Use a vendor-supported Kubernetes desktop IDE with subscription-based offerings.
 
 **Consider alternatives when**
 
-- You prefer open-source alternatives (FreeLens/OpenLens) or terminal workflows.
+- You need a maintained open-source distribution; historical MIT code does not license the current proprietary Lens desktop product.
 
-[Official site](https://lenshq.io) · [Source repository](https://github.com/lensapp/lens)
+[Official site](https://lenshq.io) · [Documentation](https://docs.k8slens.dev/) · [Source repository](https://github.com/lensapp/lens)
 
 ### lfk
 
@@ -2340,9 +2363,9 @@ Kubernetes-native components for provisioning and managing bare-metal hosts, inc
 **Categories:** Kubernetes distributions and operations<br>
 **Roles:** Platform Engineer, Site Reliability Engineer, Kubernetes Engineer<br>
 **Model:** Oss<br>
-**Status:** Needs Review
+**Status:** Active
 
-Lightweight Kubernetes by Canonical.
+Canonical-packaged lightweight Kubernetes distribution with Snap tracks and optional add-ons.
 
 **Use when**
 
@@ -2351,6 +2374,7 @@ Lightweight Kubernetes by Canonical.
 **Consider alternatives when**
 
 - You need wider community tooling compatibility or prefer non-snap packaging.
+- You assume every Snap track or optional add-on offers identical version, architecture or production HA support.
 
 [Official site](https://microk8s.io) · [Source repository](https://github.com/canonical/microk8s)
 
@@ -2434,18 +2458,19 @@ Development platform for building and testing applications directly in Kubernete
 
 **Categories:** Kubernetes distributions and operations<br>
 **Roles:** Platform Engineer, Site Reliability Engineer, Kubernetes Engineer<br>
-**Model:** Oss<br>
-**Status:** Needs Review
+**Model:** Oss (recorded; not a licence attestation)<br>
+**Status:** Historical<br>
+**Review:** Required
 
-Open source distribution of Lens features.
+Historical third-party binary builds of the former open Lens IDE, with further updates no longer expected by the publisher and distributed-binary licensing still unverified.
 
 **Use when**
 
-- You want the Lens experience without proprietary licensing.
+- You need to examine or maintain a historical OpenLens binary installation with its original compatibility and licence limitations.
 
 **Consider alternatives when**
 
-- The project's maintenance cadence lags behind upstream Kubernetes versions.
+- You need a currently updated Kubernetes IDE or confirmed redistribution terms for historical binary artifacts.
 
 [Source repository](https://github.com/MuhammedKalkan/OpenLens)
 
@@ -2590,9 +2615,9 @@ Kubernetes inspection interface with resource topology, events, GitOps informati
 **Categories:** Kubernetes distributions and operations<br>
 **Roles:** Platform Engineer, Site Reliability Engineer, Kubernetes Engineer<br>
 **Model:** Oss<br>
-**Status:** Needs Review
+**Status:** Active
 
-Run and manage k3s clusters via Kubernetes (see docs).
+Kubernetes-in-Kubernetes control-plane tooling for shared or virtual k3s guest clusters.
 
 **Use when**
 
@@ -2601,6 +2626,8 @@ Run and manage k3s clusters via Kubernetes (see docs).
 **Consider alternatives when**
 
 - Vcluster or Kamaji already handles your virtual cluster needs.
+- You need a hard tenant security boundary without verifying privileged agent pods, host isolation and the shared-mode policy model.
+- You plan to treat chart 1.2.1 release candidates as a stable GA application version.
 
 [Official site](https://rancher.github.io/k3k-product-docs/k3k/latest/en/introduction.html) · [Source repository](https://github.com/rancher/k3k)
 
@@ -2744,15 +2771,15 @@ Scaleway managed Kubernetes control plane for clusters whose nodes can span clou
 **Model:** Oss<br>
 **Status:** Needs Review
 
-Native desktop app for exploring and managing Kubernetes clusters with an integrated terminal and manifest editor (MPL-2.0).
+Native Kubernetes desktop IDE with terminal, logs and resource editing; MPL-2.0 source and paid software with an unlimited free trial.
 
 **Use when**
 
-- Use after confirming that the documented capability matches a concrete operational requirement.
+- Explore Kubernetes workloads with a local desktop IDE under its distribution terms.
 
 **Consider alternatives when**
 
-- Consider alternatives until primary-source, licence, and maintenance verification is complete for your risk profile.
+- You require independently confirmed current upstream support, or assume the software is entirely free because its source is MPL-2.0.
 
 [Official site](https://getseabird.github.io) · [Source repository](https://github.com/getseabird/seabird)
 
@@ -2876,9 +2903,9 @@ Guide to optimizing swap for Kubernetes nodes.
 **Categories:** Kubernetes distributions and operations<br>
 **Roles:** Platform Engineer, Site Reliability Engineer, Kubernetes Engineer<br>
 **Model:** Oss<br>
-**Status:** Needs Review
+**Status:** Active
 
-Minimal, Terraform-based Kubernetes distribution for cloud and bare-metal platforms.
+Minimal Kubernetes distribution and Terraform provisioning toolkit for cloud and bare-metal clusters.
 
 **Use when**
 
@@ -2886,7 +2913,7 @@ Minimal, Terraform-based Kubernetes distribution for cloud and bare-metal platfo
 
 **Consider alternatives when**
 
-- Consider alternatives until primary-source, licence, and maintenance verification is complete for your risk profile.
+- You cannot safeguard Terraform state and provider credentials or verify cloud provider and Kubernetes version compatibility.
 
 [Official site](https://typhoon.psdn.io) · [Source repository](https://github.com/poseidon/typhoon)
 

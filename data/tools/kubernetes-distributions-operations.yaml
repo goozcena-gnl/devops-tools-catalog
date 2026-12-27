@@ -260,8 +260,7 @@
   needs_review: false
 - id: cluster-api-provider-aws
   name: Cluster API Provider AWS
-  summary: Kubernetes-native declarative infrastructure provider for creating and operating self-managed
-    and EKS clusters on AWS.
+  summary: "Kubernetes Cluster API infrastructure provider for AWS self-managed Kubernetes clusters and EKS integrations."
   official_url: https://cluster-api-aws.sigs.k8s.io
   repository_url: https://github.com/kubernetes-sigs/cluster-api-provider-aws
   categories:
@@ -276,17 +275,22 @@
   - deploy
   - operate
   use_when: []
-  avoid_when: []
+  avoid_when:
+  - "You cannot secure AWS IAM, network provisioning costs or align CAPI/CAPA compatibility versions."
   deployment_models: []
+  license_spdx: "Apache-2.0"
   license_model: oss
   maturity: unknown
-  status: needs-review
+  status: "active"
   alternatives: []
   tags: []
-  verified_on: '2026-08-03'
+  verified_on: "2026-10-26"
   sources:
   - legacy:devopstools_final.md#L454
-  needs_review: true
+  - "https://github.com/kubernetes-sigs/cluster-api-provider-aws/blob/v2.13.1/LICENSE"
+  - "https://github.com/kubernetes-sigs/cluster-api-provider-aws/releases/tag/v2.13.1"
+  - "https://cluster-api-aws.sigs.k8s.io/"
+  needs_review: false
 - id: crc
   name: CRC
   summary: Local virtual-machine environment for running OpenShift, MicroShift, or Podman for development and testing.
@@ -570,7 +574,7 @@
   needs_review: false
 - id: eks-node-viewer
   name: EKS Node Viewer
-  summary: Visualize EKS node usage and capacity.
+  summary: "Terminal view of EKS node allocatable capacity against scheduled pod resource requests, not measured usage."
   repository_url: https://github.com/awslabs/eks-node-viewer
   categories:
   - kubernetes-distributions-operations
@@ -584,10 +588,11 @@
   - deploy
   - operate
   use_when:
-  - You need quick CLI visibility into EKS node utilization and Karpenter/CA decisions.
+  - "Inspect EKS node packing using pod resource requests and allocatable capacity."
   avoid_when:
-  - You're not on EKS or already have Grafana dashboards for node metrics.
-  deployment_models: []
+  - "You need actual CPU/memory utilization; optional cloud pricing lookups need additional AWS IAM permissions."
+  deployment_models:
+  - "local"
   license_model: oss
   maturity: unknown
   status: needs-review
@@ -595,8 +600,11 @@
   tags: []
   verified_on: '2026-08-03'
   sources:
-  - legacy:4_Kubernetes-Containers/README.md#L26
-  - legacy:devopstools_final.md#L458
+  - "legacy:4_Kubernetes-Containers/README.md#L26"
+  - "legacy:devopstools_final.md#L458"
+  - "https://github.com/awslabs/eks-node-viewer"
+  - "https://github.com/awslabs/eks-node-viewer/blob/main/LICENSE"
+  license_spdx: Apache-2.0
   needs_review: true
 - id: exoscale-sks
   name: Exoscale SKS
@@ -654,9 +662,9 @@
   needs_review: false
 - id: forecastle
   name: Forecastle
-  summary: Kubernetes dashboard that discovers and displays application URLs from Ingress annotations
-    as a dynamic launchpad.
+  summary: "Kubernetes application launchpad that discovers configured application URLs across namespaces and custom resources."
   repository_url: https://github.com/stakater/Forecastle
+  documentation_url: https://github.com/stakater/Forecastle/blob/60137f4f3e190176f2434811385db240bfd23600/README.md
   categories:
   - kubernetes-distributions-operations
   subcategories:
@@ -668,9 +676,14 @@
   lifecycle_stages:
   - deploy
   - operate
-  use_when: []
-  avoid_when: []
-  deployment_models: []
+  use_when:
+  - "You need a centralized launchpad for applications exposed from selected Kubernetes or OpenShift namespaces."
+  - "You can configure namespace discovery and control which application URLs are disclosed to dashboard users."
+  avoid_when:
+  - "You need an authorization gateway or identity enforcement rather than an application link directory."
+  - "You cannot safely expose application metadata, external URLs or cluster discovery permissions to dashboard viewers."
+  deployment_models:
+  - "kubernetes"
   license_model: oss
   maturity: unknown
   status: needs-review
@@ -679,6 +692,8 @@
   verified_on: '2026-08-03'
   sources:
   - legacy:devopstools_final.md#L460
+  - "https://github.com/stakater/Forecastle/blob/60137f4f3e190176f2434811385db240bfd23600/README.md"
+  - "https://github.com/stakater/Forecastle/blob/60137f4f3e190176f2434811385db240bfd23600/LICENSE"
   needs_review: true
 - id: freelens
   name: FreeLens
@@ -841,8 +856,9 @@
   needs_review: false
 - id: hanoi-cli
   name: Hanoi CLI
-  summary: Interactive rebalance advisor for Kubernetes.
+  summary: "Read-only Kubernetes node-balance advisor that analyzes pod placement and suggests simulated redistribution plans."
   repository_url: https://github.com/k-krew/hanoi-cli
+  documentation_url: https://github.com/k-krew/hanoi-cli/blob/29c42b3675d3a3c2ee244eee6b9ead00b7d54a68/README.md
   categories:
   - kubernetes-distributions-operations
   subcategories:
@@ -854,9 +870,14 @@
   lifecycle_stages:
   - deploy
   - operate
-  use_when: []
-  avoid_when: []
-  deployment_models: []
+  use_when:
+  - "You want to investigate CPU or memory imbalance and review scheduler-constrained pod redistribution options."
+  - "You can inspect node and pod requests and evaluate proposed moves before independently choosing any action."
+  avoid_when:
+  - "You expect the CLI to rebalance pods automatically or guarantee live scheduler placement."
+  - "Your kubeconfig lacks suitable read permissions or the simulation is not validated against your workload constraints."
+  deployment_models:
+  - "local-cli"
   license_model: oss
   maturity: unknown
   status: needs-review
@@ -865,6 +886,8 @@
   verified_on: '2026-08-03'
   sources:
   - legacy:devopstools_final.md#L462
+  - "https://github.com/k-krew/hanoi-cli/blob/29c42b3675d3a3c2ee244eee6b9ead00b7d54a68/README.md"
+  - "https://github.com/k-krew/hanoi-cli/blob/29c42b3675d3a3c2ee244eee6b9ead00b7d54a68/LICENSE"
   needs_review: true
 - id: headlamp
   name: Headlamp
@@ -920,9 +943,12 @@
   lifecycle_stages:
   - deploy
   - operate
-  use_when: []
-  avoid_when: []
-  deployment_models: []
+  use_when:
+  - "Create candidate Gateway API resources from supported Kubernetes Ingress resources during a reviewed migration."
+  avoid_when:
+  - "Provider-specific annotations or unsupported fields cannot be independently reviewed for conversion gaps."
+  deployment_models:
+  - "local"
   license_model: oss
   maturity: unknown
   status: needs-review
@@ -930,7 +956,10 @@
   tags: []
   verified_on: '2026-08-03'
   sources:
-  - legacy:devopstools_final.md#L463
+  - "legacy:devopstools_final.md#L463"
+  - "https://github.com/kubernetes-sigs/ingress2gateway"
+  - "https://github.com/kubernetes-sigs/ingress2gateway/blob/main/LICENSE"
+  license_spdx: Apache-2.0
   needs_review: true
 - id: json2k8s
   name: json2k8s
@@ -1041,8 +1070,7 @@
   needs_review: false
 - id: k0smotron
   name: k0smotron
-  summary: Kubernetes operator and Cluster API provider for managing hosted k0s control planes and child
-    clusters inside Kubernetes.
+  summary: "Hosted k0s control-plane operator for managing child Kubernetes clusters through Cluster API."
   official_url: https://k0smotron.io
   repository_url: https://github.com/k0sproject/k0smotron
   categories:
@@ -1056,17 +1084,25 @@
   lifecycle_stages:
   - deploy
   - operate
-  use_when: []
-  avoid_when: []
-  deployment_models: []
+  use_when:
+  - "Provision hosted k0s child control planes using Cluster API with validated version and isolation requirements."
+  avoid_when:
+  - "Management cluster isolation or compatibility is not established; repository docs use CC-BY-SA-4.0 rather than the code's Apache-2.0."
+  deployment_models:
+  - "kubernetes"
   license_model: oss
   maturity: unknown
-  status: needs-review
+  status: "needs-review"
   alternatives: []
   tags: []
-  verified_on: '2026-08-03'
+  verified_on: "2026-10-26"
   sources:
-  - legacy:devopstools_final.md#L464
+  - "legacy:devopstools_final.md#L464"
+  - "https://github.com/k0sproject/k0smotron/blob/v2.3.0/LICENSE"
+  - "https://github.com/k0sproject/k0smotron/releases/tag/v2.3.0"
+  - "https://docs.k0smotron.io/"
+  - "https://github.com/k0sproject/k0smotron/blob/main/LICENSE"
+  license_spdx: Apache-2.0
   needs_review: true
 - id: k10ls
   name: k10ls
@@ -1098,7 +1134,7 @@
   needs_review: true
 - id: k3d
   name: k3d
-  summary: Lightweight wrapper to run k3s (Rancher Lab's minimal Kubernetes distribution) in Docker.
+  summary: "Docker-based local cluster wrapper running the lightweight k3s Kubernetes distribution."
   official_url: https://k3d.io/stable
   repository_url: https://github.com/k3d-io/k3d
   categories:
@@ -1113,17 +1149,22 @@
   - deploy
   - operate
   use_when: []
-  avoid_when: []
+  avoid_when:
+  - "You require production high availability or cannot secure the local Docker socket and host resources."
   deployment_models: []
+  license_spdx: "MIT"
   license_model: oss
   maturity: unknown
-  status: needs-review
+  status: "active"
   alternatives: []
   tags: []
-  verified_on: '2026-08-03'
+  verified_on: "2026-10-26"
   sources:
   - legacy:devopstools_final.md#L434
-  needs_review: true
+  - "https://github.com/k3d-io/k3d/blob/v5.9.0/LICENSE"
+  - "https://github.com/k3d-io/k3d/releases/tag/v5.9.0"
+  - "https://k3d.io/"
+  needs_review: false
 - id: k3s
   name: k3s
   summary: Lightweight Kubernetes by Rancher.
@@ -1176,7 +1217,7 @@
   needs_review: false
 - id: k8s-cleaner-sveltos
   name: K8s Cleaner (Sveltos)
-  summary: Kubernetes resource cleaner.
+  summary: "Kubernetes controller that finds stale or unhealthy resources and can notify, transform or delete them."
   official_url: https://gianlucam76.github.io/k8s-cleaner/
   repository_url: https://github.com/gianlucam76/k8s-cleaner
   categories:
@@ -1191,10 +1232,11 @@
   - deploy
   - operate
   use_when:
-  - You have stale resources (completed jobs, orphaned configmaps) accumulating.
+  - "Apply an approved cleanup policy to Kubernetes resources with carefully scoped RBAC."
   avoid_when:
-  - You already have TTL controllers or namespace-level lifecycle policies.
-  deployment_models: []
+  - "Delete or transform operations could damage protected resources; verify selections with dry-run first."
+  deployment_models:
+  - "kubernetes"
   license_model: oss
   maturity: unknown
   status: needs-review
@@ -1202,13 +1244,16 @@
   tags: []
   verified_on: '2026-08-03'
   sources:
-  - legacy:4_Kubernetes-Containers/README.md#L29
-  - legacy:devopstools_final.md#L466
+  - "legacy:4_Kubernetes-Containers/README.md#L29"
+  - "legacy:devopstools_final.md#L466"
+  - "https://github.com/gianlucam76/k8s-cleaner"
+  - "https://github.com/gianlucam76/k8s-cleaner/blob/main/LICENSE"
   needs_review: true
 - id: k8s-d2
   name: k8s-d2
-  summary: Generate D2 diagrams from Kubernetes topology and resources.
+  summary: "CLI that converts observed Kubernetes resource topology into D2 diagrams, with optional SVG rendering."
   repository_url: https://github.com/vieitesss/k8s-d2
+  documentation_url: https://github.com/vieitesss/k8s-d2/blob/6a31b5f6335c2a8f7d87d9700357294e8c94f703/README.md
   categories:
   - kubernetes-distributions-operations
   subcategories:
@@ -1220,9 +1265,14 @@
   lifecycle_stages:
   - deploy
   - operate
-  use_when: []
-  avoid_when: []
-  deployment_models: []
+  use_when:
+  - "You need visual documentation of namespaces, workloads and services from a reachable Kubernetes cluster."
+  - "You can verify the cluster access scope and control whether optional remote diagram rendering is permitted."
+  avoid_when:
+  - "You require historical topology evidence or a complete runtime security posture assessment."
+  - "Your topology contains sensitive resource metadata that must not be sent to an external SVG rendering endpoint."
+  deployment_models:
+  - "local-cli"
   license_model: oss
   maturity: unknown
   status: needs-review
@@ -1231,11 +1281,13 @@
   verified_on: '2026-08-03'
   sources:
   - legacy:devopstools_final.md#L469
+  - "https://github.com/vieitesss/k8s-d2/blob/6a31b5f6335c2a8f7d87d9700357294e8c94f703/README.md"
+  - "https://github.com/vieitesss/k8s-d2/blob/6a31b5f6335c2a8f7d87d9700357294e8c94f703/LICENSE"
   needs_review: true
 - id: k8s-diagram-builder
   name: K8s Diagram Builder
   summary: Open-source visual editor that imports Kubernetes YAML into resource diagrams and generates YAML from edited topologies.
-  official_url: https://www.k8sdiagram.fun/
+  official_url: https://k8sdiagram.kazekit.com/
   repository_url: https://github.com/abhayraghuwanshi/k8s-ingress-gen
   repository_archived: false
   documentation_url: https://github.com/abhayraghuwanshi/k8s-ingress-gen/blob/main/README.md
@@ -1272,9 +1324,9 @@
   needs_review: false
 - id: k8s-mechanic
   name: k8s-mechanic
-  summary: Kubernetes controller that proposes GitOps pull requests for observed cluster failures with
-    human approval.
+  summary: "In-cluster Kubernetes failure investigator that opens proposed GitOps remediation pull requests for human review."
   repository_url: https://github.com/lenaxia/k8s-mechanic
+  documentation_url: https://github.com/lenaxia/k8s-mechanic/blob/a4cb60a8d911af568710ac43414410c40e5d7fe5/README.md
   repository_archived: false
   categories:
   - kubernetes-distributions-operations
@@ -1286,10 +1338,11 @@
   - deploy
   - operate
   use_when:
-  - You are evaluating read-only, human-reviewed remediation proposals for a GitOps-managed cluster.
+  - "You are evaluating in-cluster incident investigations that propose GitOps changes without directly applying them."
+  - "You can isolate the agent, review its repository access and Kubernetes RBAC, and require human approval for each PR."
   avoid_when:
-  - Avoid granting write access or relying on generated fixes without independent review and secret-redaction
-    validation.
+  - "You expect AI-generated changes to be safe to merge without independent validation and policy checks."
+  - "Secret exposure, prompt injection, excessive repository credentials or controller permissions are not controlled."
   deployment_models:
   - kubernetes
   license_model: oss
@@ -1301,11 +1354,14 @@
   verified_on: '2026-08-21'
   sources:
   - https://github.com/lenaxia/k8s-mechanic
+  - "https://github.com/lenaxia/k8s-mechanic/blob/a4cb60a8d911af568710ac43414410c40e5d7fe5/README.md"
+  - "https://github.com/lenaxia/k8s-mechanic/blob/a4cb60a8d911af568710ac43414410c40e5d7fe5/LICENSE"
   needs_review: true
 - id: k8sql
   name: k8sql
-  summary: Query Kubernetes clusters with SQL and PRQL.
+  summary: "SQL and PRQL query CLI for Kubernetes resources, including multi-cluster queries and custom resource discovery."
   repository_url: https://github.com/ndenev/k8sql
+  documentation_url: https://github.com/ndenev/k8sql/blob/9126a23daa29d35009a4f5e0363c1254c46854a1/README.md
   categories:
   - kubernetes-distributions-operations
   subcategories:
@@ -1317,9 +1373,14 @@
   lifecycle_stages:
   - deploy
   - operate
-  use_when: []
-  avoid_when: []
-  deployment_models: []
+  use_when:
+  - "You want to filter and aggregate Kubernetes API objects using SQL or PRQL across allowed namespaces or contexts."
+  - "You can constrain kubeconfig permissions and separately secure any interactive or PostgreSQL-compatible query interface."
+  avoid_when:
+  - "You need application data SQL storage or assume this query interface is a Kubernetes metrics time-series database."
+  - "Cross-cluster access, queried secrets or a network-facing query endpoint would exceed your read permissions."
+  deployment_models:
+  - "local-cli"
   license_model: oss
   maturity: unknown
   status: needs-review
@@ -1328,6 +1389,8 @@
   verified_on: '2026-08-03'
   sources:
   - legacy:devopstools_final.md#L470
+  - "https://github.com/ndenev/k8sql/blob/9126a23daa29d35009a4f5e0363c1254c46854a1/README.md"
+  - "https://github.com/ndenev/k8sql/blob/9126a23daa29d35009a4f5e0363c1254c46854a1/LICENSE"
   needs_review: true
 - id: k8studio
   name: K8Studio
@@ -1402,8 +1465,9 @@
   needs_review: false
 - id: k9sight
   name: k9sight
-  summary: Keyboard-driven TUI for debugging Kubernetes workloads and resources.
+  summary: "Keyboard-driven Kubernetes debugging TUI with logs, pod exec, port forwarding, scaling and restarts."
   repository_url: https://github.com/doganarif/k9sight
+  documentation_url: https://github.com/doganarif/k9sight/blob/00ce0851fac74e071987c113d8e82c2dcefdc904/README.md
   categories:
   - kubernetes-distributions-operations
   subcategories:
@@ -1415,9 +1479,14 @@
   lifecycle_stages:
   - deploy
   - operate
-  use_when: []
-  avoid_when: []
-  deployment_models: []
+  use_when:
+  - "You need interactive workload diagnosis using logs, events and resource details from an authorized kubeconfig."
+  - "You can restrict or approve write-capable actions such as scaling, restart, exec and delete using Kubernetes RBAC."
+  avoid_when:
+  - "You require a strictly read-only viewer because the tool exposes mutating or interactive operations."
+  - "A shared terminal session or kubeconfig could expose sensitive logs, container shells or privileged actions."
+  deployment_models:
+  - "local-cli"
   license_model: oss
   maturity: unknown
   status: needs-review
@@ -1426,6 +1495,8 @@
   verified_on: '2026-08-03'
   sources:
   - legacy:devopstools_final.md#L472
+  - "https://github.com/doganarif/k9sight/blob/00ce0851fac74e071987c113d8e82c2dcefdc904/README.md"
+  - "https://github.com/doganarif/k9sight/blob/00ce0851fac74e071987c113d8e82c2dcefdc904/LICENSE"
   needs_review: true
 - id: kairos
   name: Kairos
@@ -1446,9 +1517,10 @@
   needs_review: false
 - id: kdash
   name: KDash
-  summary: Fast terminal dashboard for Kubernetes.
+  summary: "Rust terminal dashboard for Kubernetes resources with inspection and authorized edit, delete and restart actions."
   official_url: https://kdash-rs.github.io
   repository_url: https://github.com/kdash-rs/kdash
+  documentation_url: https://github.com/kdash-rs/kdash/blob/c30367346640266485ad4abdc662adb9c754dce2/README.md
   categories:
   - kubernetes-distributions-operations
   subcategories:
@@ -1461,10 +1533,13 @@
   - deploy
   - operate
   use_when:
-  - You want a lightweight Rust-based TUI alternative to k9s.
+  - "You want a terminal dashboard to inspect workloads, logs and Kubernetes resource state."
+  - "You have appropriate RBAC for any interactive edit, delete, shell, restart or port-forward operation."
   avoid_when:
-  - You need the richer plugin ecosystem of k9s.
-  deployment_models: []
+  - "You need an immutable read-only cluster display rather than a TUI with management commands."
+  - "You cannot safely provide the kubeconfig credentials or permissions required by the selected action."
+  deployment_models:
+  - "local-cli"
   license_model: oss
   maturity: unknown
   status: needs-review
@@ -1474,6 +1549,8 @@
   sources:
   - legacy:4_Kubernetes-Containers/README.md#L31
   - legacy:devopstools_final.md#L473
+  - "https://github.com/kdash-rs/kdash/blob/c30367346640266485ad4abdc662adb9c754dce2/README.md"
+  - "https://github.com/kdash-rs/kdash/blob/c30367346640266485ad4abdc662adb9c754dce2/LICENSE"
   needs_review: true
 - id: kftray
   name: kftray
@@ -1509,8 +1586,8 @@
   license_spdx: GPL-3.0-only
 - id: khi-kubernetes-history-inspector
   name: KHI (Kubernetes History Inspector)
-  summary: Visualize and inspect Kubernetes cluster event history.
-  repository_url: https://github.com/GoogleCloudPlatform/khi?tab=readme-ov-file
+  summary: "Agentless Kubernetes log visualizer for diagnosing historical incidents through resource timelines and topology."
+  repository_url: "https://github.com/GoogleCloudPlatform/khi"
   categories:
   - kubernetes-distributions-operations
   subcategories:
@@ -1523,10 +1600,12 @@
   - deploy
   - operate
   use_when:
-  - You need to reconstruct incident timelines from cluster events.
+  - "Reconstruct incident timelines using available Kubernetes log and audit records."
   avoid_when:
-  - You already aggregate events into a SIEM or observability platform.
-  deployment_models: []
+  - "Necessary logs or audit events are unavailable, or their access conflicts with retention and privacy controls."
+  deployment_models:
+  - "local"
+  - "container"
   license_model: oss
   maturity: unknown
   status: needs-review
@@ -1534,13 +1613,17 @@
   tags: []
   verified_on: '2026-08-03'
   sources:
-  - legacy:4_Kubernetes-Containers/README.md#L33
-  - legacy:devopstools_final.md#L474
+  - "legacy:4_Kubernetes-Containers/README.md#L33"
+  - "legacy:devopstools_final.md#L474"
+  - "https://github.com/GoogleCloudPlatform/khi"
+  - "https://github.com/GoogleCloudPlatform/khi/blob/main/LICENSE"
+  license_spdx: Apache-2.0
   needs_review: true
 - id: kimspect
   name: kimspect
-  summary: Inspect container images used by pods, nodes, namespaces, and registries from the CLI.
+  summary: "Kubernetes CLI and kubectl plugin for listing container images deployed across Pods, namespaces and nodes."
   repository_url: https://github.com/koithos/kimspect
+  documentation_url: https://github.com/koithos/kimspect/blob/09df10ea59eeca64a8fe358e04f92c96e75d69be/README.md
   categories:
   - kubernetes-distributions-operations
   subcategories:
@@ -1552,9 +1635,14 @@
   lifecycle_stages:
   - deploy
   - operate
-  use_when: []
-  avoid_when: []
-  deployment_models: []
+  use_when:
+  - "You need an inventory of in-use container image names, registries, digests or nodes from the Kubernetes API."
+  - "You can grant the required pod and node read scope without exposing unrelated namespaces."
+  avoid_when:
+  - "You need vulnerability scanning, image signature verification or SBOM generation rather than an image inventory."
+  - "You cannot safely enumerate cross-namespace image metadata or lack the required Kubernetes read permissions."
+  deployment_models:
+  - "local-cli"
   license_model: oss
   maturity: unknown
   status: needs-review
@@ -1563,6 +1651,8 @@
   verified_on: '2026-08-03'
   sources:
   - legacy:devopstools_final.md#L475
+  - "https://github.com/koithos/kimspect/blob/09df10ea59eeca64a8fe358e04f92c96e75d69be/README.md"
+  - "https://github.com/koithos/kimspect/blob/09df10ea59eeca64a8fe358e04f92c96e75d69be/LICENSE"
   needs_review: true
 - id: kind
   name: kind
@@ -2038,9 +2128,9 @@
   needs_review: false
 - id: kubeadm
   name: kubeadm
-  summary: Tool for bootstrapping Kubernetes clusters.
+  summary: "Upstream Kubernetes bootstrap and upgrade CLI for creating and managing control-plane and worker node configuration."
   official_url: https://kubernetes.io/docs/reference/setup-tools/kubeadm
-  repository_url: https://github.com/kubernetes/kubeadm
+  repository_url: "https://github.com/kubernetes/kubernetes/tree/master/cmd/kubeadm"
   categories:
   - kubernetes-distributions-operations
   subcategories:
@@ -2056,17 +2146,23 @@
   - You want full control over cluster configuration on bare metal or VMs.
   avoid_when:
   - A managed service (EKS/GKE/AKS) or lightweight distro (k3s) would reduce operational burden.
+  - "You expect kubeadm alone to provision machines, networking, storage or a complete managed Kubernetes service."
   deployment_models: []
+  license_spdx: "Apache-2.0"
   license_model: oss
   maturity: unknown
-  status: needs-review
+  status: "active"
   alternatives: []
   tags: []
-  verified_on: '2026-08-03'
+  verified_on: "2026-10-26"
   sources:
   - legacy:4_Kubernetes-Containers/README.md#L7
   - legacy:devopstools_final.md#L436
-  needs_review: true
+  - "https://github.com/kubernetes/kubeadm/blob/main/README.md"
+  - "https://github.com/kubernetes/kubernetes/blob/v1.35.0/cmd/kubeadm/kubeadm.go"
+  - "https://github.com/kubernetes/kubernetes/blob/v1.35.0/LICENSE"
+  - "https://kubernetes.io/docs/reference/setup-tools/kubeadm/"
+  needs_review: false
 - id: kubebuilder-book
   name: kubebuilder Book
   summary: Guide for building Kubernetes APIs using `kubebuilder`.
@@ -2237,7 +2333,7 @@
   needs_review: false
 - id: kubectl
   name: kubectl
-  summary: Kubernetes command-line tool.
+  summary: "Kubernetes command-line client for inspecting and managing cluster resources, including declarative manifests."
   official_url: https://kubernetes.io/docs/reference/kubectl
   categories:
   - kubernetes-distributions-operations
@@ -2251,10 +2347,11 @@
   - deploy
   - operate
   use_when:
-  - Interacting with any Kubernetes cluster—it's the essential baseline tool.
+  - "Inspect Kubernetes resources, troubleshoot workloads or apply declarative manifests with approved access."
   avoid_when:
-  - You should be using declarative GitOps instead of imperative commands in production.
-  deployment_models: []
+  - "The kubectl client is outside supported version skew or unreviewed changes would bypass GitOps controls."
+  deployment_models:
+  - "local"
   license_model: oss
   maturity: unknown
   status: needs-review
@@ -2262,8 +2359,13 @@
   tags: []
   verified_on: '2026-08-03'
   sources:
-  - legacy:4_Kubernetes-Containers/README.md#L42
-  - legacy:devopstools_final.md#L492
+  - "legacy:4_Kubernetes-Containers/README.md#L42"
+  - "legacy:devopstools_final.md#L492"
+  - "https://kubernetes.io/docs/reference/kubectl/"
+  - "https://kubernetes.io/releases/version-skew-policy/"
+  - "https://github.com/kubernetes/kubernetes/blob/master/LICENSE"
+  documentation_url: "https://kubernetes.io/docs/reference/kubectl/"
+  license_spdx: Apache-2.0
   needs_review: true
 - id: kubectl-ai
   name: kubectl-ai
@@ -2363,7 +2465,7 @@
   needs_review: true
 - id: kubectl-df-pv
   name: kubectl-df-pv
-  summary: Show disk usage for Kubernetes persistent volumes.
+  summary: "kubectl plugin for reporting persistent-volume space usage when compatible node and storage metrics are available."
   repository_url: https://github.com/yashbhutwala/kubectl-df-pv
   categories:
   - kubernetes-distributions-operations
@@ -2377,10 +2479,11 @@
   - deploy
   - operate
   use_when:
-  - You need a quick `df`-like view of PV utilization.
+  - "Inspect PV utilization with suitable node API access, RBAC and compatible storage metrics."
   avoid_when:
-  - You already monitor PV usage via Prometheus/Grafana.
-  deployment_models: []
+  - "Your storage provisioner lacks supported metrics, or AKS/EKS compatibility has not been tested."
+  deployment_models:
+  - "local"
   license_model: oss
   maturity: unknown
   status: needs-review
@@ -2388,8 +2491,11 @@
   tags: []
   verified_on: '2026-08-03'
   sources:
-  - legacy:4_Kubernetes-Containers/README.md#L45
-  - legacy:devopstools_final.md#L495
+  - "legacy:4_Kubernetes-Containers/README.md#L45"
+  - "legacy:devopstools_final.md#L495"
+  - "https://github.com/yashbhutwala/kubectl-df-pv"
+  - "https://github.com/yashbhutwala/kubectl-df-pv/blob/master/LICENSE"
+  license_spdx: Apache-2.0
   needs_review: true
 - id: kubectl-explore
   name: kubectl-explore
@@ -2423,8 +2529,8 @@
   needs_review: true
 - id: kubectl-klock
   name: kubectl-klock
-  summary: Lock resources in Kubernetes clusters.
-  official_url: https://software.opensuse.org/package/kubectl-klock
+  summary: Stream and display Kubernetes resource watch updates in a readable terminal view.
+  official_url: https://github.com/applejag/kubectl-klock
   repository_url: https://github.com/applejag/kubectl-klock
   categories:
   - kubernetes-distributions-operations
@@ -2438,9 +2544,9 @@
   - deploy
   - operate
   use_when:
-  - You need to prevent accidental deletion of critical resources.
+  - You need a readable live view of Kubernetes resource changes using the Kubernetes watch API.
   avoid_when:
-  - RBAC policies and admission webhooks already guard your resources.
+  - You need to prevent resource deletion or enforce access policies; this plugin only displays watch output.
   deployment_models: []
   license_model: oss
   maturity: unknown
@@ -2451,6 +2557,7 @@
   sources:
   - legacy:4_Kubernetes-Containers/README.md#L47
   - legacy:devopstools_final.md#L497
+  - https://github.com/applejag/kubectl-klock/blob/main/README.md
   needs_review: true
 - id: kubectl-quick-reference
   name: kubectl Quick Reference
@@ -2621,7 +2728,7 @@
   needs_review: true
 - id: kubeedge
   name: KubeEdge
-  summary: Extend Kubernetes to edge computing.
+  summary: "Kubernetes-native edge computing framework connecting cloud control planes with edge devices and nodes."
   official_url: https://kubeedge.io
   repository_url: https://github.com/kubeedge/kubeedge
   categories:
@@ -2639,17 +2746,22 @@
   - You need Kubernetes workload orchestration on edge/IoT nodes with intermittent connectivity.
   avoid_when:
   - Your edge devices are too resource-constrained or a simpler agent model (e.g., k3s) suffices.
+  - "You cannot manage cloud-edge identities, certificate lifecycle, connectivity loss and device trust boundaries."
   deployment_models: []
+  license_spdx: "Apache-2.0"
   license_model: oss
   maturity: unknown
-  status: needs-review
+  status: "active"
   alternatives: []
   tags: []
-  verified_on: '2026-08-03'
+  verified_on: "2026-10-26"
   sources:
   - legacy:4_Kubernetes-Containers/README.md#L10
   - legacy:devopstools_final.md#L439
-  needs_review: true
+  - "https://github.com/kubeedge/kubeedge/blob/v1.23.1/LICENSE"
+  - "https://github.com/kubeedge/kubeedge/releases/tag/v1.23.1"
+  - "https://kubeedge.io/"
+  needs_review: false
 - id: kubeflame
   name: KubeFlame
   summary: Kubernetes flame graph profiling tool.
@@ -3132,7 +3244,7 @@
   needs_review: false
 - id: kubesolo
   name: KubeSolo
-  summary: Native macOS application to run a local Kubernetes cluster.
+  summary: "Lightweight single-node Kubernetes implementation for edge and server hosts, with container-mode use for development."
   official_url: https://www.kubesolo.io
   repository_url: https://github.com/portainer/kubesolo
   categories:
@@ -3147,17 +3259,22 @@
   - deploy
   - operate
   use_when: []
-  avoid_when: []
+  avoid_when:
+  - "You need multi-node scheduling or high availability, or assume a native macOS IDE rather than a single-node Kubernetes runtime."
   deployment_models: []
+  license_spdx: "MIT"
   license_model: oss
   maturity: unknown
-  status: needs-review
+  status: "active"
   alternatives: []
   tags: []
-  verified_on: '2026-08-03'
+  verified_on: "2026-10-26"
   sources:
   - legacy:devopstools_final.md#L442
-  needs_review: true
+  - "https://github.com/portainer/kubesolo/blob/v1.2.2/LICENSE"
+  - "https://github.com/portainer/kubesolo/blob/v1.2.2/README.md"
+  - "https://github.com/portainer/kubesolo/releases/tag/v1.2.2"
+  needs_review: false
 - id: kubespec
   name: KubeSpec
   summary: Interactive Kubernetes API specification reference.
@@ -3190,7 +3307,7 @@
   needs_review: true
 - id: kubesphere
   name: KubeSphere
-  summary: Kubernetes multi-tenant management platform.
+  summary: "Kubernetes multi-tenant management platform; KubeSphere 4.x imposes additional commercial-use and distribution restrictions."
   official_url: https://kubesphere.io
   repository_url: https://github.com/kubesphere/kubesphere
   categories:
@@ -3208,16 +3325,20 @@
   - You need an all-in-one platform with DevOps pipelines, multi-tenancy, and observability built in.
   avoid_when:
   - You prefer composing best-of-breed tools (ArgoCD + Grafana + etc.).
+  - "You require unmodified OSI Apache-2.0 licence permissions for KubeSphere v4.x or intend third-party commercial redistribution without authorization."
   deployment_models: []
-  license_model: oss
+  license_model: "source-available"
   maturity: unknown
-  status: needs-review
+  status: "needs-review"
   alternatives: []
   tags: []
-  verified_on: '2026-08-03'
+  verified_on: "2026-10-26"
   sources:
   - legacy:4_Kubernetes-Containers/README.md#L57
   - legacy:devopstools_final.md#L511
+  - "https://github.com/kubesphere/kubesphere/blob/v4.1.3/LICENSE"
+  - "https://github.com/kubesphere/kubesphere/releases/tag/v4.1.3"
+  - "https://kubesphere.io/"
   needs_review: true
 - id: kubespray
   name: Kubespray
@@ -3309,8 +3430,9 @@
   needs_review: false
 - id: kubetui
   name: KubeTUI
-  summary: Terminal UI for Kubernetes clusters.
+  summary: "Kubernetes terminal UI for exploring resource views, filtering workloads and querying container logs."
   repository_url: https://github.com/sarub0b0/kubetui
+  documentation_url: https://github.com/sarub0b0/kubetui/blob/352b08add9d8046c173ca195dd8a94a6e5100c50/README.md
   categories:
   - kubernetes-distributions-operations
   subcategories:
@@ -3323,10 +3445,13 @@
   - deploy
   - operate
   use_when:
-  - You want a lightweight terminal-first UI for day-to-day cluster navigation and troubleshooting.
+  - "You want terminal-based navigation of Pods, Nodes, Services, Gateway API objects and logs."
+  - "You can constrain context and namespace visibility through your kubeconfig and Kubernetes RBAC."
   avoid_when:
-  - You already standardize on k9s/KDash or prefer GUI tools like Lens/FreeLens.
-  deployment_models: []
+  - "You need historical observability storage or guaranteed security visibility beyond the resources exposed by the API."
+  - "You cannot grant the required log and resource access or must avoid exposure of sensitive workload output."
+  deployment_models:
+  - "local-cli"
   license_model: oss
   maturity: unknown
   status: needs-review
@@ -3336,6 +3461,8 @@
   sources:
   - legacy:4_Kubernetes-Containers/README.md#L32
   - legacy:devopstools_final.md#L505
+  - "https://github.com/sarub0b0/kubetui/blob/352b08add9d8046c173ca195dd8a94a6e5100c50/README.md"
+  - "https://github.com/sarub0b0/kubetui/blob/352b08add9d8046c173ca195dd8a94a6e5100c50/LICENSE"
   needs_review: true
 - id: kubeui
   name: KubeUI
@@ -3634,7 +3761,7 @@
   needs_review: false
 - id: lens
   name: Lens
-  summary: Kubernetes IDE (the former open-source core has been retired; current product is proprietary).
+  summary: "Commercial Mirantis Lens Desktop Kubernetes IDE; its formerly open-source core is retired."
   official_url: https://lenshq.io
   repository_url: https://github.com/lensapp/lens
   categories:
@@ -3649,19 +3776,25 @@
   - deploy
   - operate
   use_when:
-  - You want a polished GUI with enterprise support and extensions.
+  - "Use a vendor-supported Kubernetes desktop IDE with subscription-based offerings."
   avoid_when:
-  - You prefer open-source alternatives (FreeLens/OpenLens) or terminal workflows.
-  deployment_models: []
-  license_model: unknown
+  - "You need a maintained open-source distribution; historical MIT code does not license the current proprietary Lens desktop product."
+  deployment_models:
+  - "local"
+  license_model: commercial
   maturity: unknown
   status: needs-review
   alternatives: []
   tags: []
   verified_on: '2026-08-03'
   sources:
-  - legacy:4_Kubernetes-Containers/README.md#L62
-  - legacy:devopstools_final.md#L517
+  - "legacy:4_Kubernetes-Containers/README.md#L62"
+  - "legacy:devopstools_final.md#L517"
+  - "https://github.com/lensapp/lens"
+  - "https://docs.k8slens.dev/"
+  - "https://lenshq.io/"
+  documentation_url: "https://docs.k8slens.dev/"
+  commercial_offering: true
   needs_review: true
 - id: lfk
   name: lfk
@@ -3693,7 +3826,7 @@
   needs_review: true
 - id: microk8s
   name: MicroK8s
-  summary: Lightweight Kubernetes by Canonical.
+  summary: "Canonical-packaged lightweight Kubernetes distribution with Snap tracks and optional add-ons."
   official_url: https://microk8s.io
   repository_url: https://github.com/canonical/microk8s
   categories:
@@ -3711,17 +3844,22 @@
   - You want a snap-installed, single-node or HA Kubernetes with built-in add-ons.
   avoid_when:
   - You need wider community tooling compatibility or prefer non-snap packaging.
+  - "You assume every Snap track or optional add-on offers identical version, architecture or production HA support."
   deployment_models: []
+  license_spdx: "Apache-2.0"
   license_model: oss
   maturity: unknown
-  status: needs-review
+  status: "active"
   alternatives: []
   tags: []
-  verified_on: '2026-08-03'
+  verified_on: "2026-10-26"
   sources:
   - legacy:4_Kubernetes-Containers/README.md#L163
   - legacy:devopstools_final.md#L665
-  needs_review: true
+  - "https://github.com/canonical/microk8s/blob/v1.36/LICENSE"
+  - "https://github.com/canonical/microk8s/releases/tag/v1.36"
+  - "https://microk8s.io/"
+  needs_review: false
 - id: minikube
   name: Minikube
   summary: Local Kubernetes development environment.
@@ -3841,7 +3979,7 @@
   needs_review: false
 - id: openlens
   name: OpenLens
-  summary: Open source distribution of Lens features.
+  summary: Historical third-party binary builds of the former open Lens IDE, with further updates no longer expected by the publisher and distributed-binary licensing still unverified.
   repository_url: https://github.com/MuhammedKalkan/OpenLens
   categories:
   - kubernetes-distributions-operations
@@ -3855,19 +3993,20 @@
   - deploy
   - operate
   use_when:
-  - You want the Lens experience without proprietary licensing.
+  - You need to examine or maintain a historical OpenLens binary installation with its original compatibility and licence limitations.
   avoid_when:
-  - The project's maintenance cadence lags behind upstream Kubernetes versions.
+  - You need a currently updated Kubernetes IDE or confirmed redistribution terms for historical binary artifacts.
   deployment_models: []
   license_model: oss
   maturity: unknown
-  status: needs-review
+  status: historical
   alternatives: []
   tags: []
   verified_on: '2026-08-03'
   sources:
   - legacy:4_Kubernetes-Containers/README.md#L63
   - legacy:devopstools_final.md#L518
+  - https://github.com/MuhammedKalkan/OpenLens/blob/a7d44fba75e1a35087fe592ed77d51d6d260797b/README.md
   needs_review: true
 - id: openstack-magnum
   name: OpenStack Magnum
@@ -4158,7 +4297,7 @@
   repository_archived: false
 - id: rancher-k3k
   name: Rancher k3k
-  summary: Run and manage k3s clusters via Kubernetes (see docs).
+  summary: "Kubernetes-in-Kubernetes control-plane tooling for shared or virtual k3s guest clusters."
   official_url: https://rancher.github.io/k3k-product-docs/k3k/latest/en/introduction.html
   repository_url: https://github.com/rancher/k3k
   categories:
@@ -4176,17 +4315,23 @@
   - You want to spin up lightweight virtual k3s clusters inside a host Kubernetes cluster.
   avoid_when:
   - Vcluster or Kamaji already handles your virtual cluster needs.
+  - "You need a hard tenant security boundary without verifying privileged agent pods, host isolation and the shared-mode policy model."
+  - "You plan to treat chart 1.2.1 release candidates as a stable GA application version."
   deployment_models: []
+  license_spdx: "Apache-2.0"
   license_model: oss
   maturity: unknown
-  status: needs-review
+  status: "active"
   alternatives: []
   tags: []
-  verified_on: '2026-08-03'
+  verified_on: "2026-10-26"
   sources:
   - legacy:4_Kubernetes-Containers/README.md#L167
   - legacy:devopstools_final.md#L669
-  needs_review: true
+  - "https://github.com/rancher/k3k/blob/v1.2.0/LICENSE"
+  - "https://github.com/rancher/k3k/blob/v1.2.0/README.md"
+  - "https://github.com/rancher/k3k/releases/tag/v1.2.0"
+  needs_review: false
 - id: red-hat-openshift
   name: Red Hat OpenShift
   summary: Commercial Red Hat application-platform family with self-managed editions and managed cloud services; OKD is a separate upstream community distribution.
@@ -4374,8 +4519,7 @@
   needs_review: false
 - id: seabird
   name: Seabird
-  summary: Native desktop app for exploring and managing Kubernetes clusters with an integrated terminal
-    and manifest editor (MPL-2.0).
+  summary: "Native Kubernetes desktop IDE with terminal, logs and resource editing; MPL-2.0 source and paid software with an unlimited free trial."
   official_url: https://getseabird.github.io
   repository_url: https://github.com/getseabird/seabird
   categories:
@@ -4389,9 +4533,12 @@
   lifecycle_stages:
   - deploy
   - operate
-  use_when: []
-  avoid_when: []
-  deployment_models: []
+  use_when:
+  - "Explore Kubernetes workloads with a local desktop IDE under its distribution terms."
+  avoid_when:
+  - "You require independently confirmed current upstream support, or assume the software is entirely free because its source is MPL-2.0."
+  deployment_models:
+  - "local"
   license_model: oss
   maturity: unknown
   status: needs-review
@@ -4399,7 +4546,11 @@
   tags: []
   verified_on: '2026-08-03'
   sources:
-  - legacy:devopstools_final.md#L522
+  - "legacy:devopstools_final.md#L522"
+  - "https://github.com/getseabird/seabird"
+  - "https://github.com/getseabird/seabird/blob/main/LICENSE"
+  license_spdx: MPL-2.0
+  commercial_offering: true
   needs_review: true
 - id: security-contexts
   name: Security Contexts
@@ -4566,7 +4717,7 @@
   needs_review: true
 - id: typhoon
   name: Typhoon
-  summary: Minimal, Terraform-based Kubernetes distribution for cloud and bare-metal platforms.
+  summary: "Minimal Kubernetes distribution and Terraform provisioning toolkit for cloud and bare-metal clusters."
   official_url: https://typhoon.psdn.io
   repository_url: https://github.com/poseidon/typhoon
   categories:
@@ -4581,17 +4732,22 @@
   - deploy
   - operate
   use_when: []
-  avoid_when: []
+  avoid_when:
+  - "You cannot safeguard Terraform state and provider credentials or verify cloud provider and Kubernetes version compatibility."
   deployment_models: []
+  license_spdx: "MIT"
   license_model: oss
   maturity: unknown
-  status: needs-review
+  status: "active"
   alternatives: []
   tags: []
-  verified_on: '2026-08-03'
+  verified_on: "2026-10-26"
   sources:
   - legacy:devopstools_final.md#L672
-  needs_review: true
+  - "https://github.com/poseidon/typhoon/blob/v1.36.1/LICENSE"
+  - "https://github.com/poseidon/typhoon/releases/tag/v1.36.1"
+  - "https://typhoon.psdn.io/"
+  needs_review: false
 - id: vcluster
   name: vCluster
   summary: Open-source Kubernetes tenant-cluster software with separate control planes and resource syncing;

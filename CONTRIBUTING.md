@@ -17,6 +17,15 @@ directly; change the generator or canonical data and regenerate them instead.
 | `README.md`, `docs/categories/`, `docs/roles/`, `docs/lifecycle/` | Generated navigation | **No** |
 | `docs/decision-guides/`, `docs/maintenance/`, `docs/releases/` | Maintained engineering guidance and evidence records | Yes |
 
+## Editing documentation for accessibility
+
+Use descriptive headings in order and name link destinations in context. Give
+informative images a text alternative and describe the sequence or decision
+shown by a diagram in the surrounding text. Write status and severity in words.
+For a generator change, review the resulting pages and report which reading
+paths or assistive technologies you tested. See the
+[catalog accessibility statement](ACCESSIBILITY.md) for known limitations.
+
 ## Before proposing a tool
 
 Confirm that the tool has a concrete operational use case for at least one catalogue role. A proposal must include:

@@ -32,17 +32,17 @@
 | [Azure Bicep](https://learn.microsoft.com/en-us/azure/azure-resource-manager/bicep/overview) | Infrastructure as Code | oss | active |
 | [Azure Linux](https://learn.microsoft.com/en-us/azure/azure-linux/azure-linux-overview) | Virtualization, bare metal and homelab | documentation | needs-review |
 | [Azure Verified Modules (AVM)](https://azure.github.io/Azure-Verified-Modules) | Infrastructure as Code | oss | active |
-| [AzureNamingTool](https://github.com/Azure/AzureNamingTool) | Infrastructure as Code | oss | needs-review |
+| [AzureNamingTool](https://github.com/Azure/AzureNamingTool) | Infrastructure as Code | oss | active |
 | [Bash](https://www.gnu.org/software/bash) | Foundations, Linux and scripting | oss | needs-review |
 | [Bat](https://github.com/sharkdp/bat) | Foundations, Linux and scripting | oss | needs-review |
 | [bbolt](https://pkg.go.dev/go.etcd.io/bbolt) | Databases, caching and data infrastructure | oss | needs-review |
 | [blocky](https://0xerr0r.github.io/blocky/latest/) | Virtualization, bare metal and homelab, Application and cloud security | oss | active |
 | [bmon](https://jafaral.github.io/bmon/) | Foundations, Linux and scripting | oss | active |
-| [BorgBackup](https://www.borgbackup.org) | Backup, disaster recovery and resilience | oss | needs-review |
+| [BorgBackup](https://www.borgbackup.org) | Backup, disaster recovery and resilience | oss | active |
 | [Bottlerocket](https://bottlerocket.dev) | Virtualization, bare metal and homelab | oss | active |
 | [btop](https://github.com/aristocratos/btop) | Foundations, Linux and scripting | oss | active |
 | [CDKTF](https://developer.hashicorp.com/terraform/cdktf) | Deprecated and historical tools, Infrastructure as Code | oss | archived |
-| [CFEngine](https://cfengine.com) | Configuration management | open-core | needs-review |
+| [CFEngine](https://cfengine.com) | Configuration management | open-core | active |
 | [Chef Infra](https://www.chef.io/products/chef-infra) | Configuration management | commercial | active |
 | [ClamAV](https://www.clamav.net/) | Application and cloud security | oss | active |
 | [ClickHouse](https://clickhouse.com) | Monitoring, metrics, logs and tracing, Databases, caching and data infrastructure | open-core | active |
@@ -108,7 +108,7 @@
 | [Katello](https://theforeman.org/plugins/katello/) | Configuration management | oss | active |
 | [kcli](https://kcli.readthedocs.io/en/latest) | Virtualization, bare metal and homelab | oss | needs-review |
 | [KICS](https://kics.io) | Infrastructure as Code | oss | active |
-| [Kolla-Ansible](https://docs.openstack.org/kolla-ansible/latest) | Configuration management | oss | needs-review |
+| [Kolla-Ansible](https://docs.openstack.org/kolla-ansible/latest) | Configuration management | oss | active |
 | [Komodo](https://komo.do/) | Virtualization, bare metal and homelab | oss | active |
 | [kube-dump](https://kube-dump.woozymasta.ru) | Backup, disaster recovery and resilience | oss | needs-review |
 | [KubeKey](https://github.com/kubesphere/kubekey) | Kubernetes distributions and operations | oss | active |
@@ -131,7 +131,7 @@
 | [Metal3](https://metal3.io/) | Virtualization, bare metal and homelab, Kubernetes distributions and operations | oss | active |
 | [MiniBlue](https://miniblue.io) | Virtualization, bare metal and homelab | oss | needs-review |
 | [MinIO Community Server](https://github.com/minio/minio) | Deprecated and historical tools, Databases, caching and data infrastructure | oss | archived |
-| [Mitogen for Ansible](https://mitogen.networkgenomics.com/ansible_detailed.html) | Configuration management | oss | needs-review |
+| [Mitogen for Ansible](https://mitogen.networkgenomics.com/ansible_detailed.html) | Configuration management | oss | active |
 | [MobaXterm](https://mobaxterm.mobatek.net/) | Foundations, Linux and scripting | commercial | active |
 | [MongoDB](https://www.mongodb.com/) | Databases, caching and data infrastructure | source-available | active |
 | [MySQL](https://www.mysql.com) | Databases, caching and data infrastructure | open-core | active |
@@ -165,11 +165,11 @@
 | [Portainer](https://www.portainer.io) | Virtualization, bare metal and homelab | open-core | needs-review |
 | [PostgreSQL](https://www.postgresql.org) | Databases, caching and data infrastructure | oss | active |
 | [PowerShell](https://learn.microsoft.com/en-us/powershell/) | Foundations, Linux and scripting | oss | active |
-| [Proxmox Datacenter Manager](https://www.proxmox.com/en/products/proxmox-datacenter-manager/overview) | Virtualization, bare metal and homelab | unknown | needs-review |
-| [Proxmox Virtual Environment (VE)](https://github.com/proxmox) | Virtualization, bare metal and homelab | open-core | needs-review |
+| [Proxmox Datacenter Manager](https://www.proxmox.com/en/products/proxmox-datacenter-manager/overview) | Virtualization, bare metal and homelab | oss | needs-review |
+| [Proxmox Virtual Environment (VE)](https://www.proxmox.com/en/products/proxmox-virtual-environment/overview) | Virtualization, bare metal and homelab | oss | needs-review |
 | [proxmox-optimizer](https://github.com/dtouzeau/proxmox-optimizer) | Virtualization, bare metal and homelab | oss | needs-review |
 | [Pulumi](https://www.pulumi.com) | Infrastructure as Code | open-core | active |
-| [Puppet](https://puppet.com) | Configuration management | open-core | needs-review |
+| [Puppet](https://www.puppet.com/) | Configuration management | open-core | active |
 | [Python](https://www.python.org/) | Foundations, Linux and scripting | oss | active |
 | [Python Official Tutorial](https://docs.python.org/3/tutorial) | Foundations, Linux and scripting | documentation | needs-review |
 | [Qdrant](https://qdrant.tech/) | Databases, caching and data infrastructure, MLOps, LLMOps and AI infrastructure | open-core | active |
@@ -178,7 +178,7 @@
 | [Rackula](https://www.racku.la/) | Virtualization, bare metal and homelab | oss | active |
 | [Rancher Desktop](https://rancherdesktop.io) | Virtualization, bare metal and homelab | oss | needs-review |
 | [Rclone](https://rclone.org/) | Backup, disaster recovery and resilience | oss | active |
-| [Red Hat Ansible Automation Platform](https://www.redhat.com/en/technologies/management/ansible) | Configuration management | unknown | needs-review |
+| [Red Hat Ansible Automation Platform](https://www.redhat.com/en/technologies/management/ansible) | Configuration management | commercial | active |
 | [Redis](https://redis.io) | Databases, caching and data infrastructure | source-available | needs-review |
 | [Remmina](https://remmina.org) | Virtualization, bare metal and homelab | oss | needs-review |
 | [restic](https://restic.net/) | Backup, disaster recovery and resilience | oss | active |
@@ -186,11 +186,11 @@
 | [Rocky Linux](https://rockylinux.org) | Foundations, Linux and scripting | oss | needs-review |
 | [RootlessKit](https://github.com/rootless-containers/rootlesskit) | Virtualization, bare metal and homelab | oss | needs-review |
 | [Ruby](https://www.ruby-lang.org/en/) | Foundations, Linux and scripting | oss | active |
-| [Rudder](https://www.rudder.io) | Configuration management | open-core | needs-review |
+| [Rudder](https://www.rudder.io) | Configuration management | open-core | active |
 | [runc](https://github.com/opencontainers/runc) | Virtualization, bare metal and homelab | oss | needs-review |
 | [RustFS](https://rustfs.com) | Databases, caching and data infrastructure | oss | needs-review |
-| [Salt](https://saltproject.io) | Configuration management | oss | needs-review |
-| [Scalr](https://github.com/Scalr) | Infrastructure as Code | unknown | needs-review |
+| [Salt](https://saltproject.io) | Configuration management | oss | active |
+| [Scalr](https://scalr.com/) | Infrastructure as Code | commercial | active |
 | [Scanopy](https://scanopy.net/) | Monitoring, metrics, logs and tracing | oss | active |
 | [Score](https://score.dev) | Infrastructure as Code | oss | active |
 | [Sealos](https://sealos.io) | Virtualization, bare metal and homelab | oss | needs-review |
@@ -201,7 +201,7 @@
 | [Spacelift Deploy](https://spacelift.io) | Infrastructure as Code | commercial | active |
 | [Squid](https://www.squid-cache.org) | Databases, caching and data infrastructure | oss | needs-review |
 | [Starship](https://starship.rs/) | Foundations, Linux and scripting | oss | active |
-| [Stash](https://stash.run) | Backup, disaster recovery and resilience | oss | needs-review |
+| [Stash](https://stash.run) | Backup, disaster recovery and resilience | source-available | active |
 | [Stategraph Orchestration (formerly Terrateam)](https://stategraph.com) | Infrastructure as Code | open-core | active |
 | [Sustainable Computing (Kepler)](https://sustainable-computing.io) | Virtualization, bare metal and homelab | oss | needs-review |
 | [Swiftorial](https://www.swiftorial.com/swiftlessons) | Foundations, Linux and scripting | documentation | needs-review |
@@ -216,16 +216,16 @@
 | [terraform-docs](https://terraform-docs.io) | Infrastructure as Code | oss | active |
 | [terraform-plugin-docs](https://github.com/hashicorp/terraform-plugin-docs) | Infrastructure as Code | oss | active |
 | [Terragrunt](https://terragrunt.com/) | Infrastructure as Code | oss | active |
-| [terravision](https://github.com/patrickchugh/terravision) | Infrastructure as Code | oss | needs-review |
+| [terravision](https://github.com/patrickchugh/terravision) | Infrastructure as Code | oss | active |
 | [TFLint](https://github.com/terraform-linters/tflint) | Infrastructure as Code | source-available | active |
 | [The Linux Command Line](https://linuxcommand.org/tlcl.php) | Foundations, Linux and scripting | documentation | needs-review |
 | [The Linux Documentation Project (TLDP)](https://tldp.org) | Foundations, Linux and scripting | documentation | needs-review |
 | [TiKV](https://tikv.org) | Databases, caching and data infrastructure | oss | needs-review |
 | [Tinkerbell](https://tinkerbell.org/) | Virtualization, bare metal and homelab | oss | active |
 | [Tinyauth](https://tinyauth.app/) | IAM, secrets and certificate management | oss | active |
-| [Trilio](https://trilio.io/products/kubernetes-backup-and-recovery) | Backup, disaster recovery and resilience | unknown | needs-review |
+| [Trilio](https://trilio.io/products/kubernetes-backup-and-recovery) | Backup, disaster recovery and resilience | commercial | active |
 | [Trippy](https://trippy.rs/) | Foundations, Linux and scripting | oss | active |
-| [Unraid](https://unraid.net) | Virtualization, bare metal and homelab | unknown | needs-review |
+| [Unraid](https://unraid.net) | Virtualization, bare metal and homelab | commercial | needs-review |
 | [Uyuni](https://www.uyuni-project.org/) | Configuration management | oss | active |
 | [Varnish Cache](https://www.varnish.org/) | Databases, caching and data infrastructure | oss | active |
 | [Vates VMS](https://github.com/vatesfr) | Virtualization, bare metal and homelab | open-core | needs-review |
@@ -233,7 +233,7 @@
 | [Velero](https://velero.io) | Backup, disaster recovery and resilience | oss | active |
 | [Ventoy](https://www.ventoy.net/) | Virtualization, bare metal and homelab | oss | active |
 | [Volare](https://github.com/AdamShannag/volare) | Virtualization, bare metal and homelab | oss | needs-review |
-| [VolSync](https://volsync.readthedocs.io) | Backup, disaster recovery and resilience | oss | needs-review |
+| [VolSync](https://volsync.readthedocs.io) | Backup, disaster recovery and resilience | oss | active |
 | [Webmin](https://webmin.com/) | Configuration management | oss | active |
 | [WinBoat](https://www.winboat.app/) | Developer experience and local environments, Virtualization, bare metal and homelab | oss | active |
 | [WSL container](https://learn.microsoft.com/en-us/windows/wsl/wsl-container) | Virtualization, bare metal and homelab | documentation | needs-review |
