@@ -2764,7 +2764,7 @@
   needs_review: false
 - id: kubeflame
   name: KubeFlame
-  summary: Kubernetes flame graph profiling tool.
+  summary: The linked KubeFlame website source describes Lutho, a Kubernetes resource manager, while the original profiling claim remains unverified.
   official_url: https://kubeflame.github.io
   categories:
   - kubernetes-distributions-operations
@@ -2778,19 +2778,22 @@
   - deploy
   - operate
   use_when:
-  - You need to profile CPU/memory usage of running pods.
+  - You are tracing the original catalogue entry and need to distinguish the KubeFlame site from the Lutho project.
   avoid_when:
-  - You already have continuous profiling (Pyroscope/Parca) integrated.
+  - You need a verified tool for CPU or memory profiling of Kubernetes pods.
   deployment_models: []
-  license_model: oss
+  license_model: unknown
   maturity: unknown
   status: needs-review
   alternatives: []
   tags: []
-  verified_on: '2026-08-03'
+  verified_on: '2026-12-26'
   sources:
   - legacy:4_Kubernetes-Containers/README.md#L49
   - legacy:devopstools_final.md#L500
+  - https://github.com/kubeflame/kubeflame.github.io/blob/cc3f695c9cc266c956497617210bf21c2be9e17d/src/routes/+page.svelte
+  - https://github.com/kubeflame/kubeflame.github.io/blob/cc3f695c9cc266c956497617210bf21c2be9e17d/src/lib/components/About.svelte
+  - https://github.com/kubeflame/lutho/blob/c66eda851c2ab4bc3c4b341e7e913c197e9a1df1/README.md
   needs_review: true
 - id: kubeflow
   name: Kubeflow

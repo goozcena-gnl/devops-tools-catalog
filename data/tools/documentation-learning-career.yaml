@@ -601,7 +601,7 @@
   needs_review: true
 - id: devops-projects
   name: DevOps Projects
-  summary: Hands-on DevOps project ideas/roadmap for building a portfolio.
+  summary: GitHub reports a DMCA access block on this collection of DevOps portfolio project ideas.
   repository_url: https://github.com/ophircloud/DevOps-Projects
   categories:
   - documentation-learning-career
@@ -614,19 +614,21 @@
   lifecycle_stages:
   - learn
   use_when:
-  - Build a practical portfolio with end-to-end projects and clear milestones.
+  - You need to identify the original repository referenced in an older learning plan.
   avoid_when:
-  - Treating it as a prescriptive “one true roadmap” — adapt projects to your target stack and role.
+  - You need accessible project instructions or exercises for a portfolio.
   deployment_models: []
   license_model: documentation
   maturity: unknown
   status: needs-review
   alternatives: []
   tags: []
-  verified_on: '2026-08-03'
+  verified_on: '2026-12-26'
   sources:
   - legacy:1_Foundational-Skills/README.md#L49
   - legacy:devopstools_final.md#L129
+  - https://api.github.com/repos/ophircloud/DevOps-Projects
+  - https://github.com/github/dmca/blob/master/2026/02/2026-02-24-devops-projects.md
   needs_review: true
 - id: devops-resources
   name: DevOps Resources

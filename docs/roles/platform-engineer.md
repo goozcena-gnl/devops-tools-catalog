@@ -348,7 +348,7 @@
 | [Kubedock](https://github.com/joyrex2001/kubedock) | Kubernetes distributions and operations | oss | needs-review |
 | [KubeEdge](https://kubeedge.io) | Kubernetes distributions and operations | oss | active |
 | [KubeElasti](https://kubeelasti.dev/) | Kubernetes networking, storage and add-ons, FinOps and sustainability, Emerging and experimental tools | oss | active |
-| [KubeFlame](https://kubeflame.github.io) | Kubernetes distributions and operations | oss | needs-review |
+| [KubeFlame](https://kubeflame.github.io) | Kubernetes distributions and operations | unknown | needs-review |
 | [Kubeflow](https://www.kubeflow.org) | Kubernetes distributions and operations | oss | needs-review |
 | [KubeGUI](https://kubegui.net) | Kubernetes distributions and operations | oss | active |
 | [KubeHatch](https://vclusterlabs-experiments.github.io/kubehatch/) | Kubernetes distributions and operations | oss | active |
