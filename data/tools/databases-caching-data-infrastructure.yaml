@@ -195,7 +195,11 @@
   maturity: unknown
   status: needs-review
   alternatives: []
-  tags: []
+  tags:
+  - key-value-store
+  - distributed-state
+  - control-plane
+  - kubernetes-metadata
   verified_on: '2026-08-03'
   sources:
   - legacy:devopstools_final.md#L279
@@ -230,7 +234,11 @@
   maturity: unknown
   status: needs-review
   alternatives: []
-  tags: []
+  tags:
+  - object-storage
+  - s3-compatible
+  - self-hosted
+  - geo-distributed
   verified_on: '2026-08-03'
   sources:
   - legacy:2_Cloud-Infrastructure-Serverless/README.md#L206
@@ -869,7 +877,11 @@
   maturity: unknown
   status: needs-review
   alternatives: []
-  tags: []
+  tags:
+  - key-value-store
+  - transactional
+  - raft-consensus
+  - distributed-storage
   verified_on: '2026-08-03'
   sources:
   - legacy:devopstools_final.md#L293
