@@ -1,17 +1,17 @@
 {
-  "canonical_records": 1428,
+  "canonical_records": 1429,
   "categories": 30,
   "license_models": {
     "commercial": 193,
     "documentation": 103,
     "free-saas": 6,
     "open-core": 109,
-    "oss": 933,
+    "oss": 934,
     "source-available": 31,
     "unknown": 53
   },
   "statuses": {
-    "active": 882,
+    "active": 883,
     "archived": 12,
     "deprecated": 2,
     "historical": 3,
