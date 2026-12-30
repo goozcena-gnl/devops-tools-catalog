@@ -386,7 +386,7 @@ Developer tool for reasoning about and running complex microservice backends loc
 
 - Consider alternatives until primary-source, licence, and maintenance verification is complete for your risk profile.
 
-[Official site](https://torloejborg.github.io/easykube/) · [Documentation](https://torloejborg.github.io/easykube/easykube/latest) · [Source repository](https://github.com/torloejborg/easykube)
+[Official site](https://torloejborg.github.io/easykube/) · [Documentation](https://torloejborg.github.io/easykube/) · [Source repository](https://github.com/torloejborg/easykube)
 
 ### EKS Node Viewer
 
