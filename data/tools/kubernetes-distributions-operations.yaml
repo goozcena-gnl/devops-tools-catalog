@@ -470,7 +470,7 @@
   official_url: https://torloejborg.github.io/easykube/
   repository_url: https://github.com/torloejborg/easykube
   repository_archived: false
-  documentation_url: https://torloejborg.github.io/easykube/easykube/latest
+  documentation_url: https://torloejborg.github.io/easykube/
   categories:
   - kubernetes-distributions-operations
   subcategories:
