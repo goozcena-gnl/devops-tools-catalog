@@ -106,7 +106,7 @@
 | [ipman](https://dialohq.github.io/ipman/) | Kubernetes networking, storage and add-ons, Emerging and experimental tools | oss | active |
 | [Istio](https://istio.io) | Kubernetes networking, storage and add-ons | oss | active |
 | [json2k8s](https://github.com/0dotxyz/json2k8s) | Kubernetes distributions and operations | oss | active |
-| [k (rothgar)](https://github.com/rothgar/k) | Kubernetes distributions and operations | oss | active |
+| [k (rothgar)](https://tangled.org/justingarrison.com/k) | Kubernetes distributions and operations | oss | active |
 | [k0rdent](https://docs.k0rdent.io/latest) | Kubernetes distributions and operations, Platform engineering and internal developer platforms | oss | active |
 | [k0s](https://k0sproject.io) | Kubernetes distributions and operations | oss | active |
 | [k0smotron](https://k0smotron.io) | Kubernetes distributions and operations | oss | needs-review |

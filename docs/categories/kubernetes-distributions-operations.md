@@ -675,7 +675,7 @@ Experimental kubectl wrapper adding context, cluster, and namespace shorthand.
 
 - You need unchanged kubectl argument semantics or established automation interfaces; the wrapper changes context selection.
 
-[Documentation](https://github.com/rothgar/k/blob/main/README.md) · [Source repository](https://github.com/rothgar/k)
+[Documentation](https://tangled.org/justingarrison.com/k/blob/main/README.md) · [Source repository](https://tangled.org/justingarrison.com/k)
 
 ### k0rdent
 
