@@ -4435,15 +4435,18 @@
   - You need unchanged kubectl argument semantics or established automation interfaces; the wrapper changes
     context selection.
   maturity: experimental
-  repository_url: https://github.com/rothgar/k
-  repository_archived: false
-  documentation_url: https://github.com/rothgar/k/blob/main/README.md
+  repository_url: https://tangled.org/justingarrison.com/k
+  documentation_url: https://tangled.org/justingarrison.com/k/blob/main/README.md
   license_spdx: MIT
   license_model: oss
   sources:
   - https://github.com/rothgar/k
   - https://github.com/rothgar/k/blob/main/LICENSE
   - https://github.com/rothgar/k/blob/main/README.md
+  - https://tangled.org/justingarrison.com/k
+  - https://tangled.org/justingarrison.com/k/blob/main/LICENSE
+  - https://tangled.org/justingarrison.com/k/blob/main/README.md
+  - https://tangled.org/justingarrison.com/k/tags/v0.7.2
   roles:
   - kubernetes-engineer
   - platform-engineer

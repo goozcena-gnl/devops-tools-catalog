@@ -159,6 +159,16 @@ def test_wave4_ledger_matches_canonical_metadata(rows, catalogue) -> None:
                 assert tool["repository_url"] == "https://github.com/wso2/api-platform"
                 assert tool[field] == tool["repository_url"]
                 continue
+            if row["resulting_catalog_id"] == "rothgar-k" and field == "repository_url":
+                # Wave 4 predates the move from archived GitHub to Tangled.
+                assert row["input_index"] == "21"
+                assert row[column] == "https://github.com/rothgar/k"
+                assert row[column] in tool["sources"]
+                assert tool[field] == "https://tangled.org/justingarrison.com/k"
+                assert tool[field] in tool["sources"]
+                assert tool["documentation_url"] == f"{tool[field]}/blob/main/README.md"
+                assert tool["documentation_url"] in tool["sources"]
+                continue
             assert row[column] == tool.get(field, ""), (row["input_index"], column)
         assert row["categories"].split(";") == tool["categories"]
         assert row["needs_review"] == str(tool["needs_review"]).lower()

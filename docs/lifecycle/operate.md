@@ -322,7 +322,7 @@
 - [Juju](https://canonical.com/juju) — Open-source application orchestration engine for deploying and operating charm-based applications across machines and Kubernetes.
 - [JumpServer](https://www.jumpserver.com) — Self-hosted privileged access management and bastion platform with GPL-3.0 Community core and distinct paid Enterprise tiers.
 - [just](https://just.systems/) — Command runner for keeping project recipes in a versioned justfile.
-- [k (rothgar)](https://github.com/rothgar/k) — Experimental kubectl wrapper adding context, cluster, and namespace shorthand.
+- [k (rothgar)](https://tangled.org/justingarrison.com/k) — Experimental kubectl wrapper adding context, cluster, and namespace shorthand.
 - [k0rdent](https://docs.k0rdent.io/latest) — Kubernetes-native platform for distributed cluster lifecycle and multi-cluster service management.
 - [k0s](https://k0sproject.io) — Kubernetes distribution.
 - [k0smotron](https://k0smotron.io) — Hosted k0s control-plane operator for managing child Kubernetes clusters through Cluster API.

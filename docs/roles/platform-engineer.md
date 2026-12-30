@@ -255,7 +255,7 @@
 | [ingress2gateway](https://github.com/kubernetes-sigs/ingress2gateway) | Kubernetes distributions and operations | oss | needs-review |
 | [Istio](https://istio.io) | Kubernetes networking, storage and add-ons | oss | active |
 | [IT Tools](https://it-tools.tech) | Emerging and experimental tools | oss | needs-review |
-| [k (rothgar)](https://github.com/rothgar/k) | Kubernetes distributions and operations | oss | active |
+| [k (rothgar)](https://tangled.org/justingarrison.com/k) | Kubernetes distributions and operations | oss | active |
 | [k0rdent](https://docs.k0rdent.io/latest) | Kubernetes distributions and operations, Platform engineering and internal developer platforms | oss | active |
 | [k0s](https://k0sproject.io) | Kubernetes distributions and operations | oss | active |
 | [k0smotron](https://k0smotron.io) | Kubernetes distributions and operations | oss | needs-review |
