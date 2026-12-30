@@ -394,15 +394,15 @@ Curated DevOps interview questions.
 **Model:** Documentation<br>
 **Status:** Needs Review
 
-Hands-on DevOps project ideas/roadmap for building a portfolio.
+GitHub reports a DMCA access block on this collection of DevOps portfolio project ideas.
 
 **Use when**
 
-- Build a practical portfolio with end-to-end projects and clear milestones.
+- You need to identify the original repository referenced in an older learning plan.
 
 **Consider alternatives when**
 
-- Treating it as a prescriptive “one true roadmap” — adapt projects to your target stack and role.
+- You need accessible project instructions or exercises for a portfolio.
 
 [Source repository](https://github.com/ophircloud/DevOps-Projects)
 

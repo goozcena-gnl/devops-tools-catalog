@@ -232,7 +232,7 @@
 | [kubectx + kubens](https://github.com/ahmetb/kubectx) | Kubernetes distributions and operations | oss | active |
 | [Kubedock](https://github.com/joyrex2001/kubedock) | Kubernetes distributions and operations | oss | needs-review |
 | [KubeEdge](https://kubeedge.io) | Kubernetes distributions and operations | oss | active |
-| [KubeFlame](https://kubeflame.github.io) | Kubernetes distributions and operations | oss | needs-review |
+| [KubeFlame](https://kubeflame.github.io) | Kubernetes distributions and operations | unknown | needs-review |
 | [Kubeflow](https://www.kubeflow.org) | Kubernetes distributions and operations | oss | needs-review |
 | [KubeGUI](https://kubegui.net) | Kubernetes distributions and operations | oss | active |
 | [KubeHatch](https://vclusterlabs-experiments.github.io/kubehatch/) | Kubernetes distributions and operations | oss | active |

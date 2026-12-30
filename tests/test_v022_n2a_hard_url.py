@@ -174,6 +174,9 @@ PROTECTED_SELECTED_FIELDS = {
 }
 
 AUTHORIZED_CURRENT_DRIFT = {
+    # Issue #2: the old site describes Lutho. Its licence cannot establish
+    # the licence of the unverified profiler in the imported record.
+    ("kubeflame", "license_model"): "unknown",
     ("azure-devops", "license_model"): "commercial",
     ("azure-devops", "needs_review"): False,
     ("azure-devops", "status"): "active",
@@ -499,6 +502,45 @@ def test_etckeeper_retains_gitweb_provenance_and_installation_docs() -> None:
     assert "https://git.joeyh.name/index.cgi/etckeeper.git" in record["sources"]
     assert record["documentation_url"] in record["sources"]
     assert record["needs_review"] is True
+
+
+def test_issue_2_unresolved_identities_retain_provenance() -> None:
+    records = _current_records()
+    kube = records["kubeflame"][1]
+    projects = records["devops-projects"][1]
+    for record in (kube, projects):
+        assert record["needs_review"] is True
+        assert record["status"] == "needs-review"
+    assert kube["license_model"] == "unknown"
+    assert "license_spdx" not in kube
+    assert kube["sources"][:2] == [
+        "legacy:4_Kubernetes-Containers/README.md#L49",
+        "legacy:devopstools_final.md#L500",
+    ]
+    assert projects["sources"][:2] == [
+        "legacy:1_Foundational-Skills/README.md#L49",
+        "legacy:devopstools_final.md#L129",
+    ]
+    site = (
+        "https://github.com/kubeflame/kubeflame.github.io/blob/"
+        "cc3f695c9cc266c956497617210bf21c2be9e17d/src"
+    )
+    assert {
+        f"{site}/routes/+page.svelte",
+        f"{site}/lib/components/About.svelte",
+        "https://github.com/kubeflame/lutho/blob/"
+        "c66eda851c2ab4bc3c4b341e7e913c197e9a1df1/README.md",
+    }.issubset(kube["sources"])
+    assert {
+        "https://api.github.com/repos/ophircloud/DevOps-Projects",
+        "https://github.com/github/dmca/blob/master/2026/02/2026-02-24-devops-projects.md",
+    }.issubset(projects["sources"])
+    # Guard against restoring the two unsupported summaries without
+    # freezing future editorial improvements.
+    assert kube["summary"] != "Kubernetes flame graph profiling tool."
+    assert projects["summary"] != (
+        "Hands-on DevOps project ideas/roadmap for building a portfolio."
+    )
 
 
 def test_n2a_current_state_preserves_owned_decisions() -> None:
